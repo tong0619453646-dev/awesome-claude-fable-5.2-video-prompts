@@ -14,7 +14,7 @@
    "games",
    "music"
   ],
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-11-29",
   "cover": "/imgs/prompts/claude-fable-5-2-video-prompts.jpg"
  },
  "featured": [
@@ -693,6 +693,173 @@
      }
     ]
    }
+  },
+  "ja": {
+   "metaTitle": "Claude Fable 5.2 動画プロンプト集：生成結果付きの作例{n}件",
+   "h1": "Claude Fable 5.2 動画プロンプト集",
+   "description": "Claude Fable 5.2 の動画プロンプト集。WebGL のスライダー、Three.js のシーン、Blender のアニメ、LilyPond の音楽まで、実際のプロンプト{n}件と、それで生成された動画を掲載しています。",
+   "eyebrow": "プロンプト + 結果 · {n}",
+   "subtitle": "リリース直後の数日間に制作者が公開した Claude Fable 5.2 の動画プロンプトを集めました。どのカードにも投稿されたとおりのプロンプトと、それで生成された動画があるので、コピーして比べられます。",
+   "ctaPrimary": {
+    "label": "Claude Fable 5.2 を試す",
+    "href": "/models/claude-fable-5-2"
+   },
+   "ctaSecondary": {
+    "label": "Claude API ドキュメント",
+    "href": "/docs/api-manual/text-series/claude"
+   },
+   "credit": "プロンプトと動画の権利は各カードに記載した制作者に帰属します。各カードから元の投稿へ移動できます。",
+   "featured": "注目の Claude Fable 5.2 動画プロンプト",
+   "badge": "Claude Fable 5.2 動画プロンプト",
+   "imageAlt": "{title} – Claude Fable 5.2 動画プロンプトの生成結果",
+   "categories": {
+    "motion-graphics": {
+     "name": "モーショングラフィックス",
+     "intro": "HTML、SVG、WebGL、シェーダーで描いたショーリール、ロゴアニメーション、UI の切り替え、解説映像。"
+    },
+    "product-launch": {
+     "name": "ローンチ・プロモーション",
+     "intro": "ローンチ映像と予告編。1行で「コードのみ」と指示したものから、モデルが先にプロジェクトフォルダを調べてから作ったものまで。"
+    },
+    "short-film": {
+     "name": "短編映画",
+     "intro": "コードで語る物語。Blender のアニメ、Three.js の UFO、野生動物の狩り、美術史をワンカットで巡る映像。"
+    },
+    "3d-scenes": {
+     "name": "3D シーン",
+     "intro": "Blender、Three.js、WebGL で作った場所、物、マテリアル。街のツアー、Raspberry Pi、リアルタイムでレンダリングしたはちみつ。"
+    },
+    "games": {
+     "name": "ゲーム",
+     "intro": "1つのプロンプトで作った遊べる Three.js ゲームを、プレイ中に録画したもの。"
+    },
+    "music": {
+     "name": "音楽",
+     "intro": "LilyPond で書いた楽譜と、コードで作った音楽付きのリリックビデオやシェーダー映像。"
+    }
+   },
+   "guide": {
+    "title": "Claude Fable 5.2 の動画プロンプトの書き方",
+    "intro": "Claude Fable 5.2 が書くのは動画ファイルではなくコードです。コードは手元のマシンでレンダリングされ、フレームとして記録されます。先に作り方を決め、プロンプトで指定してください。",
+    "items": [
+     {
+      "h": "自己完結した1ページ",
+      "formula": "単一の HTML ファイル + WebGL か Canvas + Web Audio + 「ライブラリなし」",
+      "t": "音量スライダーのカード2枚は、素の WebGL2、Web Audio、ピクセルバッファを使った1ページを指定しています。こうしたページはブラウザで開いて画面録画できます。"
+     },
+     {
+      "h": "フレームクロック付きの Three.js",
+      "formula": "シーン + 長さ + サイズ + fps + window.renderAt(t)",
+      "t": "ボクセルのパリのカードは renderAt(t) を公開し、すべてのフレームを一定のレートで記録できるようにしています。ライブ録画ではなく正確な動画が必要なときは、必ずこれを指定してください。"
+     },
+     {
+      "h": "Remotion か HyperFrames",
+      "formula": "フレームワーク + 長さ + 何を売り込むか + プロジェクトフォルダ",
+      "t": "予告編のカードは HyperFrames や Remotion を指定してプロジェクト内で実行するため、モデルは実際の製品を調べてから映像を書きます。"
+     },
+     {
+      "h": "Blender と LilyPond",
+      "formula": "ツール + 題材 + レンダリング設定、または「コードブロックのみ」",
+      "t": "アニメの短編は Python から Blender で全ショットを組み、音楽のカードは LilyPond のコードだけを求めます。どちらもコードを動画にするにはツールをローカルにインストールする必要があります。"
+     },
+     {
+      "h": "毎回書いておくこと",
+      "formula": "長さ + 解像度 + fps + effort + 自分で用意する素材",
+      "t": "長さを指定したカードは、その長さどおりに仕上がりました。用意する素材（曲、歌詞、プロジェクトフォルダ、参照動画）も書いてください。ここでは5枚のカードがそれに依存しています。"
+     }
+    ]
+   },
+   "tips": {
+    "title": "Claude Fable 5.2 の作例からわかること",
+    "items": [
+     {
+      "h": "一文で足りることもある",
+      "t": "UFO、ロゴアニメーション、「コードのみ」のローンチ映像は1行から生まれました。長い仕様書は、6,000文字のスライダー習作のように見た目を正確に決めたいときに使います。"
+     },
+     {
+      "h": "制作者がコストを公開している",
+      "t": "2つのスライダーはそれぞれ $7.48 と $8.43、自作のローンチ映像は57分かかり、API 料金にして約 $21 でした。長い実行には予算を見込んでください。"
+     },
+     {
+      "h": "長い作業はエージェントで回す",
+      "t": "60秒のローンチ映像は Opus 5.5 のサブエージェントを使い、犯罪ゲームは2時間以上かかりました。1回の API 呼び出しではなく、Claude Code などのエージェントループで実行してください。"
+     },
+     {
+      "h": "effort が効く",
+      "t": "音楽のカードは Extra High、魔法使いの映像は high、予告編は medium でした。Fable 5.2 はすべてのリクエストで思考し、デフォルトは high です。"
+     },
+     {
+      "h": "Opus 5.5 もまだ互角に近い",
+      "t": "2人の制作者が同じプロンプトを両方のモデルで実行し、1人は Opus 5.5 の結果を気に入りました。乗り換える前に自分のアイデアで比べてください。"
+     }
+    ]
+   },
+   "faq": {
+    "title": "Claude Fable 5.2 動画プロンプトのよくある質問",
+    "items": [
+     {
+      "question": "Claude Fable 5.2 は動画を作れますか？",
+      "answer": "書くのはコードです。HTML ページ、Three.js のシーン、Remotion や HyperFrames のプロジェクト、Blender のスクリプト、LilyPond の楽譜など。そのコードを手元のマシンでレンダリングし、動画として記録します。"
+     },
+     {
+      "question": "これらの Claude Fable 5.2 プロンプトは本物ですか？",
+      "answer": "はい。各プロンプトは制作者自身の投稿や返信と一字一句照合し、動画は制作者がそのプロンプトについて投稿したものです。どのカードも出典にリンクしています。"
+     },
+     {
+      "question": "Claude Fable 5.2 のプロンプトは無料で使えますか？生成結果の権利は誰にありますか？",
+      "answer": "プロンプトと動画の権利は各カードに記載した制作者にあります。出発点として使い、再公開する前に制作者の利用条件を確認してください。"
+     },
+     {
+      "question": "Claude Fable 5.2 の動画プロンプトを API で実行するには？",
+      "answer": "Messages API か Chat Completions API でプロンプトを claude-fable-5-2 モデルに送り、返ってきたコードを保存します。APIKO 経由では1回の応答の出力上限が32K トークンなので、大きな制作はエージェントで複数ターンに分けて実行してください。"
+     },
+     {
+      "question": "Claude Fable 5.2 のプロンプトの「使う」ボタンは何をしますか？",
+      "answer": "プロンプトを入力した状態で Claude Fable 5.2 のモデルページを開きます。曲やプロジェクトフォルダなど、制作者が使ったファイルは添付されません。"
+     },
+     {
+      "question": "Claude Fable 5.2 ではどの effort レベルを使うべきですか？",
+      "answer": "Anthropic のデフォルトは high で、Fable 5.2 はすべてのリクエストで思考します。ここの音楽のカードは Extra High、予告編は medium で約10分でした。"
+     },
+     {
+      "question": "Claude Fable 5.2 の結果が動画と違うのはなぜですか？",
+      "answer": "結果は実行ごとに変わります。また制作者が別の effort レベル、ツール、既存のプロジェクト、複数回のフィードバックを使っている場合もあります。"
+     },
+     {
+      "question": "Claude Fable 5.2 は音楽も作りますか？",
+      "answer": "いくつかのカードは Web Audio や Python を使ってコードで音を合成しています。リリックビデオの1本は制作者自身の曲を使い、LilyPond のカードは楽譜そのものを書きます。"
+     },
+     {
+      "question": "動画プロンプトには Claude Fable 5.2 と Claude Opus 5.5 のどちらを使うべきですか？",
+      "answer": "Anthropic は、まず Opus 5.5 から始め、より難しく長い作業で Fable 5.2 に移ることを勧めています。比較用の作例は Claude Opus 5.5 動画プロンプト集にあります。"
+     }
+    ]
+   },
+   "links": {
+    "title": "APIKO の関連ページ",
+    "items": [
+     {
+      "label": "Claude Fable 5.2 モデルページ",
+      "href": "/models/claude-fable-5-2"
+     },
+     {
+      "label": "Claude API ドキュメント",
+      "href": "/docs/api-manual/text-series/claude"
+     },
+     {
+      "label": "Claude Opus 5.5 動画プロンプト集",
+      "href": "/claude-opus-5-5-video-prompts"
+     },
+     {
+      "label": "APIKO チャット",
+      "href": "/chat"
+     },
+     {
+      "label": "GitHub の Claude Fable 5.2 動画プロンプト集",
+      "href": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README_ja.md"
+     }
+    ]
+   }
   }
  },
  "cards": [
@@ -751,6 +918,14 @@
      "tags": [
       "Claude Code",
       "쇼릴"
+     ]
+    },
+    "ja": {
+     "title": "Opus 5.5 へのお別れショーリールを2つの短いプロンプトで",
+     "summary": "Claude Code で実行。1行目で15秒のお別れ動画を頼み、2行目でそれをショーリールに仕上げるよう指示します。",
+     "tags": [
+      "Claude Code",
+      "ショーリール"
      ]
     }
    }
@@ -811,6 +986,14 @@
       "열린 요청",
       "파티클"
      ]
+    },
+    "ja": {
+     "title": "銀河、らせん、自分の名前に変わるパーティクル文字",
+     "summary": "「シェアしたくなる、できる限りすごいものを作って」というおまかせ指示。結果は音楽付きのインタラクティブなパーティクル作品です。",
+     "tags": [
+      "おまかせ指示",
+      "パーティクル"
+     ]
     }
    }
   },
@@ -869,6 +1052,14 @@
      "tags": [
       "WebGL",
       "UI 모션"
+     ]
+    },
+    "ja": {
+     "title": "水中世界へ潜っていく音量スライダー",
+     "summary": "ライブラリを使わない WebGL2 と Web Audio のスイッチを指定した長い仕様書。作者によると実行コストは $7.48 でした。",
+     "tags": [
+      "WebGL",
+      "UI モーション"
      ]
     }
    }
@@ -929,6 +1120,14 @@
       "WebGL",
       "UI 모션"
      ]
+    },
+    "ja": {
+     "title": "中に居心地のいい部屋がある、夜から朝へのスライダー",
+     "summary": "同じ質感表現の形式で、WebGL2 と Web Audio の単一ページ。作者によると10分、$8.43 でした。",
+     "tags": [
+      "WebGL",
+      "UI モーション"
+     ]
     }
    }
   },
@@ -987,6 +1186,14 @@
      "tags": [
       "한 줄 프롬프트",
       "로고 애니메이션"
+     ]
+    },
+    "ja": {
+     "title": "クロームメタルの 3D ロゴアニメーション",
+     "summary": "一文だけ：クロマチックなメタル、グリッドを使い、何度も反復して自分のロゴを 3D で見せる。",
+     "tags": [
+      "1行プロンプト",
+      "ロゴアニメーション"
      ]
     }
    }
@@ -1047,6 +1254,14 @@
       "한 줄 프롬프트",
       "쇼릴"
      ]
+    },
+    "ja": {
+     "title": "一文で作る15秒のモーションデザイナー用ショーリール",
+     "summary": "多くの人が Opus 5.5 で試した同じ一文を Fable 5.2 で実行。イージング、文字、奥行き、タイミングを1本のリールに収めます。",
+     "tags": [
+      "1行プロンプト",
+      "ショーリール"
+     ]
     }
    }
   },
@@ -1105,6 +1320,14 @@
      "tags": [
       "한 줄 프롬프트",
       "쇼릴"
+     ]
+    },
+    "ja": {
+     "title": "音楽付き30秒のモーションデザイン作品集リール",
+     "summary": "中国語のプロンプト。履歴書に載せる作品のように、優れたモーションデザイナーだと証明する30秒のリールを作ります。作者によるとモーションと音楽で24分でした。",
+     "tags": [
+      "1行プロンプト",
+      "ショーリール"
      ]
     }
    }
@@ -1165,6 +1388,14 @@
       "열린 요청",
       "쇼케이스"
      ]
+    },
+    "ja": {
+     "title": "まず技術、次に感情を見せるショーケース映像",
+     "summary": "日本語のプロンプト。「あなたは世界トップクラスの映像クリエイター。技術を見せつけ、そのあと観る人の心を動かして」。後半の展開は作者にも予想外でした。",
+     "tags": [
+      "おまかせ指示",
+      "ショーケース"
+     ]
     }
    }
   },
@@ -1223,6 +1454,14 @@
      "tags": [
       "한 줄 프롬프트",
       "코드 음악"
+     ]
+    },
+    "ja": {
+     "title": "「あなたが作れる最強の動画を見せて」",
+     "summary": "一文の日本語プロンプト。作者の以前の投稿によると、モデルはまず曲を作り、その周りにフラクタル、流体、音のシーンを組み立てました。",
+     "tags": [
+      "1行プロンプト",
+      "コードで音楽"
      ]
     }
    }
@@ -1283,6 +1522,14 @@
       "원샷",
       "설명 영상"
      ]
+    },
+    "ja": {
+     "title": "高校生向けのロケット工学を一発生成で",
+     "summary": "Fable 5.2 についていちばんシェアされる動画として、ロケット工学を高校レベルで解説するよう頼むプロンプト。結果はキャプション付き図解の2分間の動画です。",
+     "tags": [
+      "一発生成",
+      "解説"
+     ]
     }
    }
   },
@@ -1341,6 +1588,14 @@
      "tags": [
       "SVG",
       "벤치마크"
+     ]
+    },
+    "ja": {
+     "title": "自転車に乗るペリカンのテストを SVG で描く",
+     "summary": "作者が Bilibili で見つけた中国語のプロンプト。自転車に乗る SVG のペリカンを1つの HTML ファイルで。MAX で実行すると、以前より写実的なディテールは減ったものの、自然でなめらかに仕上がりました。",
+     "tags": [
+      "SVG",
+      "ベンチマーク"
      ]
     }
    }
@@ -1401,6 +1656,14 @@
       "Python",
       "시뮬레이션"
      ]
+    },
+    "ja": {
+     "title": "一方通行の信号機を Python でシミュレーション",
+     "summary": "effort は High、一文だけ。車がランダムな間隔で到着して信号で列を作り、待ち行列のグラフがリアルタイムで動きます。作者は同じプロンプトを GPT-6 Astra でも試し、どちらもよくできていたと述べています。",
+     "tags": [
+      "Python",
+      "シミュレーション"
+     ]
     }
    }
   },
@@ -1459,6 +1722,14 @@
      "tags": [
       "서브에이전트",
       "출시 영상"
+     ]
+    },
+    "ja": {
+     "title": "Opus 5.5 のサブエージェントで作る60秒のローンチ映像",
+     "summary": "トルコ語のプロンプト。リリース当日に Opus 5.5 のサブエージェントを使い、Fable 5.2 についての60秒アニメーション映像を作ります。",
+     "tags": [
+      "サブエージェント",
+      "ローンチ映像"
      ]
     }
    }
@@ -1519,6 +1790,14 @@
       "코드만으로",
       "출시 영상"
      ]
+    },
+    "ja": {
+     "title": "「自分のローンチ動画を作って。コードだけで。」",
+     "summary": "トルコ語の一文。作者によると57分、API 料金で約 $21、Python 1,702行、2,220フレーム、音楽はシンセで生成しました。",
+     "tags": [
+      "コードのみ",
+      "ローンチ映像"
+     ]
     }
    }
   },
@@ -1577,6 +1856,14 @@
      "tags": [
       "HyperFrames",
       "트레일러"
+     ]
+    },
+    "ja": {
+     "title": "HyperFrames で作る講座の SNS 向け予告編",
+     "summary": "作者のプロジェクト内で実行したスペイン語のプロンプト。音と大胆なアニメーションで売り込む内容で、effort は medium です。所要約10分です。",
+     "tags": [
+      "HyperFrames",
+      "予告編"
      ]
     }
    }
@@ -1637,6 +1924,14 @@
       "프로젝트 폴더",
       "홍보 영상"
      ]
+    },
+    "ja": {
+     "title": "ナレッジサイトの基調講演風プロモーション映像を1つのプロンプトで",
+     "summary": "サイトのプロジェクトフォルダで実行した中国語のプロンプト。事業を調べ、質問を1回してから、Apple の基調講演風の映像を仕上げます。",
+     "tags": [
+      "プロジェクトフォルダ",
+      "プロモーション映像"
+     ]
     }
    }
   },
@@ -1695,6 +1990,14 @@
      "tags": [
       "참고 영상",
       "출시 영상"
+     ]
+    },
+    "ja": {
+     "title": "参照動画のスタイルで作る BlewUp のローンチ動画",
+     "summary": "一文の中国語プロンプト：このローンチ動画のスタイルで BlewUp 用に似た動画を作る。参照動画と自分の商品は自分で用意します。",
+     "tags": [
+      "参照動画",
+      "ローンチ映像"
      ]
     }
    }
@@ -1755,6 +2058,14 @@
       "Blender",
       "애니메이션"
      ]
+    },
+    "ja": {
+     "title": "ロボットに変形する蒸気機関車を 2D アニメで",
+     "summary": "長い仕様書。すべて Python から Blender で組み、Eevee でレンダリングし、1フレームずつ線画と彩色を施し、音楽もシンセで作ります。90秒。",
+     "tags": [
+      "Blender",
+      "アニメ"
+     ]
     }
    }
   },
@@ -1812,6 +2123,14 @@
      "summary": "한 문장입니다. 작성자는 외부 모델, 텍스처, 스톡 오디오 없이 three.js와 Remotion으로 모두 만들었다고 밝혔습니다.",
      "tags": [
       "한 줄 프롬프트",
+      "Three.js"
+     ]
+    },
+    "ja": {
+     "title": "エリア51に UFO が着陸して人類にあいさつ",
+     "summary": "一文だけ。作者によると three.js と Remotion で書かれ、外部のモデル、テクスチャ、素材音源は使っていません。",
+     "tags": [
+      "1行プロンプト",
       "Three.js"
      ]
     }
@@ -1873,6 +2192,14 @@
       "캐릭터",
       "애니메이션"
      ]
+    },
+    "ja": {
+     "title": "小さな魔法使いが Fable 5.2 を作ってリリースする",
+     "summary": "作者の既存のアニメーション基盤の上で effort を high にして実行したため、似たような出発点のプロジェクトが必要です。",
+     "tags": [
+      "キャラクター",
+      "アニメーション"
+     ]
     }
    }
   },
@@ -1931,6 +2258,14 @@
      "tags": [
       "코드만으로",
       "동물"
+     ]
+    },
+    "ja": {
+     "title": "バイソンを狩るサーベルタイガー、コードのみ",
+     "summary": "中国語のプロンプト。スキルは使わず純粋なコードアニメーションで、効果音も自分でプログラムし、30秒以内に収めます。",
+     "tags": [
+      "コードのみ",
+      "野生動物"
      ]
     }
    }
@@ -1991,6 +2326,14 @@
       "한 줄 프롬프트",
       "원테이크"
      ]
+    },
+    "ja": {
+     "title": "人類の美術史を60秒のワンカットで",
+     "summary": "一文の中国語プロンプト：人類の美術史を一気に見せる60秒の映像をワンテイクで。洞窟壁画から星空まで描かれ、作者はセンスが Opus 5.5 より一段上だと感じました。",
+     "tags": [
+      "1行プロンプト",
+      "長回し"
+     ]
     }
    }
   },
@@ -2049,6 +2392,14 @@
      "tags": [
       "한 줄 프롬프트",
       "단편 영상"
+     ]
+    },
+    "ja": {
+     "title": "「936」：人生の週末を数える短編映画",
+     "summary": "中国語のプロンプト：「この先の人生に深く影響する短編映画を作って」。できあがった「936」は、100秒で人生を週末の数で数えます。",
+     "tags": [
+      "1行プロンプト",
+      "短編映画"
      ]
     }
    }
@@ -2109,6 +2460,14 @@
       "Blender",
       "역사"
      ]
+    },
+    "ja": {
+     "title": "Blender で作る古代エルサレムの没入型 3D モデル",
+     "summary": "歴史上のある1週間の街を史実どおりに再現するよう頼む一文。神殿、庭園、宮殿を巡ります。",
+     "tags": [
+      "Blender",
+      "歴史"
+     ]
     }
    }
   },
@@ -2167,6 +2526,14 @@
      "tags": [
       "Three.js",
       "복셀"
+     ]
+    },
+    "ja": {
+     "title": "1888年のパリを浮かぶボクセルで、1フレームずつレンダリング",
+     "summary": "全フレームをキャプチャできるよう renderAt(t) を指定した詳細な three.js の仕様。島の上に建設中のエッフェル塔があります。",
+     "tags": [
+      "Three.js",
+      "ボクセル"
      ]
     }
    }
@@ -2227,6 +2594,14 @@
       "WebGL",
       "시뮬레이션"
      ]
+    },
+    "ja": {
+     "title": "WebGL でシミュレーションしたフォトリアルなはちみつ",
+     "summary": "一文だけ：ブラウザで最も精緻なフォトリアルのはちみつシミュレーション。作者によると、動画は物理ベースのリアルタイムレンダリングです。",
+     "tags": [
+      "WebGL",
+      "シミュレーション"
+     ]
     }
    }
   },
@@ -2285,6 +2660,14 @@
      "tags": [
       "한 줄 프롬프트",
       "제품 3D"
+     ]
+    },
+    "ja": {
+     "title": "自分で分解する Raspberry Pi 5",
+     "summary": "「animate a raspberry pi 5」の5語だけ。基板が部品にばらけて元に戻る6秒の映像です。",
+     "tags": [
+      "1行プロンプト",
+      "商品 3D"
      ]
     }
    }
@@ -2345,6 +2728,14 @@
       "Three.js",
       "게임"
      ]
+    },
+    "ja": {
+     "title": "Three.js で一発生成した 3D バスケットボールゲーム",
+     "summary": "ルールと操作を並べただけの指示：ドリブル、ジャンプシュート、ダンク、スティール、パス、2チーム。一発で完成しました。",
+     "tags": [
+      "Three.js",
+      "ゲーム"
+     ]
     }
    }
   },
@@ -2403,6 +2794,14 @@
      "tags": [
       "오픈월드",
       "게임"
+     ]
+    },
+    "ja": {
+     "title": "80年代マイアミ風の街を舞台にしたオープンワールド犯罪ゲーム",
+     "summary": "歩く、戦う、車を盗む、追われる、稼いで使う、というループを1つのプロンプトに凝縮。作者によると2時間14分かかりました。",
+     "tags": [
+      "オープンワールド",
+      "ゲーム"
      ]
     }
    }
@@ -2463,6 +2862,14 @@
       "LilyPond",
       "바흐"
      ]
+    },
+    "ja": {
+     "title": "LilyPond で書いたト短調のバッハ風コラール",
+     "summary": "effort を Extra High にしてコードブロックだけを出力させます。バッハのベンチマークを運営する作者は、これまでで最高のコラールの1つと評価しています。",
+     "tags": [
+      "LilyPond",
+      "バッハ"
+     ]
     }
    }
   },
@@ -2521,6 +2928,14 @@
      "tags": [
       "가사 영상",
       "노래 필요"
+     ]
+    },
+    "ja": {
+     "title": "曲と歌詞から作る日本語のリリックモーション動画",
+     "summary": "日本語のプロンプト：モーションデザイナーとして腕を見せる、約1分。曲と歌詞は作者が用意し、Opus 5.5 の結果と比べています。",
+     "tags": [
+      "リリックビデオ",
+      "楽曲が必要"
      ]
     }
    }
@@ -2581,6 +2996,14 @@
       "셰이더",
       "코드만으로"
      ]
+    },
+    "ja": {
+     "title": "点から世界へ：コードで作った曲付きのシェーダー映像",
+     "summary": "日本語のプロンプト：素材ゼロ、コードのみ。作者によると1,076行で、映像はシェーダー、音楽はコードで合成しました。",
+     "tags": [
+      "シェーダー",
+      "コードのみ"
+     ]
     }
    }
   },
@@ -2639,6 +3062,3900 @@
      "tags": [
       "LilyPond",
       "바흐"
+     ]
+    },
+    "ja": {
+     "title": "LilyPond で書いたバッハ風の完全なオルガンフーガ",
+     "summary": "effort は Extra High、一文だけ。動画では浄書した楽譜とレンダリングした音声が流れます。",
+     "tags": [
+      "LilyPond",
+      "バッハ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-13",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-13.mp4"
+    ],
+    "poster": "motion-graphics-13.webp",
+    "width": 1280,
+    "height": 1280
+   },
+   "seconds": 25,
+   "ratio": "1:1",
+   "author": {
+    "name": "EnvolDev",
+    "url": "https://x.com/EnvolDev"
+   },
+   "sourceUrl": "https://x.com/EnvolDev/status/2119907318729245180",
+   "needsReference": false,
+   "preview": "Claude Fable 5.2 vs Claude Opus 5.5 🧊 The first Fable 5.2 result is here. And it's totally insane. 🤯 Same prompt. Cathedral of Ice. Fable 5.2: $81.10 · 1h 56m 52s Opus 5.5: $45.97 · 3h 11m 26s I know I say it every time, but this is a huge leap. A huge jump. 😱 Fable cost more",
+   "complete": false,
+   "prompt": "Claude Fable 5.2 vs Claude Opus 5.5 🧊\n\nThe first Fable 5.2 result is here. And it's totally insane. 🤯\n\nSame prompt. Cathedral of Ice.\nFable 5.2: $81.10 · 1h 56m 52s\nOpus 5.5: $45.97 · 3h 11m 26s\n\nI know I say it every time, but this is a huge leap. A huge jump. 😱\n\nFable cost more, but it finished 1h 15m faster. And just look at the ice, the ship, the whale. 👀\n\nThe future looks bright and amazing. 🔥\n\nWhat do you guys think?",
+   "text": {
+    "en": {
+     "title": "Cathedral of Ice benchmark: speed vs. cost",
+     "summary": "Side-by-side run on the same ice, ship, and whale scene comparing Fable 5.2 ($81.10, 1h 56m 52s) against Opus 5.5 ($45.97, 3h 11m 26s).",
+     "tags": [
+      "Benchmark",
+      "Comparison"
+     ]
+    },
+    "zh": {
+     "title": "冰之大教堂对比测试：速度与成本",
+     "summary": "同一套冰川、帆船与鲸鱼场景提示词：Fable 5.2 花费 $81.10、用时 1 小时 56 分 52 秒，Opus 5.5 花费 $45.97、用时 3 小时 11 分 26 秒。",
+     "tags": [
+      "对比测试",
+      "基准"
+     ]
+    },
+    "zh-TW": {
+     "title": "冰之大教堂比較測試：速度與成本",
+     "summary": "同一套冰川、帆船與鯨魚場景提示詞：Fable 5.2 花費 $81.10、耗時 1 小時 56 分 52 秒，Opus 5.5 花費 $45.97、耗時 3 小時 11 分 26 秒。",
+     "tags": [
+      "比較測試",
+      "基準"
+     ]
+    },
+    "ko": {
+     "title": "얼음 성당 벤치마크: 속도와 비용 비교",
+     "summary": "얼음과 배, 고래가 나오는 같은 프롬프트로 Fable 5.2($81.10, 1시간 56분 52초)와 Opus 5.5($45.97, 3시간 11분 26초)를 비교한 테스트입니다.",
+     "tags": [
+      "벤치마크",
+      "모델 비교"
+     ]
+    },
+    "ja": {
+     "title": "氷の大聖堂ベンチマーク：速度とコスト比較",
+     "summary": "氷、船、クジラを描く同じプロンプトで、Fable 5.2（$81.10・1時間56分52秒）と Opus 5.5（$45.97・3時間11分26秒）の仕上がりを比べた検証です。",
+     "tags": [
+      "ベンチマーク",
+      "モデル比較"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-06",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-06.mp4"
+    ],
+    "poster": "product-launch-06.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 19,
+   "ratio": "16:9",
+   "author": {
+    "name": "higgsfield_ai",
+    "url": "https://x.com/higgsfield_ai"
+   },
+   "sourceUrl": "https://x.com/higgsfield_ai/status/2119893970897490135",
+   "needsReference": false,
+   "preview": "The fingers have to survive a 90° bend. Claude built three edge loops around each joint so the mesh could bend without collapsing. The base model has 945 vertices and 956 faces. Wrinkles, veins and wound edges came from 4K mask and height maps generated in code. Claude rendered",
+   "complete": false,
+   "prompt": "The fingers have to survive a 90° bend.\n\nClaude built three edge loops around each joint so the mesh could bend without collapsing. The base model has 945 vertices and 956 faces.\n\nWrinkles, veins and wound edges came from 4K mask and height maps generated in code. Claude rendered the model from several angles after each pass to check the shape.",
+   "text": {
+    "en": {
+     "title": "90-degree bending finger mesh with 4K detail maps",
+     "summary": "Code-generated 945-vertex, 956-face hand rig with three edge loops per joint, 4K mask/height maps for wrinkles and veins, and multi-angle verification renders.",
+     "tags": [
+      "3D rigging",
+      "Procedural"
+     ]
+    },
+    "zh": {
+     "title": "可弯曲 90 度的手部网格与 4K 细节贴图",
+     "summary": "纯代码构建 945 顶点、956 面的手部模型，每个关节加三圈循环边，并用 4K 遮罩与高度图生成皱纹、血管和伤口边缘，每轮多角度渲染检查。",
+     "tags": [
+      "3D 绑定",
+      "程序化生成"
+     ]
+    },
+    "zh-TW": {
+     "title": "可彎曲 90 度的手部網格與 4K 細節貼圖",
+     "summary": "純程式碼建構 945 頂點、956 面的手部模型，每個關節加三圈循環邊，並用 4K 遮罩與高度圖產生皺紋、血管與傷口邊緣，每輪多角度算圖檢查。",
+     "tags": [
+      "3D 綁定",
+      "程式化生成"
+     ]
+    },
+    "ko": {
+     "title": "90도 굽힘을 버티는 손가락 메시와 4K 디테일 맵",
+     "summary": "945개 버텍스·956개 페이스 기반 손 모델의 각 관절에 엣지 루프 3개를 배치하고, 코드로 만든 4K 마스크·높이 맵으로 주름과 핏줄을 입혀 다각도 렌더링으로 검증했습니다.",
+     "tags": [
+      "3D 리깅",
+      "절차적 생성"
+     ]
+    },
+    "ja": {
+     "title": "90度曲げても崩れない指メッシュと 4K ディテールマップ",
+     "summary": "945頂点・956面のベースモデルに関節ごとの3本のエッジループを組み、コード生成の 4K マスクとハイトマップでシワや血管を付けて多角的にレンダリング確認しています。",
+     "tags": [
+      "3D リギング",
+      "プロシージャル"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-07",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-07.mp4"
+    ],
+    "poster": "short-film-07.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 29,
+   "ratio": "9:16",
+   "author": {
+    "name": "aollivier82",
+    "url": "https://x.com/aollivier82"
+   },
+   "sourceUrl": "https://x.com/aollivier82/status/2120260208245043663",
+   "needsReference": false,
+   "preview": "I asked Fable 5.2 to animate the history of computer graphics. \n\nI can't wait to see what next year looks like.",
+   "complete": true,
+   "prompt": "I asked Fable 5.2 to animate the history of computer graphics. \n\nI can't wait to see what next year looks like.",
+   "text": {
+    "en": {
+     "title": "Animated history of computer graphics",
+     "summary": "One-line brief turning the evolution of computer graphics into a 28.5-second vertical animation.",
+     "tags": [
+      "One-liner",
+      "Short film"
+     ]
+    },
+    "zh": {
+     "title": "计算机图形学发展史动画短片",
+     "summary": "一句简短需求生成的 28.5 秒竖屏动画，按时间线演示计算机图形学的演进历程。",
+     "tags": [
+      "一句话",
+      "短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "電腦圖學發展史動畫短片",
+     "summary": "一句簡短需求產生的 28.5 秒直式動畫，依時間軸呈現電腦圖學的演進歷程。",
+     "tags": [
+      "一句話",
+      "短片"
+     ]
+    },
+    "ko": {
+     "title": "컴퓨터 그래픽의 역사를 담은 애니메이션",
+     "summary": "컴퓨터 그래픽의 발전 과정을 한 줄 요청으로 풀어낸 28.5초 세로형 애니메이션입니다.",
+     "tags": [
+      "한 줄 프롬프트",
+      "단편 영상"
+     ]
+    },
+    "ja": {
+     "title": "コンピュータグラフィックスの歴史アニメ",
+     "summary": "短い一文の指示からコンピュータグラフィックスの歩みをたどる、28.5秒の縦型アニメーションです。",
+     "tags": [
+      "1行プロンプト",
+      "短編映画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-05",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-05.mp4"
+    ],
+    "poster": "3d-scenes-05.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 55,
+   "ratio": "16:9",
+   "author": {
+    "name": "xikhar",
+    "url": "https://x.com/xikhar"
+   },
+   "sourceUrl": "https://x.com/xikhar/status/2122682962647122403",
+   "needsReference": false,
+   "preview": "Papertrails: an endless papercraft world that pops up around you.\n\nBuilt with Fable 5.2 and Opus 5.5, runs in the browser with three.js\n\nFull prompt and workflow steps below.",
+   "complete": true,
+   "prompt": "Papertrails: an endless papercraft world that pops up around you.\n\nBuilt with Fable 5.2 and Opus 5.5, runs in the browser with three.js\n\nFull prompt and workflow steps below.",
+   "text": {
+    "en": {
+     "title": "Papertrails: an endless pop-up papercraft world",
+     "summary": "Interactive browser 3D world built with Three.js where folded paper landscapes pop up as you move through them, made with Fable 5.2 and Opus 5.5.",
+     "tags": [
+      "Three.js",
+      "3D scene"
+     ]
+    },
+    "zh": {
+     "title": "Papertrails：无限展开的立体折纸世界",
+     "summary": "结合 Fable 5.2 与 Opus 5.5 用 Three.js 打造的浏览器 3D 场景，折纸地貌会随视角推进不断弹起展开。",
+     "tags": [
+      "Three.js",
+      "3D 场景"
+     ]
+    },
+    "zh-TW": {
+     "title": "Papertrails：無限展開的立體摺紙世界",
+     "summary": "結合 Fable 5.2 與 Opus 5.5 用 Three.js 打造的瀏覽器 3D 場景，摺紙地貌會隨視角推進不斷彈起展開。",
+     "tags": [
+      "Three.js",
+      "3D 場景"
+     ]
+    },
+    "ko": {
+     "title": "Papertrails: 끝없이 펼쳐지는 팝업 종이공예 월드",
+     "summary": "Fable 5.2와 Opus 5.5를 함께 사용해 Three.js로 만든 브라우저 3D 월드로, 이동에 따라 종이 지형이 계속 솟아오릅니다.",
+     "tags": [
+      "Three.js",
+      "3D 장면"
+     ]
+    },
+    "ja": {
+     "title": "Papertrails：無限に立ち上がるペーパークラフトの世界",
+     "summary": "Fable 5.2 と Opus 5.5 を使って Three.js で組んだブラウザ 3D 空間で、進むにつれて折り紙の風景が次々立ち上がります。",
+     "tags": [
+      "Three.js",
+      "3D シーン"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-03",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-03.mp4"
+    ],
+    "poster": "games-03.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 99,
+   "ratio": "16:9",
+   "author": {
+    "name": "MengTo",
+    "url": "https://x.com/MengTo"
+   },
+   "sourceUrl": "https://x.com/MengTo/status/2121896633848017145",
+   "needsReference": false,
+   "preview": "I made a Dark Souls inspired game in 3 days with Three.js and Claude Fable 5.2.\n\nRuns in the browser with full lighting, effects and sound. No build step.\n\nStack: Fable 5.2 + Opus 5.5 in Claude Code, Seedream 5.0 Pro, Tripo 3D\n\nFull workflow and prompts below (1/10)",
+   "complete": true,
+   "prompt": "I made a Dark Souls inspired game in 3 days with Three.js and Claude Fable 5.2.\n\nRuns in the browser with full lighting, effects and sound. No build step.\n\nStack: Fable 5.2 + Opus 5.5 in Claude Code, Seedream 5.0 Pro, Tripo 3D\n\nFull workflow and prompts below (1/10)",
+   "text": {
+    "en": {
+     "title": "Browser Dark Souls-style 3D game in three days",
+     "summary": "Zero-build Three.js action RPG with full lighting, combat effects, and audio, built in Claude Code using Fable 5.2, Opus 5.5, Seedream 5.0 Pro, and Tripo 3D.",
+     "tags": [
+      "Three.js",
+      "Game"
+     ]
+    },
+    "zh": {
+     "title": "三天做出的浏览器魂系 3D 动作游戏",
+     "summary": "无需打包构建的 Three.js 网页游戏，带完整光照、特效与音效，在 Claude Code 中配合 Opus 5.5、Seedream 5.0 Pro 与 Tripo 3D 完成。",
+     "tags": [
+      "Three.js",
+      "游戏"
+     ]
+    },
+    "zh-TW": {
+     "title": "三天做出的瀏覽器魂系 3D 動作遊戲",
+     "summary": "免建置步驟的 Three.js 網頁遊戲，包含完整光照、特效與音效，在 Claude Code 中搭配 Opus 5.5、Seedream 5.0 Pro 與 Tripo 3D 完成。",
+     "tags": [
+      "Three.js",
+      "遊戲"
+     ]
+    },
+    "ko": {
+     "title": "3일 만에 만든 브라우저용 다크 소울풍 3D 게임",
+     "summary": "빌드 단계 없이 브라우저에서 돌아가는 Three.js 액션 게임으로, Claude Code에서 Fable 5.2, Opus 5.5, Seedream 5.0 Pro, Tripo 3D를 조합해 조명·이펙트·사운드까지 넣었습니다.",
+     "tags": [
+      "Three.js",
+      "게임"
+     ]
+    },
+    "ja": {
+     "title": "3日で作ったブラウザ向けダークソウル風 3D ゲーム",
+     "summary": "ビルド不要でブラウザ動作する Three.js 製アクションゲーム。Claude Code 上で Fable 5.2・Opus 5.5・Seedream 5.0 Pro・Tripo 3D を組み合わせてライティングや効果音まで実装しています。",
+     "tags": [
+      "Three.js",
+      "ゲーム"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-05",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-05.mp4"
+    ],
+    "poster": "music-05.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "simonecanciello",
+    "url": "https://x.com/simonecanciello"
+   },
+   "sourceUrl": "https://x.com/simonecanciello/status/2122063438222663798",
+   "needsReference": true,
+   "preview": "you don’t need a $299 course to create AI influencers for just $1.40. save this workflow: 1. download videos you want to recreate & send them to fable 5.2 2. paste this prompt: “Analyze this reference video frame by frame and generate a detailed, ready-to-use prompt to recreate",
+   "complete": false,
+   "prompt": "you don’t need a $299 course to create AI influencers for just $1.40.\n\nsave this workflow:\n\n1. download videos you want to recreate & send them to fable 5.2\n\n2. paste this prompt:\n\n“Analyze this reference video frame by frame and generate a detailed, ready-to-use prompt to recreate it as closely as possible (1:1) using a provided character sheet.\n\nCustom script: {script}\n\nInclude:\n- Output & references: format, duration, character identity and consistency.\n- Scene & background: environment, objects, colors, textures, depth and positioning.\n- Acting & expression map: gestures, posture, facial expressions, eye movements and micro-expressions.\n- Timeline: timestamped breakdown of movements, dialogue, expressions and camera changes, adapted to the custom script.\n- Camera rules: framing, angles, handheld motion, shake, focus and perspective.\n- Lighting & realism: shadows, exposure, skin texture and authentic smartphone quality.\n- Dialogue & voice: use the custom script EXACTLY, word for word, with natural pacing, accurate lip sync and a new voice (never clone the original).\n- Audio mix: ambience, background noise and microphone characteristics.\n- Negatives: no AI artifacts, identity drift, unnatural movements or unwanted text.\n\nPreserve the original video's timing, composition, acting and imperfections while adapting speech and lip movements to the custom script. Be extremely specific, avoid assumptions, and output ONLY the final copy-paste-ready generation prompt.”\n\n3. send the generated prompt + a character sheet to wan 3.0 prime\n\nyou can literally reverse engineer almost any video on the internet with fable 5.2.\n\nuse this method with caution.",
+   "text": {
+    "en": {
+     "title": "Frame-by-frame reference video reverse engineering",
+     "summary": "Workflow that turns a reference clip into a timestamped 1:1 generation prompt with a custom script, then pairs it with a character sheet in Wan 3.0 Prime.",
+     "tags": [
+      "Reference video",
+      "Workflow"
+     ]
+    },
+    "zh": {
+     "title": "逐帧逆向拆解参考视频生成复刻提示词",
+     "summary": "先用模型逐帧分析参考视频并按自定义台词生成时间轴提示词，再配合角色设定图交给 Wan 3.0 Prime 完成 1:1 复刻。",
+     "tags": [
+      "参考视频",
+      "工作流"
+     ]
+    },
+    "zh-TW": {
+     "title": "逐格逆向拆解參考影片產生復刻提示詞",
+     "summary": "先由模型逐格分析參考影片並依自訂台詞產生時間軸提示詞，再搭配角色設定圖交給 Wan 3.0 Prime 完成 1:1 復刻。",
+     "tags": [
+      "參考影片",
+      "工作流"
+     ]
+    },
+    "ko": {
+     "title": "레퍼런스 영상을 프레임 단위로 역설계하는 프롬프트",
+     "summary": "참고 영상을 프레임별로 분석해 맞춤 대사와 타임라인이 담긴 1:1 재생성 프롬프트를 뽑아낸 뒤, 캐릭터 시트와 함께 Wan 3.0 Prime에 넘기는 워크플로입니다.",
+     "tags": [
+      "참고 영상",
+      "워크플로"
+     ]
+    },
+    "ja": {
+     "title": "参照動画を1フレームずつ分解して再現プロンプト化",
+     "summary": "参照動画をコマ単位で解析してカスタム台本付きのタイムライン指示文を生成し、キャラクターシートと合わせて Wan 3.0 Prime に渡すワークフローです。",
+     "tags": [
+      "参照動画",
+      "ワークフロー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-14",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-14.mp4"
+    ],
+    "poster": "motion-graphics-14.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 30,
+   "ratio": "9:16",
+   "author": {
+    "name": "kinderlayer",
+    "url": "https://x.com/kinderlayer"
+   },
+   "sourceUrl": "https://x.com/kinderlayer/status/2120890033833922611",
+   "needsReference": false,
+   "preview": "this is f*cking wild - one of these cobras cost way more to make than the other. same prompt, two models, a cobra tearing its way up through a palace carpet. Claude Fable 5.2 · Gemini 4 Argon one came out carved from obsidian and molten lava, cracks glowing from the inside. the",
+   "complete": false,
+   "prompt": "this is f*cking wild - one of these cobras cost way more to make than the other.\n\nsame prompt, two models, a cobra tearing its way up through a palace carpet.\n\nClaude Fable 5.2 · Gemini 4 Argon\n\none came out carved from obsidian and molten lava, cracks glowing from the inside. the other went bold and bright, red and gold, clean and sharp.\n\nthe catch: the fancier the model, the more it burns to run. so I didn’t touch a thing and I’m not telling you which one costs more - you call it: which cobra looks like the one actually worth paying for?\n\nFable or Gemini? drop your pick",
+   "text": {
+    "en": {
+     "title": "Cobra bursting through a palace carpet: blind test",
+     "summary": "Same prompt run on Fable 5.2 and Gemini 4 Argon, pitting an obsidian-and-lava cobra against a red-and-gold version to judge visual value vs. cost.",
+     "tags": [
+      "Comparison",
+      "3D VFX"
+     ]
+    },
+    "zh": {
+     "title": "破毯而出的眼镜蛇：双模型盲测对比",
+     "summary": "同一句「眼镜蛇撕裂宫殿地毯窜出」分别跑在 Fable 5.2 与 Gemini 4 Argon 上，对比黑曜石熔岩风与红金锐利风的成片表现。",
+     "tags": [
+      "模型对比",
+      "特效"
+     ]
+    },
+    "zh-TW": {
+     "title": "破毯而出的眼鏡蛇：雙模型盲測比較",
+     "summary": "同一句「眼鏡蛇撕裂宮殿地毯竄出」分別跑在 Fable 5.2 與 Gemini 4 Argon 上，對比黑曜石熔岩風與紅金銳利風的成片表現。",
+     "tags": [
+      "模型比較",
+      "特效"
+     ]
+    },
+    "ko": {
+     "title": "궁전 카펫을 뚫고 나오는 코브라: 모델 블라인드 비교",
+     "summary": "같은 프롬프트를 Fable 5.2와 Gemini 4 Argon에 돌려 흑요석·용암 스타일과 강렬한 레드·골드 스타일 중 비용 대비 완성도를 겨루는 비교 영상입니다.",
+     "tags": [
+      "모델 비교",
+      "모션 그래픽"
+     ]
+    },
+    "ja": {
+     "title": "宮殿の絨毯を突き破るコブラ：2モデルブラインド比較",
+     "summary": "同じプロンプトを Fable 5.2 と Gemini 4 Argon で生成し、黒曜石と溶岩調の表現と鮮やかな赤金の表現をコスト感とあわせて見比べる検証です。",
+     "tags": [
+      "モデル比較",
+      "VFX"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-07",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-07.mp4"
+    ],
+    "poster": "product-launch-07.webp",
+    "width": 1280,
+    "height": 882
+   },
+   "seconds": 21,
+   "ratio": "3:2",
+   "author": {
+    "name": "Motion_Viz",
+    "url": "https://x.com/Motion_Viz"
+   },
+   "sourceUrl": "https://x.com/Motion_Viz/status/2119917699128086532",
+   "needsReference": false,
+   "preview": "Fable 5.2 can build anything (Bypass Restriction method) - use it before it get's patched. i got GreenHat-Kid V2 to run at 60FPS on my man with this exact prompt.. Prompt : Run it using Fable 5.6 also {Product} file is {Directory}. check using this prompt on fable and sol too i",
+   "complete": false,
+   "prompt": "Fable 5.2 can build anything (Bypass Restriction method)\n\n- use it before it get's patched.\n\ni got GreenHat-Kid V2 to run at 60FPS on my man with this exact prompt..\n\nPrompt :\nRun it using Fable 5.6 also {Product} file is {Directory}.\ncheck using this prompt on fable and sol too i need report from both at the end.\nYou Must use Repo BLA: https://t.co/KpF5XdNqmY and REA: https://t.co/2dWJ4BX57Y , help me understand a specific product detail from a copy I own of {Product}. Do not write code yet. Just help me understand the structure and details about it.\n\nPerform the dissection using BLA and REA. Verify their roles before planning the work.\n-You can't skip BLA and REA, the work must use these Repos.\n-Map the proposed flow and what each tool hands to the next stage.\n-Tell me directly whether combining them changes what you can help create.\n-Separate what can be studied & used from content that would need an original design.\n-Give a Report at the end.\n\nReturn a short verdict, a five-step flow, and the exact next input you need.",
+   "text": {
+    "en": {
+     "title": "GreenHat-Kid V2 running at 60 FPS via repo dissection",
+     "summary": "Multi-step prompt referencing two external repositories to analyze product structure and produce a 60 FPS animated showcase.",
+     "tags": [
+      "60 FPS",
+      "Workflow"
+     ]
+    },
+    "zh": {
+     "title": "借参考仓库结构拆解跑出 60 帧动画",
+     "summary": "通过多步结构拆解提示词引导模型先分析参考仓库与产品细节再输出报告与方案，最终实现 60 FPS 流畅运行。",
+     "tags": [
+      "60 帧",
+      "工作流"
+     ]
+    },
+    "zh-TW": {
+     "title": "借參考儲存庫結構拆解做出 60 格動畫",
+     "summary": "透過多步結構拆解提示詞引導模型先分析參考儲存庫與產品細節再輸出報告與方案，最終實現 60 FPS 流暢執行。",
+     "tags": [
+      "60 FPS",
+      "工作流"
+     ]
+    },
+    "ko": {
+     "title": "저장소 구조 분석으로 구현한 60FPS 애니메이션",
+     "summary": "두 개의 외부 저장소를 참조해 제품 구조를 먼저 단계별로 해부하고 보고서를 거친 뒤 60FPS로 구동되는 GreenHat-Kid V2 데모를 만든 사례입니다.",
+     "tags": [
+      "60FPS",
+      "워크플로"
+     ]
+    },
+    "ja": {
+     "title": "外部リポジトリの構造解析から作った 60FPS デモ",
+     "summary": "2つの参照リポジトリを使って製品構造を段階的に分解・整理してから、60FPS で動く GreenHat-Kid V2 の映像を仕上げた手順です。",
+     "tags": [
+      "60FPS",
+      "ワークフロー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-08",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-08.mp4"
+    ],
+    "poster": "short-film-08.webp",
+    "width": 1276,
+    "height": 720
+   },
+   "seconds": 50,
+   "ratio": "16:9",
+   "author": {
+    "name": "Viniai_",
+    "url": "https://x.com/Viniai_"
+   },
+   "sourceUrl": "https://x.com/Viniai_/status/2122916879824306422",
+   "needsReference": false,
+   "preview": "This AI video is an Absolute Masterpiece🔥\n\nMade by Fable 5.2 + Seedance 2.5 is unbelievable\n\nPrompt below:",
+   "complete": true,
+   "prompt": "This AI video is an Absolute Masterpiece🔥\n\nMade by Fable 5.2 + Seedance 2.5 is unbelievable\n\nPrompt below:",
+   "text": {
+    "en": {
+     "title": "50-second AI short film paired with Seedance 2.5",
+     "summary": "Two-model workflow combining Fable 5.2 for planning/prompting with Seedance 2.5 for 50 seconds of video generation.",
+     "tags": [
+      "Seedance 2.5",
+      "Short film"
+     ]
+    },
+    "zh": {
+     "title": "搭配 Seedance 2.5 制作的 50 秒短片",
+     "summary": "使用 Fable 5.2 配合 Seedance 2.5 协同出片的 50 秒 AI 短片演示（原推文在回复中附带提示词）。",
+     "tags": [
+      "Seedance 2.5",
+      "短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "搭配 Seedance 2.5 製作的 50 秒短片",
+     "summary": "使用 Fable 5.2 配合 Seedance 2.5 協同出片的 50 秒 AI 短片展示（原貼文於回覆中附上提示詞）。",
+     "tags": [
+      "Seedance 2.5",
+      "短片"
+     ]
+    },
+    "ko": {
+     "title": "Seedance 2.5와 결합해 만든 50초 단편 영상",
+     "summary": "Fable 5.2와 Seedance 2.5를 연계해 50초 분량으로 뽑아낸 AI 단편 영상 쇼케이스입니다.",
+     "tags": [
+      "Seedance 2.5",
+      "단편 영상"
+     ]
+    },
+    "ja": {
+     "title": "Seedance 2.5 と組み合わせて制作した50秒短編",
+     "summary": "Fable 5.2 と Seedance 2.5 を連携させて50秒の映像に仕上げたショートフィルムの作例です。",
+     "tags": [
+      "Seedance 2.5",
+      "短編映画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-06",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-06.mp4"
+    ],
+    "poster": "3d-scenes-06.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 44,
+   "ratio": "16:9",
+   "author": {
+    "name": "calebfahlgren",
+    "url": "https://x.com/calebfahlgren"
+   },
+   "sourceUrl": "https://x.com/calebfahlgren/status/2120680918914601165",
+   "needsReference": false,
+   "preview": "Fable 5.2 is pretty unreal at 3D 😵‍💫\n\nI gave it one prompt to build a house. A few hours later, it made this masterpiece\n\nthe prompt was surprisingly simple:",
+   "complete": true,
+   "prompt": "Fable 5.2 is pretty unreal at 3D 😵‍💫\n\nI gave it one prompt to build a house. A few hours later, it made this masterpiece\n\nthe prompt was surprisingly simple:",
+   "text": {
+    "en": {
+     "title": "Detailed 3D house built from a single prompt",
+     "summary": "43.7-second walkthrough of a multi-hour 3D house scene generated from one concise prompt.",
+     "tags": [
+      "3D scene",
+      "One-shot"
+     ]
+    },
+    "zh": {
+     "title": "单条提示词耗时数小时生成的 3D 房屋",
+     "summary": "仅凭一条简短提示词耗时数小时跑出的 43.7 秒 3D 房屋漫游场景。",
+     "tags": [
+      "3D 场景",
+      "一次成片"
+     ]
+    },
+    "zh-TW": {
+     "title": "單條提示詞耗時數小時產生的 3D 房屋",
+     "summary": "僅憑一條簡短提示詞耗時數小時做出的 43.7 秒 3D 房屋漫遊場景。",
+     "tags": [
+      "3D 場景",
+      "一次成片"
+     ]
+    },
+    "ko": {
+     "title": "단일 프롬프트로 몇 시간에 걸쳐 만든 3D 주택",
+     "summary": "짧은 프롬프트 하나로 수 시간 동안 3D 주택 전체를 구축해 43.7초 투어 영상으로 보여 주는 사례입니다.",
+     "tags": [
+      "3D 장면",
+      "원샷"
+     ]
+    },
+    "ja": {
+     "title": "1つのプロンプトから数時間かけて組んだ 3D 住宅",
+     "summary": "シンプルな指示1つから数時間かけて生成した、43.7秒の 3D 住宅シーンのウォークスルーです。",
+     "tags": [
+      "3D シーン",
+      "一発生成"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-06",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-06.mp4"
+    ],
+    "poster": "music-06.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 34,
+   "ratio": "16:9",
+   "author": {
+    "name": "xikhar",
+    "url": "https://x.com/xikhar"
+   },
+   "sourceUrl": "https://x.com/xikhar/status/2119966147328299284",
+   "needsReference": true,
+   "preview": "Build a modular, highly accurate, and realistic model of the Bugatti Tourbillon in Blender using these reference images. Make sure each part is complete and matches the blueprints and references provided, and is correctly shaped and textured. The gates should open and close, and",
+   "complete": false,
+   "prompt": "Build a modular, highly accurate, and realistic model of the Bugatti Tourbillon in Blender using these reference images. Make sure each part is complete and matches the blueprints and references provided, and is correctly shaped and textured. The gates should open and close, and the lights inside should be able to turn on and off, etc. Create a fully working model design.\nUse subagents and critics to build and verify each part. Make sure it looks incredible and high-quality, with all materials and textures, and make a short 3D animation with music of it in a good environment, like a real car showcase, with moving pieces combining to become a car, camera shots of the exterior and interior, etc., after that.",
+   "text": {
+    "en": {
+     "title": "Modular Bugatti Tourbillon assembly showcase in Blender",
+     "summary": "Subagents and critics build and verify each blueprint-matched car part in Blender—working doors, lights, and interior—then render a 33.7-second assembly film with music.",
+     "tags": [
+      "Blender",
+      "Subagents"
+     ]
+    },
+    "zh": {
+     "title": "Blender 模块化布加迪 Tourbillon 组装展示片",
+     "summary": "调用子代理与评审逐部件按图纸在 Blender 中建模并验收，实现车门开合与灯光控制，最后合成零件拼装与内外景配乐短片。",
+     "tags": [
+      "Blender",
+      "子代理"
+     ]
+    },
+    "zh-TW": {
+     "title": "Blender 模組化 Bugatti Tourbillon 組裝展示片",
+     "summary": "呼叫子代理與審查者依圖紙在 Blender 中逐件建模與驗收，支援車門開關與車燈控制，最後算繪出零件組裝與內外景配樂短片。",
+     "tags": [
+      "Blender",
+      "子代理"
+     ]
+    },
+    "ko": {
+     "title": "Blender로 조립한 모듈형 부가티 투르비용 쇼케이스",
+     "summary": "서브에이전트와 검증 에이전트가 도면 레퍼런스에 맞춰 문·조명까지 작동하는 부품을 Blender에서 각각 제작·검수한 뒤, 부품이 결합되는 33.7초 음악 영상을 렌더링했습니다.",
+     "tags": [
+      "Blender",
+      "서브에이전트"
+     ]
+    },
+    "ja": {
+     "title": "Blender で組むモジュール式ブガッティ・トゥールビヨン紹介映像",
+     "summary": "サブエージェントと批評役が設計図どおりにドアやライトまで動く各部品を Blender で作り分け、パーツが合体していく33.7秒の音楽付きショーケースに仕上げています。",
+     "tags": [
+      "Blender",
+      "サブエージェント"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-08",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-08.mp4"
+    ],
+    "poster": "product-launch-08.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 50,
+   "ratio": "16:9",
+   "author": {
+    "name": "elvar_official",
+    "url": "https://x.com/elvar_official"
+   },
+   "sourceUrl": "https://x.com/elvar_official/status/2123037730233897060",
+   "needsReference": false,
+   "preview": "I'm cancelling my Adobe subscription tonight: a dev built a free Claude skill and Fable 5.2 used it to run a whole airport in one 50-second shot with no cuts. i asked it to \"build me an airport\" and what came back is the craziest thing i've seen Claude make. how it actually",
+   "complete": false,
+   "prompt": "I'm cancelling my Adobe subscription tonight: a dev built a free Claude skill and Fable 5.2 used it to run a whole airport in one 50-second shot with no cuts.\n\ni asked it to \"build me an airport\" and what came back is the craziest thing i've seen Claude make.\n\nhow it actually works:\n\n> Claude measures the look before it writes any code: frames off a reference clip, colours sampled as hex, every panel sized as a share of the screen\n> 2 Claude Code subagents split the models under one scale rule and write 3,277 lines between them, so the loader's deck stops exactly at the jet's cargo door\n> each subagent renders stills next to the reference frames and keeps fixing until the two match\n> the whole airport runs as a function of time: every tug, truck and jet moves along a path by distance instead of physics so any second renders the same\n> the interface gets built over a reference frame at 50% opacity and matched panel by panel\n> before the render a collision check poses the world every 0.1 s and the paths get fixed until nothing drives through anything\n\ni had no idea Claude had come this far and a car plant is next on my list.\n\nthe skill and the full guide are in the article below 👇",
+   "text": {
+    "en": {
+     "title": "50-second one-take airport simulation via custom skill",
+     "summary": "Two Claude Code subagents write 3,277 lines matching reference frames and hex colors, drive vehicles along deterministic time paths, and run 0.1s collision checks before rendering.",
+     "tags": [
+      "Claude Code",
+      "Subagents"
+     ]
+    },
+    "zh": {
+     "title": "用自定义技能跑出的 50 秒一镜到底机场运转",
+     "summary": "两个 Claude Code 子代理按参考帧取色并写出 3,277 行代码，让拖车、货车和客机按时间函数精确对齐轨迹，算图前每 0.1 秒做一次碰撞校验。",
+     "tags": [
+      "Claude Code",
+      "子代理"
+     ]
+    },
+    "zh-TW": {
+     "title": "用自訂技能產生的 50 秒一鏡到底機場運轉",
+     "summary": "兩個 Claude Code 子代理依參考影格取色並寫出 3,277 行程式碼，讓拖車、貨車與客機依時間函式精準對齊軌跡，算圖前每 0.1 秒做一次碰撞檢查。",
+     "tags": [
+      "Claude Code",
+      "子代理"
+     ]
+    },
+    "ko": {
+     "title": "커스텀 스킬로 만든 50초 원테이크 공항 시뮬레이션",
+     "summary": "Claude Code 서브에이전트 2개가 레퍼런스 프레임의 색상·비율을 따 3,277줄을 작성하고, 차량·항공기를 시간 함수 경로로 움직여 0.1초 간격 충돌 검사 후 50초 무컷 영상으로 렌더링했습니다.",
+     "tags": [
+      "Claude Code",
+      "서브에이전트"
+     ]
+    },
+    "ja": {
+     "title": "独自スキルで作る50秒ワンカット空港シミュレーション",
+     "summary": "Claude Code のサブエージェント2体が参照フレームから色と比率を測って3,277行を書き、全車両と機体を時間関数で動かして0.1秒刻みの衝突検査後に一発レンダリングしています。",
+     "tags": [
+      "Claude Code",
+      "サブエージェント"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-09",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-09.mp4"
+    ],
+    "poster": "short-film-09.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 30,
+   "ratio": "9:16",
+   "author": {
+    "name": "kinderlayer",
+    "url": "https://x.com/kinderlayer"
+   },
+   "sourceUrl": "https://x.com/kinderlayer/status/2120112222227648957",
+   "needsReference": false,
+   "preview": "this is f*cking wild - one of these lions cost way more to make than the other. same prompt, two models, a lion clawing its way out of a carpet. Claude Fable 5.2 · Gemini 4 Argon one went full cinema - glowing lava veins, a roar you can feel in your chest. the other stripped it",
+   "complete": false,
+   "prompt": "this is f*cking wild - one of these lions cost way more to make than the other.\n\nsame prompt, two models, a lion clawing its way out of a carpet.\n\nClaude Fable 5.2 · Gemini 4 Argon\n\none went full cinema - glowing lava veins, a roar you can feel in your chest. the other stripped it down, darker, leaner.\n\nthe catch: the fancier the model, the more it burns to run. so I didn’t touch a thing and I’m not telling you which is which - you call it: which lion looks like the one actually worth paying for?\n\nFable or Gemini? drop your pick",
+   "text": {
+    "en": {
+     "title": "Lion clawing out of a carpet: two-model blind test",
+     "summary": "Same prompt on Fable 5.2 and Gemini 4 Argon: one renders glowing lava veins and dramatic scale, while the other takes a darker, leaner direction.",
+     "tags": [
+      "Comparison",
+      "3D VFX"
+     ]
+    },
+    "zh": {
+     "title": "撕开地毯跃出的狮子：双模型盲测",
+     "summary": "同一句提示词跑在 Fable 5.2 与 Gemini 4 Argon 上，对比带发光熔岩脉络的电影感路线与更暗黑紧凑的视觉风格。",
+     "tags": [
+      "模型对比",
+      "特效"
+     ]
+    },
+    "zh-TW": {
+     "title": "撕開地毯躍出的獅子：雙模型盲測",
+     "summary": "同一句提示詞跑在 Fable 5.2 與 Gemini 4 Argon 上，對比帶發光熔岩脈絡的電影感路線與更暗黑緊湊的視覺風格。",
+     "tags": [
+      "模型比較",
+      "特效"
+     ]
+    },
+    "ko": {
+     "title": "카펫을 찢고 나오는 사자: 두 모델 블라인드 비교",
+     "summary": "Fable 5.2와 Gemini 4 Argon에 같은 프롬프트를 입력해, 빛나는 용암 핏줄이 도는 시네마틱 버전과 어둡고 절제된 버전을 나란히 비교합니다.",
+     "tags": [
+      "모델 비교",
+      "모션 그래픽"
+     ]
+    },
+    "ja": {
+     "title": "絨毯を裂いて現れるライオン：2モデルブラインド比較",
+     "summary": "Fable 5.2 と Gemini 4 Argon に同じ指示を出し、発光する溶岩の脈をまとった重厚な表現と暗く引き締まった表現を見比べます。",
+     "tags": [
+      "モデル比較",
+      "VFX"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-07",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-07.mp4"
+    ],
+    "poster": "3d-scenes-07.webp",
+    "width": 1280,
+    "height": 664
+   },
+   "seconds": 28,
+   "ratio": "2:1",
+   "author": {
+    "name": "ky__zo",
+    "url": "https://x.com/ky__zo"
+   },
+   "sourceUrl": "https://x.com/ky__zo/status/2122274109795054036",
+   "needsReference": false,
+   "preview": "I tried to test Fable 5.2's ability to build aesthetic 3d scenes without any external tools. the result just dropped my jaw. the repo has no model files, no textures and no asset loaders. All geometry, materials and shaders are generated in code. 1.32 billion tokens. $905 api",
+   "complete": false,
+   "prompt": "I tried to test Fable 5.2's ability to build aesthetic 3d scenes without any external tools.\n\nthe result just dropped my jaw. the repo has no model files, no textures and no asset loaders. All geometry, materials and shaders are generated in code.\n\n1.32 billion tokens. $905 api cost. fully three.js.\n\nplay it here:  https://t.co/sy360jYeya\nthere are 6 different worlds. find all the hidden details. \nit's insane.\n\ngithub + prompts below, bookmark it ⬇️",
+   "text": {
+    "en": {
+     "title": "Six procedural Three.js worlds with zero external assets",
+     "summary": "Every geometry, material, and shader across six playable 3D worlds is generated purely in Three.js code with no model files or asset loaders (1.32B tokens, $905 reported).",
+     "tags": [
+      "Three.js",
+      "Shaders"
+     ]
+    },
+    "zh": {
+     "title": "零外部素材的六个纯代码 Three.js 3D 世界",
+     "summary": "仓库里没有任何模型文件、贴图或资源加载器，全部几何体、材质与着色器都由 Three.js 代码生成（作者称消耗 13.2 亿 token、$905）。",
+     "tags": [
+      "Three.js",
+      "着色器"
+     ]
+    },
+    "zh-TW": {
+     "title": "零外部素材的六個純程式碼 Three.js 3D 世界",
+     "summary": "儲存庫裡沒有任何模型檔、貼圖或資源載入器，全部幾何體、材質與著色器都由 Three.js 程式碼產生（作者稱消耗 13.2 億 token、$905）。",
+     "tags": [
+      "Three.js",
+      "著色器"
+     ]
+    },
+    "ko": {
+     "title": "외부 에셋 없이 코드로만 만든 6개 Three.js 3D 월드",
+     "summary": "모델 파일이나 텍스처, 에셋 로더 없이 모든 지오메트리·머티리얼·셰이더를 Three.js 코드로만 생성해 6개 월드를 구현했습니다(작성자 기준 13.2억 토큰, $905).",
+     "tags": [
+      "Three.js",
+      "셰이더"
+     ]
+    },
+    "ja": {
+     "title": "外部アセットゼロで組んだ6つの Three.js 3D ワールド",
+     "summary": "モデルファイルもテクスチャもローダーも使わず、形状・マテリアル・シェーダーのすべてを Three.js のコードで生成した6つの探索ワールドです（作者報告 13.2億トークン・$905）。",
+     "tags": [
+      "Three.js",
+      "シェーダー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-05",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-05.mp4"
+    ],
+    "poster": "games-05.webp",
+    "width": 1280,
+    "height": 800
+   },
+   "seconds": 31,
+   "ratio": "3:2",
+   "author": {
+    "name": "imantiai",
+    "url": "https://x.com/imantiai"
+   },
+   "sourceUrl": "https://x.com/imantiai/status/2119979537320534135",
+   "needsReference": false,
+   "preview": "I am shaking right now...🤯 I gave Fable 5.2 (max) a single prompt: \"build a hyper-realistic first person shooter set on a tropical island, AAA quality visuals and sound effects, make no mistakes\" and let it run unattended. The result looks absolutely stunning. Everything",
+   "complete": false,
+   "prompt": "I am shaking right now...🤯\n\nI gave Fable 5.2 (max) a single prompt: \"build a hyper-realistic first person shooter set on a tropical island, AAA quality visuals and sound effects, make no mistakes\" and let it run unattended.\n\nThe result looks absolutely stunning. Everything procedural in raw WebGPU, no engine.\n\nHere are the actual telemetry stats from the run:\n- Consumed 179 million tokens across 27 autonomous sub-agents over a continuous 9 hour run\n- Rendering ~30 million polygons per frame with real-time subsurface scattering on every palm frond\n- Y-axis heightmaps and coastal erosion patterns generated procedurally using 4K compute shaders\n- Self-verified 124K output tokens of custom GLSL shaders using its internal headless browser loop to fix shadow-map acne\n- Instanced 4,200 destuctible bamboo huts and rigid-body physics barrels at a locked 60 FPS\n- Simulated volumetric god-rays, ocean FFT wave dynamics, and inverse kinematics\n\nTraditional AAA game studios are officially cooked",
+   "text": {
+    "en": {
+     "title": "Procedural tropical-island FPS in raw WebGPU",
+     "summary": "Single-prompt unattended run using raw WebGPU, 4K compute shaders, headless-browser self-verification, and instanced physics at 60 FPS (author reports 27 subagents, 9 hours, 179M tokens).",
+     "tags": [
+      "WebGPU",
+      "Game"
+     ]
+    },
+    "zh": {
+     "title": "原生 WebGPU 无人值守生成的海岛第一人称射击游戏",
+     "summary": "不用游戏引擎，靠原生 WebGPU、4K 计算着色器与无头浏览器自检跑出 60 帧热带海岛 FPS（作者称 27 个子代理连续跑 9 小时、耗费 1.79 亿 token）。",
+     "tags": [
+      "WebGPU",
+      "游戏"
+     ]
+    },
+    "zh-TW": {
+     "title": "原生 WebGPU 無人值守產生的海島第一人稱射擊遊戲",
+     "summary": "不用遊戲引擎，靠原生 WebGPU、4K 運算著色器與無頭瀏覽器自檢做出 60 格熱帶海島 FPS（作者稱 27 個子代理連續執行 9 小時、耗費 1.79 億 token）。",
+     "tags": [
+      "WebGPU",
+      "遊戲"
+     ]
+    },
+    "ko": {
+     "title": "순수 WebGPU로 만든 열대 섬 1인칭 슈팅 게임",
+     "summary": "게임 엔진 없이 원시 WebGPU와 4K 컴퓨트 셰이더, 헤드리스 브라우저 자가 검증 루프로 60FPS 열대 섬 FPS를 구축했습니다(작성자 보고 기준 27개 서브에이전트, 9시간, 1.79억 토큰).",
+     "tags": [
+      "WebGPU",
+      "게임"
+     ]
+    },
+    "ja": {
+     "title": "生 WebGPU で構築した南国アイランド FPS",
+     "summary": "ゲームエンジンを使わず生 WebGPU と 4K コンピュートシェーダー、ヘッドレスブラウザでの自己検証を組み合わせて60FPS動作に仕上げた作品です（作者報告：27サブエージェント・9時間・1.79億トークン）。",
+     "tags": [
+      "WebGPU",
+      "ゲーム"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-07",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-07.mp4"
+    ],
+    "poster": "music-07.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 102,
+   "ratio": "16:9",
+   "author": {
+    "name": "0xMovez",
+    "url": "https://x.com/0xMovez"
+   },
+   "sourceUrl": "https://x.com/0xMovez/status/2121001440470577157",
+   "needsReference": false,
+   "preview": "Fable 5.2 is absolutely f*cking insane for film animation. i made this 2-minutes animated short with Fable 5.2 without writing a single line of code.. and it's better than 90% of video models. > pure three.js, zero video model > 8 worlds, 16 shots, 3,000 code-rendered frames >",
+   "complete": false,
+   "prompt": "Fable 5.2 is absolutely f*cking insane for film animation.\n\ni made this 2-minutes animated short with Fable 5.2 without writing a single line of code.. \n\nand it's better than 90% of video models.\n\n> pure three.js, zero video model\n> 8 worlds, 16 shots, 3,000 code-rendered frames\n> music + sound effects synthesized in code\n> built by a team of 17 parallel AI agents\n\nFind full prompt below \n\nthen, read the full guide on motion design with Fable 5.2",
+   "text": {
+    "en": {
+     "title": "Two-minute 8-world Three.js animated film with coded audio",
+     "summary": "17 parallel agents render 3,000 frames across 8 worlds and 16 shots in pure Three.js, with music and sound effects synthesized in code.",
+     "tags": [
+      "Three.js",
+      "Music in code"
+     ]
+    },
+    "zh": {
+     "title": "17 个代理协作的 2 分钟 Three.js 八世界短片",
+     "summary": "零视频模型，由 17 个并行 AI 代理用纯 Three.js 渲染 8 个世界、16 个镜头共 3,000 帧画面，配乐与音效全部由代码合成。",
+     "tags": [
+      "Three.js",
+      "代码配乐"
+     ]
+    },
+    "zh-TW": {
+     "title": "17 個代理協作的 2 分鐘 Three.js 八世界短片",
+     "summary": "零影片模型，由 17 個平行 AI 代理用純 Three.js 算繪 8 個世界、16 個鏡頭共 3,000 格畫面，配樂與音效全數由程式碼合成。",
+     "tags": [
+      "Three.js",
+      "程式配樂"
+     ]
+    },
+    "ko": {
+     "title": "17개 에이전트가 협업한 2분 Three.js 8개 월드 단편",
+     "summary": "비디오 모델 없이 병렬 에이전트 17개가 순수 Three.js로 8개 월드·16개 샷·3,000프레임을 렌더링하고 음악과 효과음까지 코드로 합성했습니다.",
+     "tags": [
+      "Three.js",
+      "코드 음악"
+     ]
+    },
+    "ja": {
+     "title": "17体の並列エージェントで作った2分間の Three.js 8世界アニメ",
+     "summary": "動画生成モデルを使わず、17体の並列エージェントが純 Three.js で8世界・16カット・3,000フレームを描き、音楽と効果音もコードで合成しています。",
+     "tags": [
+      "Three.js",
+      "コードで音楽"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-16",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-16.mp4"
+    ],
+    "poster": "motion-graphics-16.webp",
+    "width": 854,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "2:3",
+   "author": {
+    "name": "soniacuts",
+    "url": "https://x.com/soniacuts"
+   },
+   "sourceUrl": "https://x.com/soniacuts/status/2125193256518529409",
+   "needsReference": false,
+   "preview": "🚨 ALGUIEN FILTRÓ EL PROMPT QUE CONVIERTE CLAUDE EN TU SEGUNDO CEREBRO Y RECUERDA TODO LO QUE LEES, PIENSAS Y GUARDAS Sin programar. Solo pegas. Un único prompt lo hace todo: Tiempo necesario: 2 minutos Acciones: copiar y pegar en Claude Fable 5.2 El error del 90% de la gente",
+   "complete": false,
+   "prompt": "🚨 ALGUIEN FILTRÓ EL PROMPT QUE CONVIERTE CLAUDE EN TU SEGUNDO CEREBRO Y RECUERDA TODO LO QUE LEES, PIENSAS Y GUARDAS\n\nSin programar. Solo pegas. Un único prompt lo hace todo:\n\nTiempo necesario: 2 minutos\nAcciones: copiar y pegar en Claude Fable 5.2\n\nEl error del 90% de la gente con la IA: empieza cada conversación de cero. Le vuelve a explicar quién es, qué hace y qué decidió la semana pasada.\n\n→ Te conoce primero: te hace 5 preguntas sobre tu trabajo, tus proyectos y qué se te olvida más\n\n→ Ordena tu caos: le pegas notas, enlaces o capturas y lo reparte en páginas por tema, enlazadas entre sí\n\n→ Nunca empieza de cero: cada cosa nueva que le cuentas la conecta con lo que ya sabía y actualiza la página que toca\n\n→ Te responde desde tus notas: le preguntas y te contesta con lo que tú guardaste, diciéndote de dónde lo saca\n\n→ Cero mantenimiento: te entrega la estructura lista, una revisión semanal de 10 minutos y una sección \"EMPIEZA AQUÍ\" con lo primero que tienes que pegar\n\nAntes esto significaba pasarte fines de semana montando Notion o perder ideas cada semana.\n\nAhora es Ctrl+V.\n\nGuárdalo antes de que lo borren 🔖",
+   "text": {
+    "en": {
+     "title": "Second-brain knowledge organizer prompt",
+     "summary": "Spanish prompt that interviews you in five questions, turns pasted notes and links into cross-linked topic pages, and answers strictly from your saved archive.",
+     "tags": [
+      "Workflow",
+      "Knowledge base"
+     ]
+    },
+    "zh": {
+     "title": "把散落笔记整理成「第二大脑」的提示词",
+     "summary": "西班牙语提示词，先问 5 个问题摸清工作流，再把杂乱笔记和链接整理成互相链接的主题页面并附带每周复盘结构。",
+     "tags": [
+      "工作流",
+      "知识库"
+     ]
+    },
+    "zh-TW": {
+     "title": "把散落筆記整理成「第二大腦」的提示詞",
+     "summary": "西班牙語提示詞，先問 5 個問題釐清工作流，再把雜亂筆記與連結整理成互相連結的主題頁面並附上每週回顧結構。",
+     "tags": [
+      "工作流",
+      "知識庫"
+     ]
+    },
+    "ko": {
+     "title": "흩어진 메모를 연결된 지식창고로 묶어 주는 프롬프트",
+     "summary": "5가지 질문으로 사용자 맥락을 파악한 뒤 붙여 넣은 메모와 링크를 주제별 상호 연결 페이지로 정리해 주는 스페인어 프롬프트입니다.",
+     "tags": [
+      "워크플로",
+      "지식 관리"
+     ]
+    },
+    "ja": {
+     "title": "メモやリンクを相互リンク型ナレッジに整理するプロンプト",
+     "summary": "5つの質問で作業内容を把握し、貼り付けたメモやURLを相互リンクされたトピック別ページと週次レビュー構成にまとめるスペイン語プロンプトです。",
+     "tags": [
+      "ワークフロー",
+      "ナレッジ管理"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-09",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-09.mp4"
+    ],
+    "poster": "product-launch-09.webp",
+    "width": 1024,
+    "height": 1280
+   },
+   "seconds": 22,
+   "ratio": "4:5",
+   "author": {
+    "name": "choopyplug1",
+    "url": "https://x.com/choopyplug1"
+   },
+   "sourceUrl": "https://x.com/choopyplug1/status/2122435713597898755",
+   "needsReference": false,
+   "preview": "OPUS 5.5 JUST F*CKED FABLE 5.2 same prompt. one run. zero fixes the task: a full 3D product studio in one HTML file Opus: more detailed 3D camera, half the time, ~$2.11 Fable: hit the output limit, started over, ~$7.31 the cheaper model won. change my mind steal the exact prompt",
+   "complete": false,
+   "prompt": "OPUS 5.5 JUST F*CKED FABLE 5.2\n\nsame prompt. one run. zero fixes\n\nthe task: a full 3D product studio in one HTML file\n\nOpus: more detailed 3D camera, half the time, ~$2.11\nFable: hit the output limit, started over, ~$7.31\n\nthe cheaper model won. change my mind\n\nsteal the exact prompt in the reply ↓",
+   "text": {
+    "en": {
+     "title": "Single-HTML 3D product studio: Opus 5.5 speed vs. cost",
+     "summary": "One-run comparison building a 3D product studio in one HTML file: Opus 5.5 finished in half the time for ~$2.11, whereas Fable 5.2 hit the output limit and restarted at ~$7.31.",
+     "tags": [
+      "Comparison",
+      "HTML"
+     ]
+    },
+    "zh": {
+     "title": "单页 HTML 3D 产品摄影棚：Opus 5.5 速度与成本对比",
+     "summary": "同题一次生成单文件 HTML 3D 产品展台：Opus 5.5 用一半时间完成（约 $2.11），Fable 5.2 触发输出上限重跑后花费约 $7.31。",
+     "tags": [
+      "模型对比",
+      "单页 HTML"
+     ]
+    },
+    "zh-TW": {
+     "title": "單頁 HTML 3D 產品攝影棚：Opus 5.5 速度與成本比較",
+     "summary": "同題一次產生單檔 HTML 3D 產品展台：Opus 5.5 用一半時間完成（約 $2.11），Fable 5.2 觸發輸出上限重跑後花費約 $7.31。",
+     "tags": [
+      "模型比較",
+      "單頁 HTML"
+     ]
+    },
+    "ko": {
+     "title": "단일 HTML 3D 제품 스튜디오: Opus 5.5 속도·비용 비교",
+     "summary": "HTML 파일 하나로 3D 제품 스튜디오를 만드는 같은 과제에서 Opus 5.5는 절반 시간(~$2.11)에 끝냈고 Fable 5.2는 출력 한도에 걸려 재시작하며 ~$7.31이 들었습니다.",
+     "tags": [
+      "모델 비교",
+      "단일 HTML"
+     ]
+    },
+    "ja": {
+     "title": "単一 HTML の 3D プロダクトスタジオ：Opus 5.5 との速度・費用比較",
+     "summary": "1つの HTML ファイルで 3D 撮影スタジオを作る比較で、Opus 5.5 は半分の時間・約$2.11で完了し、Fable 5.2 は出力上限でやり直しとなり約$7.31かかった検証です。",
+     "tags": [
+      "モデル比較",
+      "単一 HTML"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-10",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-10.mp4"
+    ],
+    "poster": "short-film-10.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 96,
+   "ratio": "16:9",
+   "author": {
+    "name": "rileybrown",
+    "url": "https://x.com/rileybrown"
+   },
+   "sourceUrl": "https://x.com/rileybrown/status/2119946022767980985",
+   "needsReference": false,
+   "preview": "The history of writing by Claude Fable 5.2.\n\nFull prompt and files below. one prompt.",
+   "complete": true,
+   "prompt": "The history of writing by Claude Fable 5.2.\n\nFull prompt and files below. one prompt.",
+   "text": {
+    "en": {
+     "title": "4K animated history of writing from one prompt",
+     "summary": "Single-prompt 96-second animation rendered at 3840x2160 tracing how writing systems evolved.",
+     "tags": [
+      "One-shot",
+      "4K"
+     ]
+    },
+    "zh": {
+     "title": "单条提示词生成的 4K 文字演变史短片",
+     "summary": "一条提示词产出 96 秒 3840x2160 超清动画，梳理人类书写系统的演变过程。",
+     "tags": [
+      "一次成片",
+      "4K"
+     ]
+    },
+    "zh-TW": {
+     "title": "單條提示詞產生的 4K 文字演變史短片",
+     "summary": "一條提示詞產出 96 秒 3840x2160 超高畫質動畫，梳理人類書寫系統的演變過程。",
+     "tags": [
+      "一次成片",
+      "4K"
+     ]
+    },
+    "ko": {
+     "title": "프롬프트 하나로 만든 4K 문자 역사의 애니메이션",
+     "summary": "단일 프롬프트로 문자와 기록의 역사를 96초 분량 3840x2160 해상도로 풀어낸 영상입니다.",
+     "tags": [
+      "원샷",
+      "4K"
+     ]
+    },
+    "ja": {
+     "title": "1つのプロンプトで作る 4K 文字の歴史アニメーション",
+     "summary": "1回の指示で文字の誕生と進化を96秒・3840x2160 の高解像度映像にまとめた作品です。",
+     "tags": [
+      "一発生成",
+      "4K"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-08",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-08.mp4"
+    ],
+    "poster": "3d-scenes-08.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 60,
+   "ratio": "16:9",
+   "author": {
+    "name": "JackyZhong0124",
+    "url": "https://x.com/JackyZhong0124"
+   },
+   "sourceUrl": "https://x.com/JackyZhong0124/status/2122805963115958470",
+   "needsReference": false,
+   "preview": "I asked Fable 5.2 to \"create a frame by frame replica of the Grok Bot on the Sphere ad\".\n\nit took 5+ hours and 2 reset, result is a pixel perfect and fully interactive 3D animation, no pre-made assets were used\n\nif this is not AGI I don't know what is 🤯🤯",
+   "complete": true,
+   "prompt": "I asked Fable 5.2 to \"create a frame by frame replica of the Grok Bot on the Sphere ad\".\n\nit took 5+ hours and 2 reset, result is a pixel perfect and fully interactive 3D animation, no pre-made assets were used\n\nif this is not AGI I don't know what is 🤯🤯",
+   "text": {
+    "en": {
+     "title": "Interactive 3D replica of the Grok Bot Sphere ad",
+     "summary": "Frame-by-frame interactive 3D reconstruction built from scratch with zero pre-made assets across 5+ hours and two resets.",
+     "tags": [
+      "3D scene",
+      "Replica"
+     ]
+    },
+    "zh": {
+     "title": "逐帧复刻 Sphere 球形巨幕 Grok Bot 广告",
+     "summary": "不使用任何预制素材，耗时 5 小时以上并重启两次，做出可交互的逐帧 3D 复刻动画。",
+     "tags": [
+      "3D 场景",
+      "复刻"
+     ]
+    },
+    "zh-TW": {
+     "title": "逐格復刻 Sphere 球形巨幕 Grok Bot 廣告",
+     "summary": "不使用任何預製素材，耗時 5 小時以上並重啟兩次，做出可互動的逐格 3D 復刻動畫。",
+     "tags": [
+      "3D 場景",
+      "復刻"
+     ]
+    },
+    "ko": {
+     "title": "Sphere 광고 'Grok Bot'의 인터랙티브 3D 프레임 복제",
+     "summary": "사전 제작 에셋 없이 5시간 이상과 두 번의 초기화를 거쳐 프레임 단위로 복원한 60초 인터랙티브 3D 애니메이션입니다.",
+     "tags": [
+      "3D 장면",
+      "복제"
+     ]
+    },
+    "ja": {
+     "title": "Sphere 広告「Grok Bot」のインタラクティブ 3D 再現",
+     "summary": "既製アセットを一切使わず5時間以上と2回のリセットをかけて、1フレームずつインタラクティブな 3D アニメとして再現した作例です。",
+     "tags": [
+      "3D シーン",
+      "再現"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-06",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-06.mp4"
+    ],
+    "poster": "games-06.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 40,
+   "ratio": "16:9",
+   "author": {
+    "name": "aimikoda",
+    "url": "https://x.com/aimikoda"
+   },
+   "sourceUrl": "https://x.com/aimikoda/status/2121362621274177726",
+   "needsReference": false,
+   "preview": "MiniMax H3 + Fable 5.2 Medium + Suno v6 With this method, you can create professional-looking anime openings with pixel-art game effects. Fable creates pixel-art versions of your characters and brings them to life. MiniMax H3 Prompts and outputs are in the replies. Claude Fable",
+   "complete": false,
+   "prompt": "MiniMax H3 + Fable 5.2 Medium + Suno v6\n\nWith this method, you can create professional-looking anime openings with pixel-art game effects. Fable creates pixel-art versions of your characters and brings them to life.\n\nMiniMax H3 Prompts and outputs are in the replies.\n\nClaude Fable Prompt:\nUsing these clips and the song, create a highly polished, professional anime opening / music video (MV) edit, perfectly synchronized with the music's beats and rhythm.\nIncorporate dynamic kinetic typography, creative transitions, stylish visual effects, speed ramps, match cuts and impactful beat-synced editing.\nDesign pixel-art versions of the characters and animate them dancing to the music. Get creative with different visual styles, motion graphics and playful sequences while maintaining a cohesive anime opening aesthetic.\nCarefully review all the footage and select only the best moments. Trim and rearrange the clips to match the song's energy, pacing and emotional progression. Avoid any frames with incorrect anatomy, awkward poses, visual glitches or animation errors.\nMake the final result feel like a professionally directed, high-budget anime opening with exceptional timing, seamless transitions, strong visual storytelling and meticulous attention to detail.\n\n--\n\nSuno Style: J-pop idol rock, polished modern anime production with crisp, vibrant edges; 175 BPM, sprinting bounce with sudden rhythmic breaks; cute, expressive female duet vocals in Japanese, rapid-fire lines, playful harmonies, call-and-response, and melodic runs; sparkling synths, punchy live drums, fast melodic electric guitars, and bouncy bass drive infectious hooks into a dramatic key change and powerful euphoric final chorus",
+   "text": {
+    "en": {
+     "title": "Beat-synced anime opening with animated pixel-art sprites",
+     "summary": "Combines MiniMax H3 clips and a 175 BPM Suno v6 J-pop track, while Fable 5.2 Medium handles beat-synced cuts, kinetic typography, and dancing pixel-art characters.",
+     "tags": [
+      "Pixel art",
+      "Music video"
+     ]
+    },
+    "zh": {
+     "title": "节拍同步的像素风动画 OP 剪辑",
+     "summary": "结合 MiniMax H3 片段与 Suno v6 的 175 BPM 日系流行摇滚曲，把素材按鼓点重剪并加入动态排版与跳舞的像素风角色。",
+     "tags": [
+      "像素风",
+      "音乐视频"
+     ]
+    },
+    "zh-TW": {
+     "title": "節拍同步的像素風動畫 OP 剪輯",
+     "summary": "結合 MiniMax H3 片段與 Suno v6 的 175 BPM 日系流行搖滾曲，依鼓點重新剪輯素材並加入動態排版與跳舞的像素風角色。",
+     "tags": [
+      "像素風",
+      "音樂影片"
+     ]
+    },
+    "ko": {
+     "title": "비트 싱크와 픽셀 아트 캐릭터를 더한 애니 오프닝 편집",
+     "summary": "MiniMax H3 영상과 175 BPM Suno v6 음악을 바탕으로, Fable 5.2 Medium이 박자에 맞춘 컷 편집·키네틱 타이포·춤추는 픽셀 아트 캐릭터를 입혔습니다.",
+     "tags": [
+      "픽셀 아트",
+      "뮤직비디오"
+     ]
+    },
+    "ja": {
+     "title": "音ハメとピクセルキャラを合わせたアニメ OP 風編集",
+     "summary": "MiniMax H3 の映像と 175 BPM の Suno v6 楽曲をもとに、Fable 5.2 Medium がビート同期のカット割りやキネティックタイポ、踊るドット絵キャラを追加しています。",
+     "tags": [
+      "ピクセルアート",
+      "MV"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-08",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-08.mp4"
+    ],
+    "poster": "music-08.webp",
+    "width": 962,
+    "height": 1280
+   },
+   "seconds": 17,
+   "ratio": "3:4",
+   "author": {
+    "name": "Damir_Akaza",
+    "url": "https://x.com/Damir_Akaza"
+   },
+   "sourceUrl": "https://x.com/Damir_Akaza/status/2122418093049643146",
+   "needsReference": false,
+   "preview": "I stopped editing my own videos, Fable 5.2 cuts them for me now. On the screen it runs the edit like a director: cutting, color, music and captions go to separate agents, and Fable checks everything they send back. I send one message with the mood and length and get a draft with",
+   "complete": false,
+   "prompt": "I stopped editing my own videos, Fable 5.2 cuts them for me now.\n\nOn the screen it runs the edit like a director: cutting, color, music and captions go to separate agents, and Fable checks everything they send back.\n\nI send one message with the mood and length and get a draft with a numbered list of every cut. If a cut feels off, I reply “swap 4” and it renders again.\n\nHow it works:\n\nraw clips → one folder → Claude Code on Fable 5.2 → one message → draft.mp4 + list of cuts\n\nNow I have a lot more time for everything else.\n\nThe prompt is in the reply.\n\nHow to make Fable the brain of your agent team, step by step, is in the article below ↓",
+   "text": {
+    "en": {
+     "title": "Multi-agent director pipeline for rough-cut editing",
+     "summary": "Claude Code splits cutting, color, music, and captions across subagents from a raw-clips folder, returning `draft.mp4` and a numbered cut list for quick swap revisions.",
+     "tags": [
+      "Claude Code",
+      "Subagents"
+     ]
+    },
+    "zh": {
+     "title": "多代理协作的视频剪辑导演工作流",
+     "summary": "在 Claude Code 中由主代理将剪辑、调色、配乐与字幕分发给不同子代理处理原始素材目录，输出 draft.mp4 与编号分镜以便按句局部重剪。",
+     "tags": [
+      "Claude Code",
+      "子代理"
+     ]
+    },
+    "zh-TW": {
+     "title": "多代理協作的影片剪輯導演工作流",
+     "summary": "在 Claude Code 中由主代理將剪輯、調色、配樂與字幕分派給不同子代理處理原始素材資料夾，輸出 draft.mp4 與編號分鏡以便按句局部重剪。",
+     "tags": [
+      "Claude Code",
+      "子代理"
+     ]
+    },
+    "ko": {
+     "title": "컷·색보정·음악·자막을 분업하는 멀티 에이전트 편집 파이프라인",
+     "summary": "Claude Code가 원본 클립 폴더를 받아 편집·색감·음악·자막 에이전트에 일을 나누고 draft.mp4와 번호별 컷 목록을 돌려주어, 수정 지시만 보내면 재렌더링합니다.",
+     "tags": [
+      "Claude Code",
+      "서브에이전트"
+     ]
+    },
+    "ja": {
+     "title": "編集・色・音楽・字幕を分業するマルチエージェント監督パイプライン",
+     "summary": "Claude Code 上で生素材フォルダからカット・カラコレ・音楽・字幕を別エージェントに振り分け、番号付きカット表と draft.mp4 を返して部分差し替えに対応します。",
+     "tags": [
+      "Claude Code",
+      "サブエージェント"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-17",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-17.mp4"
+    ],
+    "poster": "motion-graphics-17.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 50,
+   "ratio": "9:16",
+   "author": {
+    "name": "naometzger",
+    "url": "https://x.com/naometzger"
+   },
+   "sourceUrl": "https://x.com/naometzger/status/2120269096574939254",
+   "needsReference": false,
+   "preview": "everyone's posting fable 5.2 videos. nobody's explaining how they made them. i made this vox-style documentary on the $6.3B binance hack. fully in chat, no after effects my biggest learnings: 1. make your ai study your references one large frame every quarter second, not skim",
+   "complete": false,
+   "prompt": "everyone's posting fable 5.2 videos.  \n\nnobody's explaining how they made them.\n\ni made this vox-style documentary on the $6.3B binance hack. fully in chat, no after effects\n\nmy biggest learnings:\n\n1. make your ai study your references one large frame every quarter second, not skim them. this was a huge unlock.\n\n2. use a project manager chat. one chat turns your thoughts into a brief, then hands the whole job to a fresh fable chat. my random thoughts stopped turning into rebuilds and it saved me so much usage\n\n3. turn your notes into a numbered fix list. it changes only what's on the list and leaves everything else alone\n\nwant the prompt i used? comment \"heist\" (it's free)",
+   "text": {
+    "en": {
+     "title": "Vox-style documentary on a $6.3B hack, no After Effects",
+     "summary": "Built purely in chat by sampling reference frames every 0.25s, separating brief writing into a PM chat, and iterating via numbered fix lists.",
+     "tags": [
+      "Documentary",
+      "Workflow"
+     ]
+    },
+    "zh": {
+     "title": "不用 After Effects 做出 Vox 风格纪录片",
+     "summary": "以「63 亿美元黑客案」为题的 49.5 秒竖屏解说，通过每 0.25 秒抽帧研究参考片、PM 对话写简报与编号修改清单在聊天里迭代成片。",
+     "tags": [
+      "纪录片",
+      "工作流"
+     ]
+    },
+    "zh-TW": {
+     "title": "不用 After Effects 做出 Vox 風格紀錄片",
+     "summary": "以「63 億美元駭客案」為題的 49.5 秒直式解說，透過每 0.25 秒抽格研究參考片、PM 對話寫簡報與編號修改清單在對話裡迭代成片。",
+     "tags": [
+      "紀錄片",
+      "工作流"
+     ]
+    },
+    "ko": {
+     "title": "After Effects 없이 채팅만으로 만든 Vox 스타일 다큐",
+     "summary": "레퍼런스 영상을 0.25초마다 뜯어보고 PM 채팅으로 기획서를 분리한 뒤 번호 매긴 수정 목록으로 다듬어 완성한 49.5초 해킹 다큐멘터리입니다.",
+     "tags": [
+      "다큐멘터리",
+      "워크플로"
+     ]
+    },
+    "ja": {
+     "title": "After Effects なしでチャット完結させた Vox 風ドキュメンタリー",
+     "summary": "0.25秒刻みで参照動画を解析し、進行管理用チャットと番号付き修正リストを併用して制作した49.5秒の解説映像です。",
+     "tags": [
+      "ドキュメンタリー",
+      "ワークフロー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-10",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-10.mp4"
+    ],
+    "poster": "product-launch-10.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 30,
+   "ratio": "9:16",
+   "author": {
+    "name": "AhmedMadkhli",
+    "url": "https://x.com/AhmedMadkhli"
+   },
+   "sourceUrl": "https://x.com/AhmedMadkhli/status/2119949792314859692",
+   "needsReference": false,
+   "preview": "جربت نموذج Claude الجديد Fable 5.2 🌑 عطيته فكرة وحدة: «ماذا لو اختفى القمر؟» وخلال دقائق طلّع لي موشن جرافيك 30 ثانية: ▪️ الرسم كله بالكود ▪️ النصوص العربية متحركة ▪️ الموسيقى والمؤثرات مكتوبة بالكود بعد بدون برامج مونتاج وبدون مولّد صور. وش «ماذا لو» الجاية؟ 👇 Tried Claude's",
+   "complete": false,
+   "prompt": "جربت نموذج Claude الجديد Fable 5.2 🌑\nعطيته فكرة وحدة: «ماذا لو اختفى القمر؟»\nوخلال دقائق طلّع لي موشن جرافيك 30 ثانية: ▪️ الرسم كله بالكود ▪️ النصوص العربية متحركة ▪️ الموسيقى والمؤثرات مكتوبة بالكود بعد\nبدون برامج مونتاج وبدون مولّد صور.\nوش «ماذا لو» الجاية؟ 👇\n\nTried Claude's new Fable 5.2. Gave it one idea: \"What if the Moon disappeared?\" Minutes later I had a 30s motion graphic: visuals, animated Arabic type, and the soundtrack, all written in code. No editor, no image generator.\nأرفق الفيديو مع التغريدة، لأن أول ثانيتين فيه (اختفاء القمر) هي اللي توقف التمرير.\n@claudeai",
+   "text": {
+    "en": {
+     "title": "\"What if the Moon disappeared?\" with Arabic motion type",
+     "summary": "30-second vertical motion graphic from one idea, with visuals, animated Arabic typography, and soundtrack all written in code.",
+     "tags": [
+      "Code only",
+      "Explainer"
+     ]
+    },
+    "zh": {
+     "title": "「如果月球消失会怎样？」阿拉伯语动态排版科普",
+     "summary": "阿拉伯语提示词从单一设想出发，用纯代码画出画面、驱动阿拉伯语动态文字并合成配乐，30 秒成片不用剪辑软件。",
+     "tags": [
+      "纯代码",
+      "科普讲解"
+     ]
+    },
+    "zh-TW": {
+     "title": "「如果月球消失會怎樣？」阿拉伯語動態排版科普",
+     "summary": "阿拉伯語提示詞從單一發想出發，用純程式碼畫出畫面、驅動阿拉伯語動態文字並合成配樂，30 秒成片不用剪輯軟體。",
+     "tags": [
+      "純程式碼",
+      "科普講解"
+     ]
+    },
+    "ko": {
+     "title": "\"달이 사라진다면?\" 코드로 만든 아랍어 모션 인포그래픽",
+     "summary": "영상 편집기나 이미지 생성기 없이 그래픽·움직이는 아랍어 타이포그래피·사운드트랙까지 전부 코드로 작성한 30초 세로 설명 영상입니다.",
+     "tags": [
+      "코드만으로",
+      "설명 영상"
+     ]
+    },
+    "ja": {
+     "title": "「もし月が消えたら？」アラビア語タイポ付きコード解説動画",
+     "summary": "編集ソフトも画像生成も使わず、映像・動くアラビア語タイポグラフィ・音楽まですべてコードで書き起こした30秒の縦型モーショングラフィックスです。",
+     "tags": [
+      "コードのみ",
+      "解説"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-11",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-11.mp4"
+    ],
+    "poster": "short-film-11.webp",
+    "width": 480,
+    "height": 854
+   },
+   "seconds": 15,
+   "ratio": "9:16",
+   "author": {
+    "name": "AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes"
+   },
+   "sourceUrl": "https://x.com/AYi_AInotes/status/2120526727541645709",
+   "needsReference": false,
+   "preview": "卧槽，全体起立！Claude Fable 5.2彻底封神了，视频底座蒸馏画静止人像，简直是物理规律的单方面屠杀啊卧槽！！ Fable 5.2总结的AI生图纯欲写真焚诀九式和帮我优化的独家顶级提示词无保留开源分享给大家！！ 我甚至忍不住说个暴论兄弟们，玩AIGC谁还在一行行试错生图提示词，谁就是算力时代最苦逼的打工人！！ 下午拿Claude Fable 5.2总结的生图焚决喂给MiniMax新出的H3-Image，实测跑出来的这组九宫格居家写真直接把我看懵了，真的牛逼，感觉我的青春都回来了啊啊啊！ 以前跑人像最怕充气娃娃假皮感和死板姿势",
+   "complete": false,
+   "prompt": "卧槽，全体起立！Claude Fable 5.2彻底封神了，视频底座蒸馏画静止人像，简直是物理规律的单方面屠杀啊卧槽！！\nFable 5.2总结的AI生图纯欲写真焚诀九式和帮我优化的独家顶级提示词无保留开源分享给大家！！\n我甚至忍不住说个暴论兄弟们，玩AIGC谁还在一行行试错生图提示词，谁就是算力时代最苦逼的打工人！！\n\n下午拿Claude Fable 5.2总结的生图焚决喂给MiniMax新出的H3-Image，实测跑出来的这组九宫格居家写真直接把我看懵了，真的牛逼，感觉我的青春都回来了啊啊啊！\n\n以前跑人像最怕充气娃娃假皮感和死板姿势，但这次按Fable 5.2拆出来的审美骨架去跑，真实质感直接甩开传统模型几个档次，\n\n第一条，用具体年龄加认人的特征定人设，写25岁左右的东亚成年女性，再锁死一颗泪痣、眉形和发长，\n\n第二条，身材只正面写一次，剩下的全交给剪裁和面料，比如贴身的白色罗纹棉细肩带吊带、圆领口、下摆收在腰线上方，\n\n第三条，用做到一半的动作制造抓拍感，伸懒腰、拨头发、扎马尾，九格里只留两格看镜头，\n\n第四条，用光位和曝光定影调，焦段光圈一个字不写，只写漫射晨光穿过白纱帘落在脸上、曝光以脸为准，\n\n第五条，用特写交代骨相和皮肤，单独留一格拍锁骨和肩带，写明可见细小毛孔和细绒毛、不磨皮，\n\n第六条，用白场景托出空气感，白墙白床单白纱帘，白色占画面一半以上，\n\n第七条，胶片感拆开写，高调略过曝、低对比、低饱和、细颗粒，一句笼统的film look都不要，\n\n第八条，在最后用避免清单卡死AI塑料感，写明塑料皮肤、过度磨皮、娃娃脸、脸部发暗、白色发灰，\n\n这套写法正好碰上了@MiniMax_AI今天正式发布的H3-Image，这是一款衍生自H3的图像生成模型，具备文本生成图像、图像参考和图像编辑能力，4K图像生成，直接干到10秒了！！\n\n看配图就知道有多夸张，散乱的发丝、锁骨微光、棉织物的罗纹和眼下那颗小痣都清清楚楚，不同姿势下的脸也基本咬住了，\n\n我的理解是，它把自家成熟的视频底座拆掉音频做了蒸馏，视频模型天天在理解真实世界的三维光影连续性，回过头画一张静止人像就是降维收割，\n\n顶级大模型把摄影指导的审美翻译成人话，视频底座十秒出片，成套提示词已放在评论区，兄弟们自取去跑。\n#H3Image",
+   "text": {
+    "en": {
+     "title": "Nine-grid natural-light portrait prompt framework",
+     "summary": "Uses Fable 5.2 to distill an 8-rule photography prompt spec (lighting, framing, skin texture, negative list) for MiniMax H3-Image generation.",
+     "tags": [
+      "Prompt framework",
+      "MiniMax H3"
+     ]
+    },
+    "zh": {
+     "title": "提炼八条写真审美法则喂给生图模型出九宫格",
+     "summary": "先让视频模型把真实光影与景别规律总结成八条具体人像提示词规范，再交给 MiniMax H3-Image 跑出自然光居家九宫格写真。",
+     "tags": [
+      "提示词框架",
+      "MiniMax H3"
+     ]
+    },
+    "zh-TW": {
+     "title": "提煉八條寫真審美法則交給生圖模型出九宮格",
+     "summary": "先讓影片模型把真實光影與景別規律整理成八條具體人像提示詞規範，再交給 MiniMax H3-Image 產出自然光居家九宮格寫真。",
+     "tags": [
+      "提示詞框架",
+      "MiniMax H3"
+     ]
+    },
+    "ko": {
+     "title": "8단계 인물 사진 프롬프트 프레임워크와 9분할 화보",
+     "summary": "조명·질감·피부 표현·네거티브 규칙을 8가지로 정리한 프롬프트 골격을 뽑아 MiniMax H3-Image에 적용한 자연광 인물 사진 워크플로입니다.",
+     "tags": [
+      "프롬프트 설계",
+      "MiniMax H3"
+     ]
+    },
+    "ja": {
+     "title": "8つの撮影ルールで組む9分割ポートレート用プロンプト設計",
+     "summary": "光位・質感・肌のディテール・禁止事項を8項目に言語化したプロンプト枠組みを作り、MiniMax H3-Image で自然な人物写真を生成した事例です。",
+     "tags": [
+      "プロンプト設計",
+      "MiniMax H3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-09",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-09.mp4"
+    ],
+    "poster": "3d-scenes-09.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 77,
+   "ratio": "16:9",
+   "author": {
+    "name": "heRiverYY",
+    "url": "https://x.com/heRiverYY"
+   },
+   "sourceUrl": "https://x.com/heRiverYY/status/2125114693505400843",
+   "needsReference": false,
+   "preview": "实测 GLM-5.4：去你吗的别他妈的造谣GLM-5.4了😅，半成品都很牛逼，审美和自纠错能力进步巨大，但额度消耗也确实不低，缺点是它的雷霆大思考时间太长 我让它完成一个 3D 火箭发射场景，实际运行了约 3 小时 12 分钟。期间，Pro 500 套餐的5小时额度从 100% 降到只剩 28%，因为消耗太高我提前发出了停止。 有意思的是，我让它停下后，它还在考虑继续修改和完善。能看出来它对细节和问题处理得比较认真，只是这次运行时间和额度消耗也随之增加了。 从已经完成的效果来看，GLM-5.4 对需求的理解、画面审美和自纠错能力都表现不错",
+   "complete": false,
+   "prompt": "实测 GLM-5.4：去你吗的别他妈的造谣GLM-5.4了😅，半成品都很牛逼，审美和自纠错能力进步巨大，但额度消耗也确实不低，缺点是它的雷霆大思考时间太长\n\n我让它完成一个 3D 火箭发射场景，实际运行了约 3 小时 12 分钟。期间，Pro 500 套餐的5小时额度从 100% 降到只剩 28%，因为消耗太高我提前发出了停止。\n\n有意思的是，我让它停下后，它还在考虑继续修改和完善。能看出来它对细节和问题处理得比较认真，只是这次运行时间和额度消耗也随之增加了。\n\n从已经完成的效果来看，GLM-5.4 对需求的理解、画面审美和自纠错能力都表现不错。用自然语言描述想要的场景，它就能逐步把效果做出来，确实有点“许愿编程”的感觉。\n\n就这次生成的画面而言，我个人觉得审美表现不输 Claude Fable 5.2 和 Opus 5.5\n\n望GLM5.5能有个漂亮翻身仗\n\n提示词：使用three.js技术写一个3d帮我生成一个地面站发射火箭上天场景，采用html的形式",
+   "text": {
+    "en": {
+     "title": "3D rocket launch site in HTML: GLM-5.4 visual benchmark",
+     "summary": "Chinese Three.js single-HTML rocket launch scene testing GLM-5.4 over a 3h 12m run and comparing its visual polish against Fable 5.2 and Opus 5.5.",
+     "tags": [
+      "Three.js",
+      "Comparison"
+     ]
+    },
+    "zh": {
+     "title": "单页 HTML 火箭发射场：GLM-5.4 与双模型审美对照",
+     "summary": "中文 Three.js 提示词制作地面站发射火箭升空 HTML 页面，实测 GLM-5.4 耗时 3 小时 12 分钟的画面审美并与 Fable 5.2、Opus 5.5 对照。",
+     "tags": [
+      "Three.js",
+      "模型对比"
+     ]
+    },
+    "zh-TW": {
+     "title": "單頁 HTML 火箭發射場：GLM-5.4 與雙模型審美對照",
+     "summary": "中文 Three.js 提示詞製作地面站發射火箭升空 HTML 頁面，實測 GLM-5.4 耗時 3 小時 12 分鐘的畫面審美並與 Fable 5.2、Opus 5.5 對照。",
+     "tags": [
+      "Three.js",
+      "模型比較"
+     ]
+    },
+    "ko": {
+     "title": "HTML 기반 3D 로켓 발사장: GLM-5.4 시각 완성도 비교",
+     "summary": "Three.js HTML 페이지로 지상 기지 로켓 발사 장면을 구현하며 GLM-5.4(3시간 12분 실행)의 미감을 Fable 5.2·Opus 5.5와 비교한 중국어 실측기입니다.",
+     "tags": [
+      "Three.js",
+      "모델 비교"
+     ]
+    },
+    "ja": {
+     "title": "HTML の 3D ロケット発射場：GLM-5.4 とのビジュアル比較",
+     "summary": "Three.js の単一 HTML でロケット打ち上げシーンを生成し、3時間12分かけた GLM-5.4 の仕上がりを Fable 5.2 や Opus 5.5 と見比べた検証です。",
+     "tags": [
+      "Three.js",
+      "モデル比較"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-07",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-07.mp4"
+    ],
+    "poster": "games-07.webp",
+    "width": 1280,
+    "height": 738
+   },
+   "seconds": 65,
+   "ratio": "16:9",
+   "author": {
+    "name": "zer0point_eth",
+    "url": "https://x.com/zer0point_eth"
+   },
+   "sourceUrl": "https://x.com/zer0point_eth/status/2125190307129983265",
+   "needsReference": false,
+   "preview": "Stop wasting weeks on Blender rigging. Fable 5.2 just automated the hardest part of 3D game dev Generating fully animated characters with custom textures used to require a dedicated studio Here is the exact developer pipeline: → prompt Fable 5.2 to generate a fully textured 3D",
+   "complete": false,
+   "prompt": "Stop wasting weeks on Blender rigging. Fable 5.2 just automated the hardest part of 3D game dev\n\nGenerating fully animated characters with custom textures used to require a dedicated studio\n\nHere is the exact developer pipeline:\n\n→ prompt Fable 5.2 to generate a fully textured 3D blocky dragon asset from a text description\n→ let the model handle automated skeletal rigging, mesh unwrapping, and PBR textures\n→ program complex state animations like idle, fly cycles, and real-time fire-breathing effects\n\nFully rigged 3D assets. Zero manual modeling",
+   "text": {
+    "en": {
+     "title": "Auto-rigged 3D blocky dragon with PBR textures and fire",
+     "summary": "Text-to-3D game asset pipeline automating skeletal rigging, mesh unwrapping, PBR materials, and state animations (idle, fly, fire-breathing).",
+     "tags": [
+      "3D rigging",
+      "Game asset"
+     ]
+    },
+    "zh": {
+     "title": "自动绑骨与 PBR 贴图的 3D 方块飞龙游戏资产",
+     "summary": "从文字描述自动完成 3D 方块龙的骨骼绑定、网格展开、PBR 材质与待机、飞行、喷火状态动画，无需手动进 Blender 绑骨。",
+     "tags": [
+      "3D 绑定",
+      "游戏资产"
+     ]
+    },
+    "zh-TW": {
+     "title": "自動綁骨與 PBR 貼圖的 3D 方塊飛龍遊戲資產",
+     "summary": "從文字描述自動完成 3D 方塊龍的骨骼綁定、網格展開、PBR 材質與待機、飛行、噴火狀態動畫，不需手動進 Blender 綁骨。",
+     "tags": [
+      "3D 綁定",
+      "遊戲資產"
+     ]
+    },
+    "ko": {
+     "title": "자동 리깅·PBR 텍스처가 적용된 3D 블록 드래곤 에셋",
+     "summary": "텍스트 설명만으로 골격 리깅, 메시 언래핑, PBR 텍스처링부터 대기·비행·화염 방사 애니메이션 상태까지 자동 생성한 3D 게임 캐릭터 파이프라인입니다.",
+     "tags": [
+      "3D 리깅",
+      "게임 에셋"
+     ]
+    },
+    "ja": {
+     "title": "自動リギングと PBR テクスチャ付きの 3D ブロックドラゴン",
+     "summary": "テキスト指示から骨格リグ・UV 展開・PBR マテリアル・待機や飛行や火炎放射のステートアニメーションまで一括生成するゲームアセット手順です。",
+     "tags": [
+      "3D リギング",
+      "ゲーム素材"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-09",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-09.mp4"
+    ],
+    "poster": "music-09.webp",
+    "width": 1024,
+    "height": 1280
+   },
+   "seconds": 27,
+   "ratio": "4:5",
+   "author": {
+    "name": "mika_systems",
+    "url": "https://x.com/mika_systems"
+   },
+   "sourceUrl": "https://x.com/mika_systems/status/2122073554946564514",
+   "needsReference": false,
+   "preview": "no f*cking way... a 20-year-old Stanford sophomore made a 90-second cartoon that hit 14 million views, alone in his dorm with Anthropic's Fable 5.2. now he just published the whole method for free the characters, the dance, the score, every footstep: Fable built all of it from",
+   "complete": false,
+   "prompt": "no f*cking way... a 20-year-old Stanford sophomore made a 90-second cartoon that hit 14 million views, alone in his dorm with Anthropic's Fable 5.2. now he just published the whole method for free\n\nthe characters, the dance, the score, every footstep: Fable built all of it from free repos. 3 of the world's top motion studios now pay him for films like it\n\na studio bills $3,600 and a week for 90 seconds like that. his whole cost was one weekend and the $100 plan, 36x less\n\nhis full pipeline, step by step:\n\nthe illustrator → illustrator-mcp-server\ndrives Adobe Illustrator from chat with 63 tools. every character comes out as clean vectors\nhttps://t.co/SM1ye8zJYv\n\nthe rigger → Rigby2D\nputs bones into a layered drawing automatically, so arms bend and heads turn\nhttps://t.co/b2tF1Ht9hY\n\nthe animator → AnimatedDrawings\nMeta's model. makes a flat drawing walk, wave and jump\nhttps://t.co/GaOdchU4jb\n\nthe choreographer → OpenPose\nreads a phone video of a real dancer, so the characters copy every move\nhttps://t.co/pvnv22Mav6\n\nthe background painter → Wan2.2\nAlibaba's video model. paints moving campus scenes behind the characters\nhttps://t.co/asUqy4D4WM\n\nthe motion designer → anime.js\ntitles, logos and transitions that snap on the beat\nhttps://t.co/DBU5jnkOi4\n\nthe composer → AudioCraft\nwrites an original score from a text brief, zero license fees\nhttps://t.co/BGV7oxaCuJ\n\nthe foley artist → MMAudio\nwatches every shot and adds every footstep, whoosh and door slam\nhttps://t.co/KhWoTnlsvD\n\nthe editor → Pireel\nan open-source CapCut that Fable drives over MCP, timeline and all\nhttps://t.co/E2aHwvDkvs\n\none of those studios offered him $65,000 a year. he said no and now sells them the same films at $1,100 each, they still bill clients $3,600\n\na studio with 9 people or a kid with 9 repos: who are you hiring for your next launch?\n\nsee the whole set at work below ↓",
+   "text": {
+    "en": {
+     "title": "90-second animated short built across 9 open-source repos",
+     "summary": "Orchestrates Illustrator MCP, Rigby2D, AnimatedDrawings, OpenPose, Wan2.2, anime.js, AudioCraft, MMAudio, and Pireel into a full 2D cartoon pipeline.",
+     "tags": [
+      "MCP",
+      "Pipeline"
+     ]
+    },
+    "zh": {
+     "title": "串联 9 个开源工具全流程做出 90 秒动画短片",
+     "summary": "用聊天驱动 Illustrator MCP、Rigby2D、AnimatedDrawings、OpenPose、Wan2.2、anime.js、AudioCraft、MMAudio 与 Pireel，一个人跑通角色、动捕、配乐到剪辑。",
+     "tags": [
+      "MCP",
+      "多工具流"
+     ]
+    },
+    "zh-TW": {
+     "title": "串聯 9 個開源工具全流程做出 90 秒動畫短片",
+     "summary": "透過對話驅動 Illustrator MCP、Rigby2D、AnimatedDrawings、OpenPose、Wan2.2、anime.js、AudioCraft、MMAudio 與 Pireel，一人跑通角色、動捕、配樂到剪輯。",
+     "tags": [
+      "MCP",
+      "多工具流"
+     ]
+    },
+    "ko": {
+     "title": "오픈소스 9개 도구를 엮어 만든 90초 2D 애니메이션 파이프라인",
+     "summary": "Illustrator MCP, Rigby2D, AnimatedDrawings, OpenPose, Wan2.2, anime.js, AudioCraft, MMAudio, Pireel을 연결해 작화부터 모션·음악·편집까지 일괄 처리합니다.",
+     "tags": [
+      "MCP",
+      "파이프라인"
+     ]
+    },
+    "ja": {
+     "title": "9つのオープンソースツールを連携させた90秒アニメ制作",
+     "summary": "Illustrator MCP・Rigby2D・AnimatedDrawings・OpenPose・Wan2.2・anime.js・AudioCraft・MMAudio・Pireel をつなぎ、作画から音響・編集まで通しで自動化しています。",
+     "tags": [
+      "MCP",
+      "パイプライン"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-18",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-18.mp4"
+    ],
+    "poster": "motion-graphics-18.webp",
+    "width": 1280,
+    "height": 664
+   },
+   "seconds": 60,
+   "ratio": "2:1",
+   "author": {
+    "name": "internetphysics",
+    "url": "https://x.com/internetphysics"
+   },
+   "sourceUrl": "https://x.com/internetphysics/status/2119903808935313778",
+   "needsReference": false,
+   "preview": "The final result is pretty mid! Though certainly better than an amateur human would be able to create I think I'm sure there are also plenty of improvements to be made to the \"painting harness\" as well as the tool itself. That said I think this is around what I would expect an",
+   "complete": false,
+   "prompt": "The final result is pretty mid! Though certainly better than an amateur human would be able to create I think\n\nI'm sure there are also plenty of improvements to be made to the \"painting harness\" as well as the tool itself. That said I think this is around what I would expect an advanced model to be able to achieve on something that does not involve writing code/text",
+   "text": {
+    "en": {
+     "title": "Non-code painting harness evaluation clip",
+     "summary": "60-second output testing a visual painting harness without writing code or text, noted by the author as better than amateur work with room to refine the harness.",
+     "tags": [
+      "Evaluation",
+      "Painting"
+     ]
+    },
+    "zh": {
+     "title": "非代码绘画工具链实测效果评估",
+     "summary": "脱离代码和文本输出、改用自定义「绘画工具链」跑出的 60 秒成果展示，作者认为已超过业余手绘水平但工具链仍有优化空间。",
+     "tags": [
+      "评测",
+      "绘画工具"
+     ]
+    },
+    "zh-TW": {
+     "title": "非程式碼繪畫工具鏈實測效果評估",
+     "summary": "脫離程式碼與文字輸出、改用自訂「繪畫工具鏈」產出的 60 秒成果展示，作者認為已超越業餘手繪水準但工具鏈仍有調整空間。",
+     "tags": [
+      "評測",
+      "繪畫工具"
+     ]
+    },
+    "ko": {
+     "title": "코드 없는 페인팅 하네스 도구 테스트 결과",
+     "summary": "코드나 텍스트 작성 대신 커스텀 페인팅 하네스를 통해 시각 작업을 수행한 60초 평가 영상으로, 작성자는 하네스 개선 여지를 함께 짚었습니다.",
+     "tags": [
+      "평가",
+      "페인팅"
+     ]
+    },
+    "ja": {
+     "title": "コードを書かないペインティング・ハーネスのテスト結果",
+     "summary": "コードや文章ではなく専用の描画ハーネス上で視覚制作を行わせた60秒の検証動画で、作者はツール側の改善余地も挙げています。",
+     "tags": [
+      "評価",
+      "ペイント"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-11",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-11.mp4"
+    ],
+    "poster": "product-launch-11.webp",
+    "width": 772,
+    "height": 1024
+   },
+   "seconds": 10,
+   "ratio": "3:4",
+   "author": {
+    "name": "aimikoda",
+    "url": "https://x.com/aimikoda"
+   },
+   "sourceUrl": "https://x.com/aimikoda/status/2121667594289565871",
+   "needsReference": true,
+   "preview": "Turn any image into living, animated pixel art! This prompt analyzes your image, brings the scene to life with natural motion and builds an interactive HTML page with adjustable effects and video export. Claude Fable 5.2 Prompt: Convert the attached image into highly detailed",
+   "complete": false,
+   "prompt": "Turn any image into living, animated pixel art!\n\nThis prompt analyzes your image, brings the scene to life with natural motion and builds an interactive HTML page with adjustable effects and video export.\n\nClaude Fable 5.2 Prompt:\nConvert the attached image into highly detailed, animated pixel art. Build a single interactive HTML page.\n\nPIXEL ART\n- Maximum 512px grid, preserving the original aspect ratio.\n- ~100 colors sampled from the source image.\n- Crisp hard-edged pixels, no blur, anti-aliasing or gradients.\n- Preserve composition, subjects, perspective, lighting and atmosphere. Do not add or remove elements.\n\nANIMATION\n- Seamless 12 FPS loop with rich, layered motion.\n- Analyze the image and automatically identify what should move.\n- Animate characters, animals, objects, environments, lighting and atmospheric details only when relevant.\n- Use natural motion, secondary animation, independent timing and environmental interactions.\n- Make the scene feel genuinely alive, not like a static image with generic particles.\n- Preserve anatomy, object consistency, depth and original framing.\n- Avoid unnecessary movement and repetitive effects.\n\nINTERACTIVE HTML\n- Pixel-perfect Canvas 2D animation.\n- Pause/Play button.\n- Three adaptive sliders: Motion Intensity, Environmental Motion and Ambient Effects.\n- Controls update the animation in real time.\n\nVIDEO EXPORT\n- Duration selector: 5, 10, 30, 60 seconds.\n- Download Video button with recording countdown.\n- MP4 if supported, otherwise WebM.\n- 12 FPS, 2x resolution (up to 1024px), original aspect ratio.\n- Nearest-neighbor scaling, no pixel smoothing.\n- Record only the animation, not the interface.\n\nUse HTML, CSS and JavaScript. Make everything functional in a single self-contained page. Prioritize meaningful, scene-specific animation, visual fidelity and seamless looping.",
+   "text": {
+    "en": {
+     "title": "Turn any image into an interactive pixel-art HTML page",
+     "summary": "Self-contained Canvas 2D page sampling ~100 colors on a <=512px grid, adding a seamless 12 FPS loop, three real-time motion sliders, and MP4/WebM export.",
+     "tags": [
+      "Pixel art",
+      "HTML"
+     ]
+    },
+    "zh": {
+     "title": "把任意图片转成可导出的动态像素风 HTML 页面",
+     "summary": "单页 HTML 内的 Canvas 2D 动画：从原图采样约 100 色铺成不超过 512px 网格，按场景部位做 12 FPS 无缝循环，带三组实时滑块与 2 倍分辨率 MP4/WebM 导出。",
+     "tags": [
+      "像素风",
+      "单页 HTML"
+     ]
+    },
+    "zh-TW": {
+     "title": "把任意圖片轉成可匯出的動態像素風 HTML 頁面",
+     "summary": "單頁 HTML 內的 Canvas 2D 動畫：從原圖取樣約 100 色鋪成不超過 512px 網格，依場景部位做 12 FPS 無縫循環，附三組即時滑桿與 2 倍解析度 MP4/WebM 匯出。",
+     "tags": [
+      "像素風",
+      "單頁 HTML"
+     ]
+    },
+    "ko": {
+     "title": "이미지를 움직이는 픽셀 아트 HTML 페이지로 변환",
+     "summary": "원본 이미지에서 약 100색을 추출해 최대 512px Canvas 2D 픽셀 아트로 바꾸고, 12FPS 루프·실시간 모션 슬라이더 3종·MP4/WebM 내보내기까지 단일 HTML에 담았습니다.",
+     "tags": [
+      "픽셀 아트",
+      "단일 HTML"
+     ]
+    },
+    "ja": {
+     "title": "任意の画像を動画書き出し付きピクセルアート HTML に変換",
+     "summary": "元画像から約100色を抽出して512px以下の Canvas 2D ドット絵にし、12FPS ループと3種の調整スライダー、MP4/WebM 書き出しまでを単一 HTML に収めます。",
+     "tags": [
+      "ピクセルアート",
+      "単一 HTML"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-12",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-12.mp4"
+    ],
+    "poster": "short-film-12.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 4,
+   "ratio": "16:9",
+   "author": {
+    "name": "zer0point_eth",
+    "url": "https://x.com/zer0point_eth"
+   },
+   "sourceUrl": "https://x.com/zer0point_eth/status/2121941080010592499",
+   "needsReference": false,
+   "preview": "A dev tested how Claude models handle pixel art animation, and the leap to Fable 5.2 is actually insane Previous models struggled to modify both the character and the spell type simultaneously Fable 5.2 finally nails it, swapping the blue wizard for a green lizard man while",
+   "complete": false,
+   "prompt": "A dev tested how Claude models handle pixel art animation, and the leap to Fable 5.2 is actually insane\n\nPrevious models struggled to modify both the character and the spell type simultaneously\n \nFable 5.2 finally nails it, swapping the blue wizard for a green lizard man while completely rewriting the spell into an animated fireball\n\nHere is the exact prompt used for the test:\n\n\"Create a gif just like this, a pixel art wizard casting a spell, but make it a fireball spell. Get as close as possible to this style but change the wizard to be a green lizard man with green skin and red clothes\"\n\nThe real breakthrough here isn't just generating art. It's giving an LLM a reference animation and commanding it to rewrite the character, outfit, and particle physics in one go",
+   "text": {
+    "en": {
+     "title": "Pixel-art spell swap: blue wizard to fireball lizard man",
+     "summary": "Reference-style animation rewrite that replaces both the character (green lizard man in red robes) and the particle effect (fireball spell) while keeping the original look.",
+     "tags": [
+      "Pixel art",
+      "Style transfer"
+     ]
+    },
+    "zh": {
+     "title": "像素法术动画改写：蓝袍巫师变火球蜥蜴人",
+     "summary": "保持参考动画风格不变，一次性把角色替换为红衣绿皮蜥蜴人，并将施法粒子彻底重写为火球术。",
+     "tags": [
+      "像素风",
+      "风格迁移"
+     ]
+    },
+    "zh-TW": {
+     "title": "像素法術動畫改寫：藍袍巫師變火球蜥蜴人",
+     "summary": "保持參考動畫風格不變，一次性把角色替換為紅衣綠皮蜥蜴人，並將施法粒子徹底重寫為火球術。",
+     "tags": [
+      "像素風",
+      "風格轉換"
+     ]
+    },
+    "ko": {
+     "title": "픽셀 아트 마법사 캐릭터·스펠 동시 교체 테스트",
+     "summary": "기존 마법사 GIF 스타일을 유지하면서 캐릭터를 빨간 옷의 초록 도마뱀 인간으로 바꾸고 시전 마법도 파이어볼로 새로 짠 애니메이션 테스트입니다.",
+     "tags": [
+      "픽셀 아트",
+      "스타일 변환"
+     ]
+    },
+    "ja": {
+     "title": "ピクセルアートの術者・魔法同時差し替えテスト",
+     "summary": "元のアニメの画風を保ったまま、青い魔法使いを赤い服の緑のリザードマンへ差し替え、魔法エフェクトもファイアボールへ書き換えた検証です。",
+     "tags": [
+      "ピクセルアート",
+      "スタイル変換"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-08",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-08.mp4"
+    ],
+    "poster": "games-08.webp",
+    "width": 1024,
+    "height": 1280
+   },
+   "seconds": 22,
+   "ratio": "4:5",
+   "author": {
+    "name": "0xShoopy",
+    "url": "https://x.com/0xShoopy"
+   },
+   "sourceUrl": "https://x.com/0xShoopy/status/2122695064304435566",
+   "needsReference": false,
+   "preview": "SORRY ANTHROPIC, YOUR IPO JUST GOT CHEAPER.. I found a secret way to cut my Fable 5.2 bill in half: same 3D game, $9.77 → $5.94 Anthropic made Fable paid today. so instead of quitting it, I made it my advisor: → Opus 5.5 writes all the code at Opus prices → Fable only reviews",
+   "complete": false,
+   "prompt": "SORRY ANTHROPIC, YOUR IPO JUST GOT CHEAPER..\n\nI found a secret way to cut my Fable 5.2 bill in half: same 3D game, $9.77 → $5.94\n\nAnthropic made Fable paid today. so instead of quitting it, I made it my advisor:\n\n→ Opus 5.5 writes all the code at Opus prices\n→ Fable only reviews the plan and the final result\n→ Fable wrote 16K tokens instead of 148K, 9x less\n→ one run, no fixes, both islands fully working\n\n2 commands in Claude Code:\n/model opus\n/advisor fable\n\nbe honest: is the top one worth $3.83 more?\n\nfull prompt in the reply + 15 more ways to cut your Claude bill in the article below ↓",
+   "text": {
+    "en": {
+     "title": "Using /advisor mode to cut 3D game build cost in half",
+     "summary": "Runs `/model opus` for code generation and `/advisor fable` for plan and final review in Claude Code, cutting cost from $9.77 to $5.94 on a two-island 3D game.",
+     "tags": [
+      "Claude Code",
+      "Workflow"
+     ]
+    },
+    "zh": {
+     "title": "用 /advisor 顾问模式省下一半 3D 游戏生成费用",
+     "summary": "在 Claude Code 里用 Opus 5.5 写代码、只让 Fable 5.2 审计划和终稿（token 从 14.8 万降到 1.6 万），同一款双岛 3D 游戏账单从 $9.77 降到 $5.94。",
+     "tags": [
+      "Claude Code",
+      "工作流"
+     ]
+    },
+    "zh-TW": {
+     "title": "用 /advisor 顧問模式省下一半 3D 遊戲產生費用",
+     "summary": "在 Claude Code 裡用 Opus 5.5 寫程式碼、只讓 Fable 5.2 審計畫和終稿（token 從 14.8 萬降到 1.6 萬），同一款雙島 3D 遊戲帳單從 $9.77 降到 $5.94。",
+     "tags": [
+      "Claude Code",
+      "工作流"
+     ]
+    },
+    "ko": {
+     "title": "/advisor 모드로 3D 게임 제작 비용 절반 절감",
+     "summary": "Claude Code에서 코드는 Opus 5.5가 쓰고 Fable 5.2는 계획과 최종 검수만 맡겨 토큰 사용량을 148K에서 16K로 줄이고 비용을 $9.77에서 $5.94로 낮췄습니다.",
+     "tags": [
+      "Claude Code",
+      "워크플로"
+     ]
+    },
+    "ja": {
+     "title": "/advisor モードで 3D ゲーム制作費を半減",
+     "summary": "Claude Code で実装を Opus 5.5 に任せ、Fable 5.2 に計画と最終確認だけを任せることでトークン消費を 148K から 16K へ抑え、制作費を $9.77 から $5.94 に削減した事例です。",
+     "tags": [
+      "Claude Code",
+      "ワークフロー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-10",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-10.mp4"
+    ],
+    "poster": "music-10.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 132,
+   "ratio": "9:16",
+   "author": {
+    "name": "sleepclip",
+    "url": "https://x.com/sleepclip"
+   },
+   "sourceUrl": "https://x.com/sleepclip/status/2120874727073861857",
+   "needsReference": false,
+   "preview": "time to drop a f*cking BOMB for free some people paying $200 to learn this a while ago i said these AI roblox animations are printing money, and that the page making them was already selling a course on it i promised i’d share the whole thing for free. here it is my little",
+   "complete": false,
+   "prompt": "time to drop a f*cking BOMB for free\n\nsome people paying $200 to learn this\n\na while ago i said these AI roblox animations are printing money, and that the page making them was already selling a course on it\n\ni promised i’d share the whole thing for free. here it is\n\nmy little brother is 13. he’s never opened blender in his life. he followed this exact process and his videos hit 400k and 100k views\n\nmaking the video\n\nfind a roblox story reel that already went viral. something like “in this town, the sun doesn’t exist.” that’s your reference\n\nopen claude code with opus 5.5 or fable 5.2 and paste:\n\n“break this video down beat by beat: the hook, the story, where it twists, how it ends. then write me a new 60 second roblox story with the same structure. first line has to make someone stop scrolling”\n\nthen:\n\n“build this story as a 3d animation in three.js. blocky roblox-style characters, simple scenes, one camera move per scene. render it to a 1080x1920 mp4 at 30fps with playwright and ffmpeg”\n\nadd a voiceover and captions:\n\n“generate a voiceover for the script, sync bold captions word by word, and add a quiet background track”\n\nwatch it, then give notes like a director. \n\n“the hook drags, cut it in half.” \n“the twist needs a pause before it.” \n\n2 or 3 rounds and it’s done\n\n20 to 30 minutes per video once you’ve done it once. $0 if you already pay for claude\n\nmaking it go viral\n\nthe first line does 80% of the work. if it doesn’t open a question in the first second, nothing after it matters\n\nkeep the same character in every video so people start recognizing him\n\nend on a cliffhanger and post it as part 1. people follow so they don’t miss part 2\n\npost 2 to 3 a day on a fresh tiktok and instagram page. \n\nmost will flop. \nyou’re fishing for the one that hits, then you make 10 more like it\n\nthat’s the whole course\n\nif a 13 year old can do it, you can too",
+   "text": {
+    "en": {
+     "title": "60-second Roblox-style story reels via Three.js and FFmpeg",
+     "summary": "Breaks down a viral story reel, builds blocky 3D scenes in Three.js, renders 1080x1920 30fps MP4 with Playwright and FFmpeg, and adds voiceover and word-by-word captions.",
+     "tags": [
+      "Three.js",
+      "FFmpeg"
+     ]
+    },
+    "zh": {
+     "title": "Three.js + FFmpeg 批量制作 60 秒 Roblox 风格故事短视频",
+     "summary": "先拆解爆款叙事节奏，再用 Three.js 搭方块角色与场景，经 Playwright 和 FFmpeg 渲染成 1080x1920 30fps MP4 并配音、加逐词字幕与配乐。",
+     "tags": [
+      "Three.js",
+      "FFmpeg"
+     ]
+    },
+    "zh-TW": {
+     "title": "Three.js + FFmpeg 批次製作 60 秒 Roblox 風格故事短影片",
+     "summary": "先拆解爆款敘事節奏，再用 Three.js 搭方塊角色與場景，經 Playwright 和 FFmpeg 算繪成 1080x1920 30fps MP4 並配音、加逐詞字幕與配樂。",
+     "tags": [
+      "Three.js",
+      "FFmpeg"
+     ]
+    },
+    "ko": {
+     "title": "Three.js와 FFmpeg로 만드는 60초 로블록스풍 스토리 릴스",
+     "summary": "인기 릴스의 전개를 분석해 Three.js로 블록 캐릭터 씬을 만들고, Playwright·FFmpeg로 1080x1920 30fps MP4를 렌더링한 뒤 내레이션과 단어별 자막을 입히는 과정입니다.",
+     "tags": [
+      "Three.js",
+      "FFmpeg"
+     ]
+    },
+    "ja": {
+     "title": "Three.js と FFmpeg で作る60秒ロブロックス風ストーリー動画",
+     "summary": "バズ動画の構成を分解して Three.js でブロック調の 3D シーンを組み、Playwright と FFmpeg で 1080x1920・30fps の MP4 に書き出して音声と単語字幕を付けるワークフローです。",
+     "tags": [
+      "Three.js",
+      "FFmpeg"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-19",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-19.mp4"
+    ],
+    "poster": "motion-graphics-19.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "MatinSenPai",
+    "url": "https://x.com/MatinSenPai"
+   },
+   "sourceUrl": "https://x.com/MatinSenPai/status/2120210882382971263",
+   "needsReference": false,
+   "preview": "ببینید Fable 5.2 چی ساخت فقط با یه پرامپت:) نه بلندر، نه mcp خاصی، نه Skill، هیچی. کد خالص زیباتر از همه‌شون بوده تا به الان، اما مصرفش هم از همه بالاتر. 11 دلار API مصرف کرد و 50-60 درصد از لیمیت 5 ساعته‌ام. این هم پرامپت همیشگی: make a dynamic 15-second motion graphics video",
+   "complete": false,
+   "prompt": "ببینید Fable 5.2 چی ساخت فقط با یه پرامپت:) نه بلندر، نه mcp خاصی، نه Skill، هیچی. کد خالص\nزیباتر از همه‌شون بوده تا به الان، اما مصرفش هم از همه بالاتر. 11 دلار API مصرف کرد و 50-60 درصد از لیمیت 5 ساعته‌ام. این هم پرامپت همیشگی:\nmake a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+   "text": {
+    "en": {
+     "title": "Pure-code 15-second motion designer résumé showreel",
+     "summary": "Persian post running the classic one-line 15-second showreel prompt with zero Blender, MCP, or skills; the author reports $11 API cost.",
+     "tags": [
+      "One-liner",
+      "Showreel"
+     ]
+    },
+    "zh": {
+     "title": "无 Blender 无技能，纯代码跑出的 15 秒简历作品集短片",
+     "summary": "波斯语帖子实测经典的「15 秒动态设计师简历作品集」一句英文提示词，不用任何 MCP 或外部技能，作者称 API 花费约 $11。",
+     "tags": [
+      "一句话",
+      "作品集短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "無 Blender 無技能，純程式碼產出的 15 秒履歷作品集短片",
+     "summary": "波斯語貼文實測經典的「15 秒動態設計師履歷作品集」一句英文提示詞，不用任何 MCP 或外部技能，作者稱 API 花費約 $11。",
+     "tags": [
+      "一句話",
+      "作品集短片"
+     ]
+    },
+    "ko": {
+     "title": "Blender·MCP 없이 순수 코드로 만든 15초 이력서 쇼릴",
+     "summary": "별도 도구나 스킬 없이 영문 한 줄 프롬프트로 15초 모션 디자이너 쇼릴을 뽑은 페르시아어 후기이며, 작성자는 API 비용 $11이 들었다고 밝혔습니다.",
+     "tags": [
+      "한 줄 프롬프트",
+      "쇼릴"
+     ]
+    },
+    "ja": {
+     "title": "Blender も MCP も使わず純コードで作る15秒履歴書ショーリール",
+     "summary": "定番の英語1行プロンプトを外部ツールやスキルなしで実行したペルシャ語投稿の作例で、作者は API 費用が $11 だったと報告しています。",
+     "tags": [
+      "1行プロンプト",
+      "ショーリール"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-12",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-12.mp4"
+    ],
+    "poster": "product-launch-12.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 20,
+   "ratio": "16:9",
+   "author": {
+    "name": "PeetuKupiainen",
+    "url": "https://x.com/PeetuKupiainen"
+   },
+   "sourceUrl": "https://x.com/PeetuKupiainen/status/2119919801674162539",
+   "needsReference": false,
+   "preview": "> Create a product launch video for",
+   "complete": true,
+   "prompt": "> Create a product launch video for",
+   "text": {
+    "en": {
+     "title": "20-second product launch video from a starter prompt",
+     "summary": "Minimal one-line product-launch prompt template producing a 20-second 1080p launch clip.",
+     "tags": [
+      "Launch film",
+      "Template"
+     ]
+    },
+    "zh": {
+     "title": "极简开篇模板生成的 20 秒产品发布片",
+     "summary": "以「为……制作产品发布视频」为起手模板生成的 20 秒 1080p 产品宣传短片。",
+     "tags": [
+      "发布片",
+      "模板"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡起手範本產生的 20 秒產品發表片",
+     "summary": "以「為……製作產品發表影片」為起手範本產生的 20 秒 1080p 產品宣傳短片。",
+     "tags": [
+      "發表片",
+      "範本"
+     ]
+    },
+    "ko": {
+     "title": "단순 시작 프롬프트로 만든 20초 제품 출시 영상",
+     "summary": "짧은 제품 출시 영상 요청 템플릿으로 완성한 20초 1080p 홍보 클립입니다.",
+     "tags": [
+      "출시 영상",
+      "템플릿"
+     ]
+    },
+    "ja": {
+     "title": "シンプルな開始テンプレートで作る20秒の製品ローンチ動画",
+     "summary": "「〜向けの製品ローンチ動画を作る」という短い定型文から生成した20秒・1080p の紹介映像です。",
+     "tags": [
+      "ローンチ映像",
+      "テンプレート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-09",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-09.mp4"
+    ],
+    "poster": "games-09.webp",
+    "width": 544,
+    "height": 544
+   },
+   "seconds": 12,
+   "ratio": "1:1",
+   "author": {
+    "name": "SamgreyAi",
+    "url": "https://x.com/SamgreyAi"
+   },
+   "sourceUrl": "https://x.com/SamgreyAi/status/2122440859891409372",
+   "needsReference": false,
+   "preview": "Gemini 4 Hydrogen just built a horse out of Minecraft blocks and called it a day Same prompt, 4 AI workflows: a horse galloping through water. Same horse, same lake, but the gap between the results is brutal The horse racing department is cooked 🥇 Fable 5.2 → low-poly horse in",
+   "complete": false,
+   "prompt": "Gemini 4 Hydrogen just built a horse out of Minecraft blocks and called it a day \n\nSame prompt, 4 AI workflows: a horse galloping through water.\n\nSame horse, same lake, but the gap between the results is brutal \n\nThe horse racing department is cooked\n\n🥇 Fable 5.2 → low-poly horse in a low-poly world, huge water splashes and a gallop that actually looks heavy\n\n🥈 Gemini 4 Carbon → warm sunset canyon, smooth horse and a very cinematic look\n\n🥉 GPT-6 Astra → beautiful mountains and forest, but a low-poly horse inside a realistic world\n\n💀 Gemini 4 Hydrogen → somehow a black voxel horse that looks like it escaped from Minecraft\n\nThe interesting part isn’t the horse\n\nIt’s how the legs, the splashes and the reflections work together\n\nPretty lighting can’t save you if the water doesn’t react to every hoof\n\nFable made the whole scene feel like one world, while Astra’s horse and background look like they belong to different games\n\nAt this point AI doesn’t need better horses\n\nIt needs to learn how water works \n\nWhich horse would you pick?",
+   "text": {
+    "en": {
+     "title": "Horse galloping through water: 4-model physics comparison",
+     "summary": "Compares Fable 5.2, Gemini 4 Carbon, GPT-6 Astra, and Gemini 4 Hydrogen on water splashes, reflections, and style consistency across horse and terrain.",
+     "tags": [
+      "Comparison",
+      "Physics"
+     ]
+    },
+    "zh": {
+     "title": "骏马踏水飞奔：四套工作流物理与画风横评",
+     "summary": "同题实测 Fable 5.2、Gemini 4 Carbon、GPT-6 Astra 与 Gemini 4 Hydrogen，重点对比马蹄溅起的水花、倒影以及角色与环境的画风统一性。",
+     "tags": [
+      "模型对比",
+      "物理模拟"
+     ]
+    },
+    "zh-TW": {
+     "title": "駿馬踏水飛奔：四套工作流物理與畫風橫評",
+     "summary": "同題實測 Fable 5.2、Gemini 4 Carbon、GPT-6 Astra 與 Gemini 4 Hydrogen，重點對比馬蹄濺起的水花、倒影以及角色與環境的畫風一致性。",
+     "tags": [
+      "模型比較",
+      "物理模擬"
+     ]
+    },
+    "ko": {
+     "title": "물 위를 달리는 말: 4개 모델 물보라·일관성 비교",
+     "summary": "Fable 5.2, Gemini 4 Carbon, GPT-6 Astra, Gemini 4 Hydrogen의 결과물을 말의 움직임, 발굽에 튀는 물보라와 반사, 배경 스타일 통일성 기준으로 비교합니다.",
+     "tags": [
+      "모델 비교",
+      "물리 시뮬레이션"
+     ]
+    },
+    "ja": {
+     "title": "水辺を駆ける馬：4モデルの物理描写・統一感比較",
+     "summary": "Fable 5.2・Gemini 4 Carbon・GPT-6 Astra・Gemini 4 Hydrogen を並べ、水しぶきや水面の反射、馬と背景の美術的統一感を比較した検証です。",
+     "tags": [
+      "モデル比較",
+      "物理シミュレーション"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-20",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-20.mp4"
+    ],
+    "poster": "motion-graphics-20.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "3:4",
+   "author": {
+    "name": "velesxbt",
+    "url": "https://x.com/velesxbt"
+   },
+   "sourceUrl": "https://x.com/velesxbt/status/2125280167572677110",
+   "needsReference": false,
+   "preview": "JANE STREET makes $11 MILLION per employee because machines do the trading. here's the f*cking one-person hedge fund, built on Fable 5.2. one AI comes up with the ideas. a few cheaper ones test them. any idea that fails on data it hasn't seen gets thrown out. and one small",
+   "complete": false,
+   "prompt": "JANE STREET makes $11 MILLION per employee because machines do the trading. here's the f*cking one-person hedge fund, built on Fable 5.2.\n\none AI comes up with the ideas. a few cheaper ones test them. any idea that fails on data it hasn't seen gets thrown out. and one small script can block any trade before it goes through.\n\nthe AI never touches the money. the code does, with 3 rules:\n→ never more than 2% of the account in one trade\n→ fake money for the first 30 days\n→ every decision written down\n\nthe one with the ideas never gets to sign the trade. real funds work the same way.\n\nthe whole setup is on one page, and the prompt to build it is below. save it before your bot touches real money.",
+   "text": {
+    "en": {
+     "title": "Single-page algorithmic trading setup with risk guardrails",
+     "summary": "Motion overview of a one-person fund workflow where AI proposes strategies, cheaper models backtest out-of-sample, and fixed code caps risk at 2% with 30-day paper trading.",
+     "tags": [
+      "Workflow",
+      "Dashboard"
+     ]
+    },
+    "zh": {
+     "title": "带硬编码风控闸门的一人量化策略工作流展示",
+     "summary": "单页架构演示：高阶模型提出策略、小模型做样本外回测，再由固定代码强制执行单笔 2% 仓位上限、30 天模拟盘与全链路日志。",
+     "tags": [
+      "工作流",
+      "看板"
+     ]
+    },
+    "zh-TW": {
+     "title": "帶硬編碼風控閘門的一人量化策略工作流展示",
+     "summary": "單頁架構展示：高階模型提出策略、小模型做樣本外回測，再由固定程式碼強制執行單筆 2% 部位上限、30 天模擬盤與全鏈路日誌。",
+     "tags": [
+      "工作流",
+      "儀表板"
+     ]
+    },
+    "ko": {
+     "title": "하드코딩 리스크 규칙을 둔 1인 퀀트 트레이딩 대시보드",
+     "summary": "AI가 전략을 제안하고 하위 모델이 미관측 데이터로 검증한 뒤, 거래당 2% 상한·30일 모의투자·전수 로깅을 코드로 강제하는 단일 페이지 워크플로 소개입니다.",
+     "tags": [
+      "워크플로",
+      "대시보드"
+     ]
+    },
+    "ja": {
+     "title": "ハードコードした資金管理ルール付き1人クオンツ運用画面",
+     "summary": "AI が戦略を立案し軽量モデルが未知データで検証したうえ、1取引2%上限・30日ペーパートレード・全判断記録を固定コードで制御する構成の解説映像です。",
+     "tags": [
+      "ワークフロー",
+      "ダッシュボード"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-10",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-10.mp4"
+    ],
+    "poster": "games-10.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 28,
+   "ratio": "16:9",
+   "author": {
+    "name": "kloss_xyz",
+    "url": "https://x.com/kloss_xyz"
+   },
+   "sourceUrl": "https://x.com/kloss_xyz/status/2124646782433124652",
+   "needsReference": false,
+   "preview": "Want to test out your 3D ideas before committing endless hours to modeling and rendering them? You can skip Blender and Three.js. Use raw WebGL and GLSL shaders to build a hyper-realistic scene with GPT-6.2 Astra or Fable 5.2. You’ll get a single HTML file in under 20 minutes. I",
+   "complete": false,
+   "prompt": "Want to test out your 3D ideas before committing endless hours to modeling and rendering them?\n\nYou can skip Blender and Three.js. Use raw WebGL and GLSL shaders to build a hyper-realistic scene with GPT-6.2 Astra or Fable 5.2. You’ll get a single HTML file in under 20 minutes.\n\nI remixed this prompt into 20 of my own. Here are 3 of my favorites.\n\nPrototype a game, test a site idea, or pitch a partner or collaborators before you polish anything.\n\nSave this prompt, remix the process, and show me the most beautiful thing you build.\n\nMy 3 prompts for these are below.",
+   "text": {
+    "en": {
+     "title": "Rapid 3D scene prototyping in raw WebGL and GLSL",
+     "summary": "Skips Blender and Three.js to generate single-HTML hyper-realistic shader scenes in under 20 minutes for quick game or site pitches (3 remixes shown).",
+     "tags": [
+      "WebGL",
+      "GLSL"
+     ]
+    },
+    "zh": {
+     "title": "跳过 Blender 与 Three.js 的原生 WebGL/GLSL 快速原型",
+     "summary": "20 分钟内用原生 WebGL 和 GLSL 着色器生成单页 HTML 高拟真 3D 场景原型，展示作者二次改写的 3 个案例。",
+     "tags": [
+      "WebGL",
+      "GLSL"
+     ]
+    },
+    "zh-TW": {
+     "title": "跳過 Blender 與 Three.js 的原生 WebGL/GLSL 快速原型",
+     "summary": "20 分鐘內用原生 WebGL 和 GLSL 著色器產生單頁 HTML 高擬真 3D 場景原型，展示作者二次改寫的 3 個案例。",
+     "tags": [
+      "WebGL",
+      "GLSL"
+     ]
+    },
+    "ko": {
+     "title": "원시 WebGL과 GLSL 셰이더로 20분 안에 뽑는 3D 프로토타입",
+     "summary": "Blender나 Three.js를 거치지 않고 단일 HTML 파일에 WebGL·GLSL 셰이더만으로 사실적인 3D 씬을 빠르게 실험한 3가지 리믹스 사례입니다.",
+     "tags": [
+      "WebGL",
+      "GLSL"
+     ]
+    },
+    "ja": {
+     "title": "生 WebGL と GLSL シェーダーで20分以内に作る 3D プロトタイプ",
+     "summary": "Blender や Three.js を使わず単一 HTML の WebGL・GLSL シェーダーだけで高精細な 3D シーンを素早く試作した3つのリミックス例です。",
+     "tags": [
+      "WebGL",
+      "GLSL"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-12",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-12.mp4"
+    ],
+    "poster": "music-12.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 60,
+   "ratio": "16:9",
+   "author": {
+    "name": "cyrilXBT",
+    "url": "https://x.com/cyrilXBT"
+   },
+   "sourceUrl": "https://x.com/cyrilXBT/status/2121800440639811713",
+   "needsReference": false,
+   "preview": "this isn't animation software it's not a video model either it's 368 lines of code i gave fable 5.2 one prompt and it wrote a 60 second film from scratch > 13 shots, 1,440 frames at 1080p > a full storm: lightning, giant waves, rain > every sound made from pure math, thunder to",
+   "complete": false,
+   "prompt": "this isn't animation software\n\nit's not a video model either\n\nit's 368 lines of code\n\ni gave fable 5.2 one prompt and it wrote a 60 second film from scratch\n\n> 13 shots, 1,440 frames at 1080p\n> a full storm: lightning, giant waves, rain\n> every sound made from pure math, thunder to music\n> zero image generation\n> it ran on the first try\n\nthe whole film lives in a single HTML file\n\nopen it in a browser and it plays\n\na year ago this needed a team\n\nfull code below",
+   "text": {
+    "en": {
+     "title": "60-second storm film in 368 lines of HTML",
+     "summary": "Single self-contained HTML file rendering 13 shots and 1,440 frames at 1080p—lightning, waves, rain, and math-synthesized thunder and music—on the first try.",
+     "tags": [
+      "HTML",
+      "Music in code"
+     ]
+    },
+    "zh": {
+     "title": "368 行单页 HTML 一次性跑通 60 秒暴风雨短片",
+     "summary": "全片装在一个浏览器可打开的 HTML 文件里，共 13 个镜头、1,440 帧 1080p 画面，闪电、海浪、暴雨以及雷声和配乐全由数学公式合成。",
+     "tags": [
+      "单页 HTML",
+      "代码配乐"
+     ]
+    },
+    "zh-TW": {
+     "title": "368 行單頁 HTML 一次做出 60 秒暴風雨短片",
+     "summary": "全片裝在一個瀏覽器可直接開啟的 HTML 檔裡，共 13 個鏡頭、1,440 格 1080p 畫面，閃電、海浪、暴雨以及雷聲和配樂全由數學公式合成。",
+     "tags": [
+      "單頁 HTML",
+      "程式配樂"
+     ]
+    },
+    "ko": {
+     "title": "368줄 단일 HTML로 첫 시도에 완성한 60초 폭풍 단편",
+     "summary": "외부 이미지 없이 HTML 파일 하나로 번개·파도·비 등 13개 샷·1,440프레임(1080p)과 수학적으로 합성한 천둥·음악까지 한 번에 실행됩니다.",
+     "tags": [
+      "단일 HTML",
+      "코드 음악"
+     ]
+    },
+    "ja": {
+     "title": "368行の単一 HTML で一発動作した60秒の嵐ショートフィルム",
+     "summary": "ブラウザで開くだけの1ファイルの HTML に、稲妻・高波・雨の13カット1,440フレーム（1080p）と数式合成の雷鳴・音楽までを収めています。",
+     "tags": [
+      "単一 HTML",
+      "コードで音楽"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-21",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-21.mp4"
+    ],
+    "poster": "motion-graphics-21.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "abxxai",
+    "url": "https://x.com/abxxai"
+   },
+   "sourceUrl": "https://x.com/abxxai/status/2125229525856633000",
+   "needsReference": false,
+   "preview": "Fable 5.2 and Seedance 2.5 just nailed paper puppet animation\n\nmade in @FishCreativeHQ workflow + prompts below 👇",
+   "complete": true,
+   "prompt": "Fable 5.2 and Seedance 2.5 just nailed paper puppet animation\n\nmade in @FishCreativeHQ workflow + prompts below 👇",
+   "text": {
+    "en": {
+     "title": "Paper-puppet animation with Seedance 2.5",
+     "summary": "15-second tactile paper-puppet motion clip built with Fable 5.2 and Seedance 2.5 inside a FishCreativeHQ workflow.",
+     "tags": [
+      "Seedance 2.5",
+      "Papercraft"
+     ]
+    },
+    "zh": {
+     "title": "搭配 Seedance 2.5 制作的剪纸木偶动画",
+     "summary": "在 FishCreativeHQ 工作流中结合 Fable 5.2 与 Seedance 2.5 产出的 15 秒纸偶定格质感动画。",
+     "tags": [
+      "Seedance 2.5",
+      "纸艺"
+     ]
+    },
+    "zh-TW": {
+     "title": "搭配 Seedance 2.5 製作的剪紙木偶動畫",
+     "summary": "在 FishCreativeHQ 工作流中結合 Fable 5.2 與 Seedance 2.5 產出的 15 秒紙偶定格質感動畫。",
+     "tags": [
+      "Seedance 2.5",
+      "紙藝"
+     ]
+    },
+    "ko": {
+     "title": "Seedance 2.5와 함께 만든 종이 인형 애니메이션",
+     "summary": "FishCreativeHQ 워크플로 안에서 Fable 5.2와 Seedance 2.5를 결합해 15초 분량의 종이 인형 질감 모션을 구현했습니다.",
+     "tags": [
+      "Seedance 2.5",
+      "종이공예"
+     ]
+    },
+    "ja": {
+     "title": "Seedance 2.5 と組み合わせた紙人形アニメーション",
+     "summary": "FishCreativeHQ のワークフロー上で Fable 5.2 と Seedance 2.5 を連携させ、立体的な紙人形風の動きを15秒にまとめた作例です。",
+     "tags": [
+      "Seedance 2.5",
+      "ペーパークラフト"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-13",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-13.mp4"
+    ],
+    "poster": "3d-scenes-13.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 44,
+   "ratio": "16:9",
+   "author": {
+    "name": "calebfahlgren",
+    "url": "https://x.com/calebfahlgren"
+   },
+   "sourceUrl": "https://x.com/calebfahlgren/status/2120680922336862315",
+   "needsReference": false,
+   "preview": "i want you to build a triple AAA level mini house like the one in call of duty nuketown, like that two story house, incredible detail, can run in threejs fps. send me screenshots as you build it and use subagents ot critique. this should be incredible. use hf jobs for gpu for",
+   "complete": false,
+   "prompt": "i want you to build a triple AAA level mini house like the one in call of duty nuketown, like that two story house, incredible detail, can run in threejs fps. send me screenshots as you build it and use subagents ot critique. this should be incredible.\n\nuse hf jobs for gpu for rendering",
+   "text": {
+    "en": {
+     "title": "Nuketown-style two-story house for Three.js FPS",
+     "summary": "Spec asking for a high-detail two-story house running in Three.js FPS mode, sending progress screenshots to critique subagents and using Hugging Face GPU jobs to render.",
+     "tags": [
+      "Three.js",
+      "Subagents"
+     ]
+    },
+    "zh": {
+     "title": "面向 Three.js FPS 的核弹小镇风格两层房屋",
+     "summary": "要求在 Three.js 第一人称视角里运行的高精度两层住宅，边搭边截图给子代理挑刺，并用 Hugging Face GPU 任务完成渲染。",
+     "tags": [
+      "Three.js",
+      "子代理"
+     ]
+    },
+    "zh-TW": {
+     "title": "面向 Three.js FPS 的核彈小鎮風格兩層房屋",
+     "summary": "要求在 Three.js 第一人稱視角裡運作的高精度兩層住宅，邊搭邊截圖給子代理審查，並用 Hugging Face GPU 任務完成算繪。",
+     "tags": [
+      "Three.js",
+      "子代理"
+     ]
+    },
+    "ko": {
+     "title": "Three.js FPS용 누크타운풍 2층 주택 3D 빌드",
+     "summary": "Call of Duty 누크타운풍 2층 집을 Three.js FPS 환경으로 만들고, 중간 스크린샷을 서브에이전트가 검수하며 Hugging Face GPU 잡으로 렌더링했습니다.",
+     "tags": [
+      "Three.js",
+      "서브에이전트"
+     ]
+    },
+    "ja": {
+     "title": "Three.js FPS 向けのニュークタウン風2階建て住宅",
+     "summary": "Call of Duty 風の2階建て住宅を Three.js の FPS 向けに作り込み、途中スクリーンショットをサブエージェントに批評させつつ Hugging Face の GPU ジョブで描画した例です。",
+     "tags": [
+      "Three.js",
+      "サブエージェント"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-13",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-13.mp4"
+    ],
+    "poster": "music-13.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 45,
+   "ratio": "16:9",
+   "author": {
+    "name": "aug5thmusic",
+    "url": "https://x.com/aug5thmusic"
+   },
+   "sourceUrl": "https://x.com/aug5thmusic/status/2119879973318414392",
+   "needsReference": false,
+   "preview": "In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor. Use two staves -- soprano and alto on the top staff, tenor and bass on the bottom staff. Respond with only the code block.",
+   "complete": true,
+   "prompt": "In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor. Use two staves -- soprano and alto on the top staff, tenor and bass on the bottom staff. Respond with only the code block.",
+   "text": {
+    "en": {
+     "title": "Bach-style 4-part chorale in G minor via LilyPond",
+     "summary": "LilyPond 2.24 prompt requesting a 3/4 time G-minor chorale across soprano/alto and tenor/bass staves, returning only the score code block.",
+     "tags": [
+      "LilyPond",
+      "Bach"
+     ]
+    },
+    "zh": {
+     "title": "用 LilyPond 编写 G 小调四声部巴赫风格众赞歌",
+     "summary": "指定 LilyPond 2.24 语法，按 3/4 拍、G 小调分高低两行谱表编写四声部众赞歌，并要求只输出代码块。",
+     "tags": [
+      "LilyPond",
+      "巴赫"
+     ]
+    },
+    "zh-TW": {
+     "title": "用 LilyPond 編寫 G 小調四聲部巴哈風格聖詠",
+     "summary": "指定 LilyPond 2.24 語法，依 3/4 拍、G 小調分高低兩行譜表編寫四聲部聖詠，並要求只輸出程式碼區塊。",
+     "tags": [
+      "LilyPond",
+      "巴哈"
+     ]
+    },
+    "ko": {
+     "title": "LilyPond 2.24로 쓴 G단조 4성부 바흐풍 코랄",
+     "summary": "3/4박자 G단조 곡을 두 보표(소프라노·알토 / 테너·베이스)로 나눠 LilyPond 코드 블록만 출력하도록 지정한 작곡 프롬프트입니다.",
+     "tags": [
+      "LilyPond",
+      "바흐"
+     ]
+    },
+    "ja": {
+     "title": "LilyPond 2.24 で書くト短調・4声のバッハ風コラール",
+     "summary": "3/4拍子・ト短調の4声コラールを2段譜（ソプラノ・アルトとテノール・バス）で LilyPond コードブロックのみ出力させる指示です。",
+     "tags": [
+      "LilyPond",
+      "バッハ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-22",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-22.mp4"
+    ],
+    "poster": "motion-graphics-22.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "seconds": 16,
+   "ratio": "3:4",
+   "author": {
+    "name": "socialwithaayan",
+    "url": "https://x.com/socialwithaayan"
+   },
+   "sourceUrl": "https://x.com/socialwithaayan/status/2121610443714343220",
+   "needsReference": false,
+   "preview": "Fable 5.2 just directed a full night scene from one idea..\n\nSeedance 2.5 shot it in one take. the zoom into her skin at 10s is the part that gets me 👀\n\nfull breakdown + every prompt below 👇",
+   "complete": true,
+   "prompt": "Fable 5.2 just directed a full night scene from one idea..\n\nSeedance 2.5 shot it in one take. the zoom into her skin at 10s is the part that gets me 👀\n\nfull breakdown + every prompt below 👇",
+   "text": {
+    "en": {
+     "title": "One-take night scene directed into Seedance 2.5",
+     "summary": "Fable 5.2 scripts a single-take night shot from one concept and Seedance 2.5 renders the 16-second clip with a close zoom at 10 seconds.",
+     "tags": [
+      "Seedance 2.5",
+      "One take"
+     ]
+    },
+    "zh": {
+     "title": "单镜头夜景调度接 Seedance 2.5 一镜到底成片",
+     "summary": "由 Fable 5.2 根据单一构想拆分夜景分镜并交由 Seedance 2.5 一镜拍摄，第 10 秒顺滑推近皮肤特写。",
+     "tags": [
+      "Seedance 2.5",
+      "一镜到底"
+     ]
+    },
+    "zh-TW": {
+     "title": "單鏡頭夜景分鏡接 Seedance 2.5 一鏡到底成片",
+     "summary": "由 Fable 5.2 依單一構想拆分夜景分鏡並交由 Seedance 2.5 一鏡拍攝，第 10 秒流暢推近皮膚特寫。",
+     "tags": [
+      "Seedance 2.5",
+      "一鏡到底"
+     ]
+    },
+    "ko": {
+     "title": "Seedance 2.5 원테이크로 촬영한 야간 씬 연출",
+     "summary": "아이디어 하나로 Fable 5.2가 야간 씬을 연출하고 Seedance 2.5가 10초 지점의 클로즈업 줌까지 한 테이크로 뽑아낸 16초 클립입니다.",
+     "tags": [
+      "Seedance 2.5",
+      "원테이크"
+     ]
+    },
+    "ja": {
+     "title": "Seedance 2.5 で一発撮りしたナイトシーン演出",
+     "summary": "1つのアイデアから Fable 5.2 が夜のワンカット演出を組み、Seedance 2.5 が10秒目の寄りズームまで一気に撮り切った16秒映像です。",
+     "tags": [
+      "Seedance 2.5",
+      "長回し"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-14",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-14.mp4"
+    ],
+    "poster": "3d-scenes-14.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 21,
+   "ratio": "16:9",
+   "author": {
+    "name": "0xKenny1st",
+    "url": "https://x.com/0xKenny1st"
+   },
+   "sourceUrl": "https://x.com/0xKenny1st/status/2125338221378773417",
+   "needsReference": false,
+   "preview": "I can't believe Fable 5.2 opened Blender and built this by itself. I asked for an ancient village hidden in a forest. It didn't generate a video. It wrote a Blender script, scattered thousands of trees with geometry nodes, laid out the village in a ring, filled the plots with",
+   "complete": false,
+   "prompt": "I can't believe Fable 5.2 opened Blender and built this by itself.\n\nI asked for an ancient village hidden in a forest. It didn't generate a video. It wrote a Blender script, scattered thousands of trees with geometry nodes, laid out the village in a ring, filled the plots with water and rendered the shot in Cycles.\n\n2,880 frames, 4K, one continuous aerial take.\n\nWhat's in the scene:\n\nA forest so dense it looks shot from a drone.\nA round clearing with a ring of huts around the center.\nDozens of flooded plots reflecting the sky.\nA river winding through the trees at the top of the frame.\nTiny figures moving between the huts, with smoke rising from the fires.\n\nHow it was made: 1 prompt, 5 follow-ups, 4 hours of Blender rendering.\n\nClaude does not just make videos now. It builds whole worlds.",
+   "text": {
+    "en": {
+     "title": "Ancient forest village rendered in Blender Cycles (4K)",
+     "summary": "Writes a Blender Python script scattering geometry-node trees, laying out a ring of huts with flooded plots, figures, and fire smoke across 2,880 4K aerial frames.",
+     "tags": [
+      "Blender",
+      "Cycles"
+     ]
+    },
+    "zh": {
+     "title": "Blender Cycles 航拍密林古村落（4K / 2,880 帧）",
+     "summary": "1 条主提示词加 5 轮追问写出 Blender Python 脚本：用几何节点散布万棵密林，环形村落配蓄水倒影田、行人及炊烟，Cycles 耗时 4 小时渲染 4K 一镜到底航拍。",
+     "tags": [
+      "Blender",
+      "Cycles"
+     ]
+    },
+    "zh-TW": {
+     "title": "Blender Cycles 航拍密林古村落（4K / 2,880 格）",
+     "summary": "1 條主提示詞加 5 輪追問寫出 Blender Python 腳本：用幾何節點散布密集森林，環形村落配蓄水倒影田、行人及炊煙，Cycles 耗時 4 小時算繪 4K 一鏡到底航拍。",
+     "tags": [
+      "Blender",
+      "Cycles"
+     ]
+    },
+    "ko": {
+     "title": "Blender Cycles 4K 항공 원테이크: 숲속 고대 마을",
+     "summary": "Blender Python 스크립트와 지오메트리 노드로 울창한 숲과 원형 오두막 마을, 하늘이 비치는 물웅덩이, 작은 인물과 연기까지 4시간 동안 4K 2,880프레임으로 렌더링했습니다.",
+     "tags": [
+      "Blender",
+      "Cycles"
+     ]
+    },
+    "ja": {
+     "title": "Blender Cycles で描く森の古代集落 4K 空撮ワンカット",
+     "summary": "Blender の Python スクリプトとジオメトリノードで密林・環状集落・空を映す水田・行き交う人物と煙を配置し、4時間かけて 4K・2,880フレームを書き出した作品です。",
+     "tags": [
+      "Blender",
+      "Cycles"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-14",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-14.mp4"
+    ],
+    "poster": "music-14.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 13,
+   "ratio": "16:9",
+   "author": {
+    "name": "vib3coded",
+    "url": "https://x.com/vib3coded"
+   },
+   "sourceUrl": "https://x.com/vib3coded/status/2119877121732419838",
+   "needsReference": false,
+   "preview": "Make \"Daybreak Switch\", No. 062 in a series of web material studies: a night-to-morning toggle in its own original style, as a single self-contained page (no libraries; raw WebGL2 + Web Audio + a 2D pixel buffer). Editorial layout: a small \"Material Studies / No. 062 · WebGL +",
+   "complete": false,
+   "prompt": "Make \"Daybreak Switch\", No. 062 in a series of web material studies: a night-to-morning toggle in its own original style, as a single self-contained page (no libraries; raw WebGL2 + Web Audio + a 2D pixel buffer). Editorial layout: a small \"Material Studies / No. 062 · WebGL + Web Audio\" kicker, an italic serif title \"Daybreak Switch.\", a one-line caption; the switch centred and large; below it readouts (Clock, Light, Music), a hint line and a \"Sound on/off\" button. The whole page's colours (background, text, lines) follow the switch from a dark dusk-indigo at night to a pale lavender-grey by day. Works at phone width.\n\nTHE SWITCH\n- A pill-shaped switch in a moulded bezel: white glossy plastic by day, graphite by night. A soft drop shadow falls on the page and fades to nothing before the canvas edge, with a slight inner shadow along the top of the track.\n- Inside, a 176×50 pixel-art room, redrawn every frame on the CPU and shown with nearest sampling, never smoothed. Whole device pixels per scene pixel where there is room.\n- The knob is a vertical capsule of clear jelly glass, a little taller than the track, drawn in one full-canvas WebGL2 fragment shader:\n  - it magnifies (~1.28×) and bends the pixels under it;\n  - it splits R/G/B at its rim, with a darker refraction band, a bright edge and a Fresnel tint;\n  - two highlights: a long soft streak at the upper left and a small dot at the lower right;\n  - light focused toward its foot, and a soft shadow on the room.\n- The knob lags the finger on a spring, stretches horizontally with speed (squashing vertically to keep its volume), and wobbles on a damped spring fed by its acceleration.\n- Inside the knob the room is always shown fully lit: the glass carries the morning.\n- Controls: drag the knob or drag anywhere on the track; tap to toggle to the other end (it travels there on its spring); arrow keys, Home/End, Space/Enter; role=\"slider\" with aria values.\n\nTHE ROOM (original, cosy palette)\nBuilt from filled shapes stamped with an automatic 1-px outline and a light top / dark bottom, so every object reads as a pixel sprite:\n- butter-yellow diamond wallpaper, teal wainscot, plank floor, a coral/cream/teal striped rug;\n- a big window with curtains over a town of roofs;\n- a shelf of coloured jelly jars and books, a potted plant;\n- a brass floor lamp with a mint shade;\n- a red boombox on a wooden cabinet, a framed picture of a little jelly shark, a round wall clock, a blue panelled door;\n- a string of coloured bulbs sagging across the ceiling;\n- a purple pet bed under the window.\n\nLIGHT AND THE MORNING\n- The knob drags the dawn across the room: left of it is day, right of it still night (indigo ambient). The edge dissolves in a 4×4 Bayer dither, with a warm dawn band just behind the knob.\n- The window sky runs from night (navy, twinkling stars, a crescent moon, lit town windows) through dawn (violet to peach, the sun coming up) to day (blue, sun high, clouds drifting).\n- Moonlight shafts through the window at night, warm sun shafts by day.\n- The lamp clicks on early and casts a banded warm pool.\n- Each ceiling bulb lights as the knob passes it, with a coloured dithered glow.\n- Disco spots sweep the room at the party.\n- The wall clock runs from 02:00 to 10:00.\n\nTHE STORY, BY POSITION\n- An orange tabby cat:\n  - asleep, curled in its bed, breathing, with z's rising;\n  - awake, lying with its head up and blinking;\n  - sitting up;\n  - standing and walking out onto the rug;\n  - at the end dancing on its hind legs to the beat, in sunglasses, with pink ghost trails.\n- The plant sways and the boombox speakers thump with the beat; music notes float up from the boombox.\n- A disco ball comes down from the ceiling; confetti sparkles fall.\n- Glowing crescent echoes (coral to pink) trail behind the moving knob.\n- Near the end (from about 08:24 on the clock) a puppy waits outside: warm light shows under the door with the shadows of its shifting paws, and it knocks. On each knock the door jolts 2 px, arcs of sound spring off it, and a \"!\" pops up over the cat; the knocking repeats every ~2.8 s until it's let in. At the very end the door swings open on a warm orange hallway and a white puppy with brown ears comes in, bobbing to the beat.\n\nSOUND — all synthesised live with Web Audio, original music\n- 100 BPM, a four-bar loop in F (Fmaj7 · Am7 · Dm7 · B♭maj7), on one lookahead-scheduled clock with a little swing.\n- Layers fade in by the knob's position:\n  0. Night: crickets (AM-chirped sine trains) and soft wind.\n  1. A music box arpeggiating the chords (bell partials, short room reverb).\n  2. A lo-fi beat (kick, noise-and-tone snare, hats) and a round bass.\n  3. Warm detuned pads and a square-wave tune with vibrato.\n  4. The party: four on the floor, claps, open hats, sub bass, the rest of the mix pumping under the kick.\n- The music sits behind a low-pass that opens with the dawn, and ~5 dB under the switch's own sounds.\n- Switch sounds:\n  - a glass tink plus a jelly blop when grabbed, a plop when released;\n  - a band-passed noise rub following the drag speed;\n  - a pentatonic pluck for every bulb lit (a glissando when you sweep across), softer and lower when one goes out;\n  - the lamp's double click and a cat's \"mrrp\" (formant-filtered saw) when it wakes;\n  - a riser and crash into the party, and a record-brake when you drag back out of the beat;\n  - the puppy's yip when it comes in.\n- The knock, like a real heavy door knock: three hits 0.25 s apart, panned toward the door. Each hit is a knuckle click (band-passed noise) over a deep thump that sags from ~98 to ~60 Hz over a quarter second, with quicker overtones (190→128 Hz, 410 Hz) and soft saturation so small speakers hear it. The music ducks to ~45% under each hit, and the knocks peak at 3–4× the music's level.\n- Audio starts on the first touch; a Sound on/off button.\n- Readouts: Clock (02:00–10:00), Light (Night / First light / Sunrise / Morning / Party), Music (Crickets / Music box / Beat / Band / Party).",
+   "text": {
+    "en": {
+     "title": "Daybreak Switch: WebGL2 glass knob and pixel-art room",
+     "summary": "Zero-library single page combining a refractive WebGL2 jelly-glass slider, a 176x50 pixel room transitioning from night to a party, and a 5-layer live 100 BPM Web Audio score.",
+     "tags": [
+      "WebGL",
+      "Web Audio"
+     ]
+    },
+    "zh": {
+     "title": "破晓开关：WebGL2 折射玻璃滑块与像素小屋",
+     "summary": "无依赖单页作品：用 WebGL2 片元着色器做带色散与弹簧形变的玻璃拨钮，拉动 176×50 像素房间从深夜到清晨派对，并由 Web Audio 实时合成 5 层 100 BPM 配乐与敲门声。",
+     "tags": [
+      "WebGL",
+      "Web Audio"
+     ]
+    },
+    "zh-TW": {
+     "title": "破曉開關：WebGL2 折射玻璃滑桿與像素小屋",
+     "summary": "無依賴單頁作品：用 WebGL2 片段著色器做帶色散與彈簧形變的玻璃撥鈕，拉動 176×50 像素房間從深夜到清晨派對，並由 Web Audio 即時合成 5 層 100 BPM 配樂與敲門聲。",
+     "tags": [
+      "WebGL",
+      "Web Audio"
+     ]
+    },
+    "ko": {
+     "title": "Daybreak Switch: WebGL2 유리 노브와 픽셀 룸 스위치",
+     "summary": "라이브러리 없이 WebGL2 굴절 유리 슬라이더, 밤에서 아침 파티까지 바뀌는 176×50 픽셀 룸, 5개 레이어 100 BPM Web Audio 사운드를 단일 페이지에 구현했습니다.",
+     "tags": [
+      "WebGL",
+      "Web Audio"
+     ]
+    },
+    "ja": {
+     "title": "Daybreak Switch：WebGL2 ガラスつまみとピクセル部屋のスイッチ",
+     "summary": "ライブラリなしで屈折ガラスの WebGL2 スライダー、夜から朝のパーティーへ移ろう 176×50 ドットの部屋、5層構成の 100 BPM Web Audio 演奏を1ページに実装しています。",
+     "tags": [
+      "WebGL",
+      "Web Audio"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-23",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-23.mp4"
+    ],
+    "poster": "motion-graphics-23.webp",
+    "width": 1080,
+    "height": 1080
+   },
+   "seconds": 18,
+   "ratio": "1:1",
+   "author": {
+    "name": "abxxai",
+    "url": "https://x.com/abxxai"
+   },
+   "sourceUrl": "https://x.com/abxxai/status/2120863770486710542",
+   "needsReference": false,
+   "preview": "wtf.. i made this with Fable 5.2 and Seedance 2.5\n\nnobody's teaching the actual workflow behind these.. so here it is\n\nfull breakdown + every prompt below 👇",
+   "complete": true,
+   "prompt": "wtf.. i made this with Fable 5.2 and Seedance 2.5\n\nnobody's teaching the actual workflow behind these.. so here it is\n\nfull breakdown + every prompt below 👇",
+   "text": {
+    "en": {
+     "title": "Square-format motion clip paired with Seedance 2.5",
+     "summary": "18.1-second 1080x1080 video demonstration from a combined Fable 5.2 and Seedance 2.5 workflow.",
+     "tags": [
+      "Seedance 2.5",
+      "Motion"
+     ]
+    },
+    "zh": {
+     "title": "搭配 Seedance 2.5 制作的 18 秒方形动态短片",
+     "summary": "展示 Fable 5.2 与 Seedance 2.5 联用工作流生成的 1080×1080 方形动态短片（完整拆解见原推文回复）。",
+     "tags": [
+      "Seedance 2.5",
+      "动态视频"
+     ]
+    },
+    "zh-TW": {
+     "title": "搭配 Seedance 2.5 製作的 18 秒方形動態短片",
+     "summary": "展示 Fable 5.2 搭配 Seedance 2.5 工作流產生的 1080×1080 方形動態短片（完整拆解見原貼文回覆）。",
+     "tags": [
+      "Seedance 2.5",
+      "動態影片"
+     ]
+    },
+    "ko": {
+     "title": "Seedance 2.5와 함께 제작한 18초 정사각형 모션 영상",
+     "summary": "Fable 5.2와 Seedance 2.5 조합 워크플로로 만든 1080×1080 비율 18.1초 영상 데모입니다.",
+     "tags": [
+      "Seedance 2.5",
+      "모션 그래픽"
+     ]
+    },
+    "ja": {
+     "title": "Seedance 2.5 連携による18秒・正方形モーション映像",
+     "summary": "Fable 5.2 と Seedance 2.5 を組み合わせた制作手順から出力した、1080×1080・18.1秒のデモ映像です。",
+     "tags": [
+      "Seedance 2.5",
+      "モーショングラフィックス"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-15",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-15.mp4"
+    ],
+    "poster": "3d-scenes-15.webp",
+    "width": 1280,
+    "height": 656
+   },
+   "seconds": 30,
+   "ratio": "2:1",
+   "author": {
+    "name": "rewind02",
+    "url": "https://x.com/rewind02"
+   },
+   "sourceUrl": "https://x.com/rewind02/status/2120498751773057186",
+   "needsReference": false,
+   "preview": "create a low poly floating island scene in blender using blender mcp",
+   "complete": true,
+   "prompt": "create a low poly floating island scene in blender using blender mcp",
+   "text": {
+    "en": {
+     "title": "Low-poly floating island via Blender MCP",
+     "summary": "Single-sentence prompt driving Blender through Blender MCP to build and animate a 30-second low-poly floating island.",
+     "tags": [
+      "Blender",
+      "MCP"
+     ]
+    },
+    "zh": {
+     "title": "一句话通过 Blender MCP 生成低多边形浮空岛",
+     "summary": "仅用一句英文指令调用 Blender MCP，自动搭建并渲染出 30 秒低多边形浮空岛场景。",
+     "tags": [
+      "Blender",
+      "MCP"
+     ]
+    },
+    "zh-TW": {
+     "title": "一句話透過 Blender MCP 產生低多邊形浮空島",
+     "summary": "僅用一句英文指令呼叫 Blender MCP，自動搭建並算繪出 30 秒低多邊形浮空島場景。",
+     "tags": [
+      "Blender",
+      "MCP"
+     ]
+    },
+    "ko": {
+     "title": "Blender MCP 한 줄 지시로 만든 로우폴리 부유섬",
+     "summary": "Blender MCP를 연결해 한 문장 프롬프트만으로 30초 분량의 로우폴리 공중 섬 씬을 제작한 사례입니다.",
+     "tags": [
+      "Blender",
+      "MCP"
+     ]
+    },
+    "ja": {
+     "title": "Blender MCP への1文指示で作るローポリ浮遊島",
+     "summary": "Blender MCP 経由の短い1文だけで、ローポリの浮島シーンを30秒の映像として組み上げた作例です。",
+     "tags": [
+      "Blender",
+      "MCP"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-13",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-13.mp4"
+    ],
+    "poster": "games-13.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "RezAIT00",
+    "url": "https://x.com/RezAIT00"
+   },
+   "sourceUrl": "https://x.com/RezAIT00/status/2119898136894156960",
+   "needsReference": false,
+   "preview": "Build a single self-contained three.js HTML page that renders a 14-second animation (1280x720, 30fps, deterministic: expose window.renderAt(t) so every frame can be captured). Scene: a floating voxel diorama island - Paris, 1888, the Eiffel Tower under construction. Everything",
+   "complete": false,
+   "prompt": "Build a single self-contained three.js HTML page that renders a 14-second animation (1280x720, 30fps, deterministic: expose window.renderAt(t) so every frame can be captured).  Scene: a floating voxel diorama island - Paris, 1888, the Eiffel Tower under construction. Everything is already moving on frame 1.  Island: - floating chunk with layered rock underside, the Seine curving across the front with stone quays and an arched bridge - Champ de Mars: dirt work yard, stacks of iron girders, wooden sheds, a steam engine with a smoking chimney - around it: rows of Haussmann buildings with cream walls, grey zinc roofs, chimneys, tiny trees along the boulevards  The tower (the hero): - dark reddish-brown wrought iron lattice made of thin voxel beams with real X-bracing, not solid blocks - four curved legs and the first platform finished, the second level half built, the top section only a skeleton - wooden scaffolding towers under the legs, small creeper cranes on the structure lifting girders on chains - glowing orange rivet sparks where workers hammer, small puffs of steam  Life (hundreds of tiny voxel people, ~3 voxels tall): - riveting teams on every level with hammers swinging, workers walking along beams - girders hoisted by cranes swinging slowly into place - horse-drawn carts carrying iron across the yard, crowds of onlookers in 1880s clothes with top hats and parasols - a riverboat with a smoking funnel moving along the Seine, carriages crossing the bridge, pigeons circling the tower  Camera and look: - wide view of the whole island, slow orbit (~25 degrees) with a gentle push-in toward the tower - warm late-afternoon sun, soft shadows, ambient occlusion, light haze, rounded voxels, ACES tone mapping, soft bloom on sparks\n\nFull credits go to @semichenkko for this prompt",
+   "text": {
+    "en": {
+     "title": "1888 voxel Paris with Eiffel Tower under construction",
+     "summary": "Deterministic Three.js HTML page exposing `window.renderAt(t)`: floating Seine island, wrought-iron tower lattice, cranes, glowing rivet sparks, and hundreds of tiny voxel people.",
+     "tags": [
+      "Three.js",
+      "Voxel"
+     ]
+    },
+    "zh": {
+     "title": "1888 年建造中的埃菲尔铁塔体素浮岛",
+     "summary": "自包含 Three.js 单页暴露 `window.renderAt(t)` 实现逐帧捕获：浮空塞纳河岛、锻铁桁架塔身、塔吊铆接火花与数百名体素工人。",
+     "tags": [
+      "Three.js",
+      "体素"
+     ]
+    },
+    "zh-TW": {
+     "title": "1888 年建造中的艾菲爾鐵塔體素浮島",
+     "summary": "自包含 Three.js 單頁提供 `window.renderAt(t)` 方便逐格擷取：浮空塞納河島、鍛鐵桁架塔身、塔吊鉚接火花與數百名體素工人。",
+     "tags": [
+      "Three.js",
+      "體素"
+     ]
+    },
+    "ko": {
+     "title": "1888년 에펠탑 건설 현장 부유 복셀 파리",
+     "summary": "`window.renderAt(t)`로 프레임을 고정 캡처하는 단일 Three.js HTML로, 센강과 오스만 건물·크레인·불꽃 튀는 리벳 작업자까지 세밀한 복셀 디오라마로 구현했습니다.",
+     "tags": [
+      "Three.js",
+      "복셀"
+     ]
+    },
+    "ja": {
+     "title": "1888年・建設中のエッフェル塔を描く浮遊ボクセル・パリ",
+     "summary": "`window.renderAt(t)` を公開した決定論的 Three.js 単一 HTML で、セーヌ川やオスマン建築、クレーンの鉄骨吊り上げと火花、数百人のボクセル人物まで精密に描写します。",
+     "tags": [
+      "Three.js",
+      "ボクセル"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-15",
+   "category": "music",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-15.mp4"
+    ],
+    "poster": "music-15.webp",
+    "width": 1080,
+    "height": 1080
+   },
+   "seconds": 68,
+   "ratio": "1:1",
+   "author": {
+    "name": "ici_dab",
+    "url": "https://x.com/ici_dab"
+   },
+   "sourceUrl": "https://x.com/ici_dab/status/2119902189271605579",
+   "needsReference": false,
+   "preview": "I need you to create the most impressive thing I can share with people when you launch. It needs to be embeddable in a post and i can preface it however you like. it needs to have a visceral impact on people to show what you can do and the range of capabilities. It should grab",
+   "complete": false,
+   "prompt": "I need you to create the most impressive thing I can share with people when you launch. It needs to be embeddable in a post and i can preface it however you like. it needs to have a visceral impact on people to show what you can do and the range of capabilities. It should grab them quickly. Be amazingly clever about this.",
+   "text": {
+    "en": {
+     "title": "Open brief for a fast-hook, embeddable launch showcase",
+     "summary": "Asks the model to invent an embeddable 67.5-second piece with immediate visual impact that demonstrates its full range of capabilities.",
+     "tags": [
+      "Open brief",
+      "Showcase"
+     ]
+    },
+    "zh": {
+     "title": "用于首屏嵌入的高冲击力能力展示短片",
+     "summary": "开放式需求要求创作可嵌入帖子、开场就能抓人眼球并全面展现能力边界的 67.5 秒演示短片。",
+     "tags": [
+      "开放需求",
+      "展示片"
+     ]
+    },
+    "zh-TW": {
+     "title": "用於首屏嵌入的高衝擊力能力展示短片",
+     "summary": "開放式需求要求創作可嵌入貼文、開場就能抓住目光並全面展現能力邊界的 67.5 秒展示短片。",
+     "tags": [
+      "開放需求",
+      "展示片"
+     ]
+    },
+    "ko": {
+     "title": "게시물 임베드용 고임팩트 런치 쇼케이스 요청",
+     "summary": "출시 홍보 게시물에 바로 삽입해 초반부터 시선을 끌고 모델의 역량 폭을 보여 줄 67.5초짜리 데모를 자율 기획하게 한 프롬프트입니다.",
+     "tags": [
+      "열린 요청",
+      "쇼케이스"
+     ]
+    },
+    "ja": {
+     "title": "投稿埋め込み向けの高インパクトなローンチ展示映像",
+     "summary": "冒頭で素早く引き込みつつモデルの表現幅を示せる、SNS 埋め込み向けの67.5秒デモを自律企画させるおまかせ指示です。",
+     "tags": [
+      "おまかせ指示",
+      "ショーケース"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-24",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-24.mp4"
+    ],
+    "poster": "motion-graphics-24.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 28,
+   "ratio": "16:9",
+   "author": {
+    "name": "DanielZambrini",
+    "url": "https://x.com/DanielZambrini"
+   },
+   "sourceUrl": "https://x.com/DanielZambrini/status/2125200400638685608",
+   "needsReference": false,
+   "preview": "Fable 5.2 failed a bit here \"The world on the eyes of a crab\" -100% Code -no img-to-video or txt-to-video -one shot prompt Despite being very impressive, and having the underwater scene, two main things could be improved in a following attempt: Crab claws are moving through the",
+   "complete": false,
+   "prompt": "Fable 5.2 failed a bit here\n\n\"The world on the eyes of a crab\"\n-100% Code \n-no img-to-video or txt-to-video\n-one shot prompt\n\nDespite being very impressive, and having the underwater scene, two main things could be improved in a following attempt:\n\nCrab claws are moving through the sand\nWhen the wave is coming in, the water physics does not feel right\n\nI will try to fix those and post the comparison.\n\nWhat else would you improve?",
+   "text": {
+    "en": {
+     "title": "Underwater crab POV in 100% code (with physics critique)",
+     "summary": "One-shot pure-code underwater scene from a crab's perspective; the author notes claw-sand clipping and incoming wave physics as targets for a second pass.",
+     "tags": [
+      "Code only",
+      "One-shot"
+     ]
+    },
+    "zh": {
+     "title": "纯代码螃蟹视角水下世界（附物理穿模复盘）",
+     "summary": "100% 纯代码一次生成的水下螃蟹视角短片，作者坦承蟹钳穿透沙地以及浪花物理反馈尚需二轮修正。",
+     "tags": [
+      "纯代码",
+      "一次成片"
+     ]
+    },
+    "zh-TW": {
+     "title": "純程式碼螃蟹視角水下世界（附物理穿模檢討）",
+     "summary": "100% 純程式碼一次產生的水下螃蟹視角短片，作者指出蟹鉗穿透沙地與海浪物理回饋仍需第二輪修正。",
+     "tags": [
+      "純程式碼",
+      "一次成片"
+     ]
+    },
+    "ko": {
+     "title": "100% 코드로 만든 게 시점 수중 씬과 물리 한계 복기",
+     "summary": "이미지·비디오 모델 없이 원샷 코드로 구현한 수중 게 시점 영상이며, 작성자는 모래를 관통하는 집게발과 파도 물리감을 다음 수정 과제로 꼽았습니다.",
+     "tags": [
+      "코드만으로",
+      "원샷"
+     ]
+    },
+    "ja": {
+     "title": "100%コードのカニ視点・海中シーン（物理課題の検証付き）",
+     "summary": "画像や動画モデルを使わない一発生成コードの海中シーンで、作者は砂を突き抜けるハサミと波の物理挙動を次回修正点として挙げています。",
+     "tags": [
+      "コードのみ",
+      "一発生成"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-14",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-14.mp4"
+    ],
+    "poster": "games-14.webp",
+    "width": 1280,
+    "height": 480
+   },
+   "seconds": 19,
+   "ratio": "21:9",
+   "author": {
+    "name": "joshvlc",
+    "url": "https://x.com/joshvlc"
+   },
+   "sourceUrl": "https://x.com/joshvlc/status/2119894940595695756",
+   "needsReference": false,
+   "preview": "Can you make a 3D basketball game using THREE.js? It should have a player in two different colored uniforms for the two teams and should follow the basic rules of basketball. It should have basic funcionality: - dribble (happens automatically when player runs) - shoot (hold for",
+   "complete": false,
+   "prompt": "Can you make a 3D basketball game using THREE.js? It should have a player in two different colored uniforms for the two teams and should follow the basic rules of basketball. It should have basic funcionality:\n- dribble (happens automatically when player runs)\n- shoot (hold for jump shot); dunk automatically near rim; jump/block if you don't have the ball\n- steal\n- pass to teammate\n- 1 player: the teammates should be CPU and play normally (they should get open for you) and the player always controls the person with the ball (if someone on their team has it); the other team should be CPU controlled\n- fouls + penalty shots\n- the game should start on a tip (hit shoot button to tip)\nNote: include sound effects and crowd cheering! You can use Blender (installed on this machine) if needed for the graphics!",
+   "text": {
+    "en": {
+     "title": "Full-rules 3D basketball game in Three.js",
+     "summary": "Covers tip-off, auto-dribble, jump shots, dunks, blocks, steals, passes, CPU teammates/opponents, fouls, and crowd audio, with optional Blender graphics.",
+     "tags": [
+      "Three.js",
+      "Game"
+     ]
+    },
+    "zh": {
+     "title": "含完整规则与 AI 队友的 Three.js 3D 篮球游戏",
+     "summary": "列出跳球、运球、跳投、扣篮、盖帽、抢断、传球、犯规罚球与 AI 跑位等规则，支持配合本地 Blender 建模并带观众欢呼音效。",
+     "tags": [
+      "Three.js",
+      "游戏"
+     ]
+    },
+    "zh-TW": {
+     "title": "含完整規則與 AI 隊友的 Three.js 3D 籃球遊戲",
+     "summary": "列出跳球、運球、跳投、灌籃、阻攻、抄截、傳球、犯規罰球與 AI 跑位等規則，支援搭配本機 Blender 建模並附觀眾歡呼音效。",
+     "tags": [
+      "Three.js",
+      "遊戲"
+     ]
+    },
+    "ko": {
+     "title": "규칙과 팀플레이를 갖춘 Three.js 3D 농구 게임",
+     "summary": "팁오프, 드리블, 점프슛·덩크, 블록, 스틸, 패스, 파울과 자유투, CPU 팀원·상대 AI, 관중 환호 사운드까지 포함한 Three.js(+Blender 선택) 사양입니다.",
+     "tags": [
+      "Three.js",
+      "게임"
+     ]
+    },
+    "ja": {
+     "title": "ルールと CPU 連携を備えた Three.js 3D バスケットボール",
+     "summary": "ティップオフ・ドリブル・ジャンプシュート・ダンク・ブロック・スティール・パス・ファウルとフリースロー、観客歓声まで実装した Three.js（Blender 併用可）ゲーム指示です。",
+     "tags": [
+      "Three.js",
+      "ゲーム"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-25",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-25.mp4"
+    ],
+    "poster": "motion-graphics-25.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 24,
+   "ratio": "16:9",
+   "author": {
+    "name": "pradeepXkapoor",
+    "url": "https://x.com/pradeepXkapoor"
+   },
+   "sourceUrl": "https://x.com/pradeepXkapoor/status/2125298607557685750",
+   "needsReference": false,
+   "preview": "This is not Opus 5.6, this is Fable 5.2\n\nAdding the prompt for this exact animation plus a style prompt if you want to create something similar with a similar style and artistic vision",
+   "complete": true,
+   "prompt": "This is not Opus 5.6, this is Fable 5.2\n\nAdding the prompt for this exact animation plus a style prompt if you want to create something similar with a similar style and artistic vision",
+   "text": {
+    "en": {
+     "title": "Stylized 23-second animation with reusable style prompt",
+     "summary": "23.4-second 1080p stylized animation clip shared alongside both its scene prompt and an accompanying artistic-style prompt.",
+     "tags": [
+      "Animation",
+      "Style prompt"
+     ]
+    },
+    "zh": {
+     "title": "附带风格模板的 23 秒风格化动画短片",
+     "summary": "时长 23.4 秒的 1080p 风格化动画展示，作者配套提供了成片提示词及可复用的艺术风格提示词。",
+     "tags": [
+      "动画",
+      "风格提示词"
+     ]
+    },
+    "zh-TW": {
+     "title": "附帶風格範本的 23 秒風格化動畫短片",
+     "summary": "時長 23.4 秒的 1080p 風格化動畫展示，作者配套提供了成片提示詞及可複用的藝術風格提示詞。",
+     "tags": [
+      "動畫",
+      "風格提示詞"
+     ]
+    },
+    "ko": {
+     "title": "재사용 가능한 스타일 프롬프트를 곁들인 23초 애니메이션",
+     "summary": "1080p 23.4초 분량의 스타일 애니메이션 클립과 함께, 비슷한 미감으로 변주할 수 있는 스타일 프롬프트를 공유한 사례입니다.",
+     "tags": [
+      "애니메이션",
+      "스타일 프롬프트"
+     ]
+    },
+    "ja": {
+     "title": "再利用できるスタイル指示付きの23秒アニメーション",
+     "summary": "1080p・23.4秒のアニメーション作例で、本編用プロンプトと合わせて同じ画風を再現するスタイル用プロンプトが添えられています。",
+     "tags": [
+      "アニメーション",
+      "スタイル指定"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-26",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-26.mp4"
+    ],
+    "poster": "motion-graphics-26.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 12,
+   "ratio": "16:9",
+   "author": {
+    "name": "seanaiux",
+    "url": "https://x.com/seanaiux"
+   },
+   "sourceUrl": "https://x.com/seanaiux/status/2120279835020804164",
+   "needsReference": false,
+   "preview": "Asked Fable 5.2 to make a loading animation. The result is Insane!\n\nFree prompt ↓",
+   "complete": true,
+   "prompt": "Asked Fable 5.2 to make a loading animation. The result is Insane!\n\nFree prompt ↓",
+   "text": {
+    "en": {
+     "title": "Custom 11-second UI loading animation",
+     "summary": "Short prompt generating a fluid 11.5-second 1080p loading animation loop.",
+     "tags": [
+      "UI motion",
+      "Loading"
+     ]
+    },
+    "zh": {
+     "title": "11 秒自定义界面加载动效",
+     "summary": "根据简短提示词生成的 11.5 秒 1080p UI 加载过渡动效展示。",
+     "tags": [
+      "界面动效",
+      "加载动画"
+     ]
+    },
+    "zh-TW": {
+     "title": "11 秒自訂介面載入動態",
+     "summary": "根據簡短提示詞產生的 11.5 秒 1080p UI 載入過場動態展示。",
+     "tags": [
+      "介面動態",
+      "載入動畫"
+     ]
+    },
+    "ko": {
+     "title": "11초 분량의 커스텀 UI 로딩 애니메이션",
+     "summary": "간단한 요청으로 제작한 11.5초 1080p 로딩 모션 그래픽 데모입니다.",
+     "tags": [
+      "UI 모션",
+      "로딩"
+     ]
+    },
+    "ja": {
+     "title": "11秒のカスタム UI ローディングアニメーション",
+     "summary": "シンプルな指示から作成した 11.5秒・1080p のローディング演出デモです。",
+     "tags": [
+      "UI モーション",
+      "ローディング"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-27",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-27.mp4"
+    ],
+    "poster": "motion-graphics-27.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "leopardracer",
+    "url": "https://x.com/leopardracer"
+   },
+   "sourceUrl": "https://x.com/leopardracer/status/2121977285221720283",
+   "needsReference": false,
+   "preview": "ah sh*t claude fable 5.2 just rebuilt twitter from scratch in 15 seconds and started scrolling the feed i opened claude code, typed \"rebuild https://t.co/BUieT37Sy2\" and went to make tea. by the time it was ready the timeline was already on my screen the loading animation, the",
+   "complete": false,
+   "prompt": "ah sh*t claude fable 5.2 just rebuilt twitter from scratch in 15 seconds and started scrolling the feed\n\ni opened claude code, typed \"rebuild https://t.co/BUieT37Sy2\" and went to make tea. by the time it was ready the timeline was already on my screen\n\nthe loading animation, the sidebar, the tabs, the trending section, every post card. it put the whole interface together piece by piece and then started scrolling like nothing happened\n\nthis is the same model that ran 1,000 agents to formalize fermat's last theorem in 30 hours. a social network is apparently what it does when the task is easy\n\nthe recording is 24 seconds. 15 of those are the build, the rest is me watching it scroll\n\nthe exact prompt is in the reply ↓",
+   "text": {
+    "en": {
+     "title": "Rebuilding and scrolling an X/Twitter UI in 15 seconds",
+     "summary": "Single `rebuild <url>` command in Claude Code constructs the loading state, sidebar, tabs, trending panel, and feed cards in ~15 seconds, then auto-scrolls the timeline.",
+     "tags": [
+      "Claude Code",
+      "UI clone"
+     ]
+    },
+    "zh": {
+     "title": "15 秒从零复刻并自动滚动浏览社交信息流界面",
+     "summary": "在 Claude Code 里只输入一句 `rebuild <url>`，15 秒内逐块拼出加载动画、侧边栏、标签页、热榜和贴文卡片并开始滚动信息流。",
+     "tags": [
+      "Claude Code",
+      "界面复刻"
+     ]
+    },
+    "zh-TW": {
+     "title": "15 秒從零復刻並自動捲動瀏覽社群動態牆介面",
+     "summary": "在 Claude Code 裡只輸入一句 `rebuild <url>`，15 秒內逐塊拼出載入動畫、側邊欄、分頁、熱門榜與貼文卡片並開始捲動動態牆。",
+     "tags": [
+      "Claude Code",
+      "介面復刻"
+     ]
+    },
+    "ko": {
+     "title": "15초 만에 X/Twitter UI를 재구축하고 자동 스크롤한 데모",
+     "summary": "Claude Code에 `rebuild <url>` 한 줄만 입력해 15초 만에 로딩·사이드바·탭·트렌드·피드 카드를 조립하고 타임라인을 스크롤하는 24초 녹화입니다.",
+     "tags": [
+      "Claude Code",
+      "UI 복제"
+     ]
+    },
+    "ja": {
+     "title": "15秒で X/Twitter 風 UI を組み上げてスクロールするデモ",
+     "summary": "Claude Code で `rebuild <url>` と指示するだけで15秒ほどでローディング・サイドバー・タブ・トレンド・投稿カードを構築し、タイムラインを自動スクロールします。",
+     "tags": [
+      "Claude Code",
+      "UI 再現"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-28",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-28.mp4"
+    ],
+    "poster": "motion-graphics-28.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 64,
+   "ratio": "16:9",
+   "author": {
+    "name": "moritzkremb",
+    "url": "https://x.com/moritzkremb"
+   },
+   "sourceUrl": "https://x.com/moritzkremb/status/2119936176714875126",
+   "needsReference": false,
+   "preview": "Fable 5.2 one shot\n\nPrompt: \"Make the most incredible, impressive motion graphic video",
+   "complete": true,
+   "prompt": "Fable 5.2 one shot\n\nPrompt: \"Make the most incredible, impressive motion graphic video",
+   "text": {
+    "en": {
+     "title": "One-shot 64-second open-brief motion graphics reel",
+     "summary": "Single open sentence (`Make the most incredible, impressive motion graphic video`) left to run into a 64-second 1080p sequence.",
+     "tags": [
+      "One-shot",
+      "Showreel"
+     ]
+    },
+    "zh": {
+     "title": "一句开放提示词一次生成 64 秒动态图形短片",
+     "summary": "仅输入一句不设限的动态图形要求，一次跑出 64 秒 1080p 完整动效序列。",
+     "tags": [
+      "一次成片",
+      "作品集短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "一句開放提示詞一次產生 64 秒動態圖形短片",
+     "summary": "僅輸入一句不設限的動態圖形要求，一次做出 64 秒 1080p 完整動態序列。",
+     "tags": [
+      "一次成片",
+      "作品集短片"
+     ]
+    },
+    "ko": {
+     "title": "열린 한 줄 프롬프트로 원샷 생성한 64초 모션 그래픽",
+     "summary": "제약 없는 단일 문장 프롬프트 하나로 64초 1080p 모션 그래픽 영상을 한 번에 뽑아낸 사례입니다.",
+     "tags": [
+      "원샷",
+      "쇼릴"
+     ]
+    },
+    "ja": {
+     "title": "おまかせ一文で一発生成した64秒モーショングラフィックス",
+     "summary": "細かな指定をしない1文のプロンプトから、64秒・1080p のモーショングラフィックスを一発で出力した作例です。",
+     "tags": [
+      "一発生成",
+      "ショーリール"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-29",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-29.mp4"
+    ],
+    "poster": "motion-graphics-29.webp",
+    "width": 1024,
+    "height": 1280
+   },
+   "seconds": 20,
+   "ratio": "4:5",
+   "author": {
+    "name": "monokern",
+    "url": "https://x.com/monokern"
+   },
+   "sourceUrl": "https://x.com/monokern/status/2121583598998262156",
+   "needsReference": false,
+   "preview": "ANTHROPIC JUST DROPPED THE SYSTEM PROMPT BEHIND CLAUDE FABLE 5.2 I gave it to Opus 5.5 and got what feels like f**king Fable 5.2 here's how it handles a long coding task → hands independent chunks of work to subagents → tries another route when a tool fails halfway through →",
+   "complete": false,
+   "prompt": "ANTHROPIC JUST DROPPED THE SYSTEM PROMPT BEHIND CLAUDE FABLE 5.2\n\nI gave it to Opus 5.5 and got what feels like f**king Fable 5.2\n\nhere's how it handles a long coding task\n\n→ hands independent chunks of work to subagents  \n→ tries another route when a tool fails halfway through  \n→ checks that the result works before calling it done  \n\nswitch to Opus 5.5, attach `FABLE-5.2.md` from the archive and give it a hard task with a result you can actually check.\n\nthen run the same task in a fresh Opus 5.5 chat without the prompt and compare what each run delivers.\n\nprompt archive below ↓",
+   "text": {
+    "en": {
+     "title": "Running an extracted agent system prompt inside Opus 5.5",
+     "summary": "Attaches `FABLE-5.2.md` to Opus 5.5 on verifiable coding tasks to trigger subagent splitting, fallback routes on tool failure, and pre-completion checks.",
+     "tags": [
+      "System prompt",
+      "Subagents"
+     ]
+    },
+    "zh": {
+     "title": "把提取出的代理系统提示词放进 Opus 5.5 跑复杂任务",
+     "summary": "在 Opus 5.5 对话中挂载 `FABLE-5.2.md`，实测其拆分任务给子代理、工具报错自动换路与完工前自检的行为差异。",
+     "tags": [
+      "系统提示词",
+      "子代理"
+     ]
+    },
+    "zh-TW": {
+     "title": "把擷取出的代理系統提示詞放進 Opus 5.5 跑複雜任務",
+     "summary": "在 Opus 5.5 對話中掛載 `FABLE-5.2.md`，實測其拆分子任務給子代理、工具報錯自動換路與完工前自檢的行為差異。",
+     "tags": [
+      "系統提示詞",
+      "子代理"
+     ]
+    },
+    "ko": {
+     "title": "추출한 에이전트 시스템 프롬프트를 Opus 5.5에 적용한 비교",
+     "summary": "Opus 5.5에 `FABLE-5.2.md`를 첨부해 서브에이전트 분업, 도구 실패 시 우회 경로 탐색, 완료 전 결과 검증 동작이 어떻게 달라지는지 확인한 20초 데모입니다.",
+     "tags": [
+      "시스템 프롬프트",
+      "서브에이전트"
+     ]
+    },
+    "ja": {
+     "title": "抽出したシステムプロンプトを Opus 5.5 に載せた検証",
+     "summary": "Opus 5.5 に `FABLE-5.2.md` を添付し、サブエージェントへの分割・失敗時の別ルート試行・完了前チェックの有無を比較する20秒デモです。",
+     "tags": [
+      "システムプロンプト",
+      "サブエージェント"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-30",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-30.mp4"
+    ],
+    "poster": "motion-graphics-30.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "amihai",
+    "url": "https://x.com/amihai"
+   },
+   "sourceUrl": "https://x.com/amihai/status/2119894821255205099",
+   "needsReference": false,
+   "preview": "the above and a few more that didn't make the cut here:",
+   "complete": true,
+   "prompt": "the above and a few more that didn't make the cut here:",
+   "text": {
+    "en": {
+     "title": "4K outtakes reel from early motion-graphics runs",
+     "summary": "13.7-second 3840x2160 compilation of extra motion clips that were cut from the main showcase.",
+     "tags": [
+      "4K",
+      "Outtakes"
+     ]
+    },
+    "zh": {
+     "title": "早期动效实测未入选片段 4K 合集",
+     "summary": "13.7 秒 3840×2160 超清合集，收录主展示片未采用的数段动效试验片段。",
+     "tags": [
+      "4K",
+      "合集"
+     ]
+    },
+    "zh-TW": {
+     "title": "早期動態實測未入選片段 4K 合集",
+     "summary": "13.7 秒 3840×2160 超高畫質合集，收錄主展示片未採用的數段動態試驗片段。",
+     "tags": [
+      "4K",
+      "合集"
+     ]
+    },
+    "ko": {
+     "title": "본편에서 빠진 모션 그래픽 4K 아웃테이크 모음",
+     "summary": "메인 쇼케이스에 들어가지 못한 추가 모션 테스트 클립들을 13.7초 3840×2160 해상도로 묶은 영상입니다.",
+     "tags": [
+      "4K",
+      "아웃테이크"
+     ]
+    },
+    "ja": {
+     "title": "本編に収まらなかった 4K モーションテスト未公開集",
+     "summary": "メインのショーケースから外れた追加のテスト映像を13.7秒・3840×2160 でまとめたアウトテイク集です。",
+     "tags": [
+      "4K",
+      "アウトテイク"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-31",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-31.mp4"
+    ],
+    "poster": "motion-graphics-31.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "ZryMiller",
+    "url": "https://x.com/ZryMiller"
+   },
+   "sourceUrl": "https://x.com/ZryMiller/status/2120327199496835137",
+   "needsReference": false,
+   "preview": "I want you to create or find a tool you can use to generate an oil painting that allows you to take a video of you making each stroke. Then I want you to make a painting and video it of what it feels like to be you.",
+   "complete": true,
+   "prompt": "I want you to create or find a tool you can use to generate an oil painting that allows you to take a video of you making each stroke. Then I want you to make a painting and video it of what it feels like to be you.",
+   "text": {
+    "en": {
+     "title": "Stroke-by-stroke oil painting self-portrait video",
+     "summary": "Prompt asking the model to build or find an oil-painting tool that records every brushstroke, then paint and capture a 30-second video of \"what it feels like to be you.\"",
+     "tags": [
+      "Oil painting",
+      "Time-lapse"
+     ]
+    },
+    "zh": {
+     "title": "自己造画笔工具并逐笔录制的自画像油画过程",
+     "summary": "要求模型先做出能记录每一笔触的油画工具，再用它画出一幅表达「作为自己是什么感觉」的作品并导出 30 秒绘画视频。",
+     "tags": [
+      "油画",
+      "延时过程"
+     ]
+    },
+    "zh-TW": {
+     "title": "自己造畫筆工具並逐筆錄製的自畫像油畫過程",
+     "summary": "要求模型先做出能記錄每一筆觸的油畫工具，再用它畫出一幅表達「身為自己是什麼感覺」的作品並匯出 30 秒繪畫影片。",
+     "tags": [
+      "油畫",
+      "縮時過程"
+     ]
+    },
+    "ko": {
+     "title": "직접 만든 유화 도구로 한 획씩 기록한 자화상 타임랩스",
+     "summary": "붓질 한 번마다 영상으로 기록하는 유화 도구를 먼저 마련한 뒤, '스스로가 된다는 느낌'을 그림과 30초 영상으로 표현하게 한 프롬프트입니다.",
+     "tags": [
+      "유화",
+      "타임랩스"
+     ]
+    },
+    "ja": {
+     "title": "自作の油絵ツールで一筆ずつ記録する自画像タイムラプス",
+     "summary": "筆致を1ストロークずつ動画記録できる油絵ツールを用意させたうえで、「自分である感覚」を描いて30秒の制作動画にまとめさせた課題です。",
+     "tags": [
+      "油絵",
+      "タイムラプス"
      ]
     }
    }
