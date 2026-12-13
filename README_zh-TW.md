@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-claude-fable-5.2-video-prompts"><img src="assets/banner.jpg" alt="Awesome Claude Fable 5.2 影片提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-91_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-96_cases-111111)](README_zh-TW.md#menu)
 [![Try Claude Fable 5.2 on APIKO](https://img.shields.io/badge/Try_Claude_Fable_5.2-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/claude-fable-5-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=model_try)
 [![Claude Fable 5.2 API docs](https://img.shields.io/badge/Claude_Fable_5.2-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/text-series/claude?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Claude Fable 5.2 影片提示詞：91 條真實提示詞和它們做出的影片，從 WebGL 滑桿、Three.js 場景到 Blender 動畫和 LilyPond 音樂。**
+**Claude Fable 5.2 影片提示詞：96 條真實提示詞和它們做出的影片，從 WebGL 滑桿、Three.js 場景到 Blender 動畫和 LilyPond 音樂。**
 
 Claude Fable 5.2 影片提示詞，收集自發表後頭幾天創作者公開的作品。每張卡片都有作者原文提示詞和它做出的影片，可以直接複製對照。 所有成品影片都能在 GitHub 頁面上直接播放。
 
@@ -77,7 +76,7 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
 <a id="menu"></a>
 ## 📑 目錄
 
-- [✨ 動態設計](#motion-graphics) (30)
+- [✨ 動態設計](#motion-graphics) (31)
   - [兩句話做一支告別 Opus 5.5 的作品集短片](#motion-graphics-01)
   - [粒子文字變成星系、雙螺旋，最後拼出你的名字](#motion-graphics-02)
   - [一根潛入海底世界的音量滑桿](#motion-graphics-03)
@@ -108,6 +107,7 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
   - [把擷取出的代理系統提示詞放進 Opus 5.5 跑複雜任務](#motion-graphics-29)
   - [早期動態實測未入選片段 4K 合集](#motion-graphics-30)
   - [自己造畫筆工具並逐筆錄製的自畫像油畫過程](#motion-graphics-31)
+  - [高辨識度儀表板開發與審查閉環](#motion-graphics-35)
 - [🚀 發表與宣傳](#product-launch) (12)
   - [呼叫 Opus 5.5 子代理做的 60 秒發表片](#product-launch-01)
   - [「做你自己的發表影片，只用程式碼」](#product-launch-02)
@@ -121,7 +121,7 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
   - [「如果月球消失會怎樣？」阿拉伯語動態排版科普](#product-launch-10)
   - [把任意圖片轉成可匯出的動態像素風 HTML 頁面](#product-launch-11)
   - [極簡起手範本產生的 20 秒產品發表片](#product-launch-12)
-- [🎞️ 短片](#short-film) (12)
+- [🎞️ 短片](#short-film) (13)
   - [蒸汽火車變形成機器人的 2D 動畫短片](#short-film-01)
   - [UFO 降落 51 區並和人類打招呼](#short-film-02)
   - [小巫師親手造出並發表 Fable 5.2](#short-film-03)
@@ -134,7 +134,8 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
   - [單條提示詞產生的 4K 文字演變史短片](#short-film-10)
   - [提煉八條寫真審美法則交給生圖模型出九宮格](#short-film-11)
   - [像素法術動畫改寫：藍袍巫師變火球蜥蜴人](#short-film-12)
-- [🧊 3D 場景](#3d-scenes) (12)
+  - [小畫家風格AI奇點爆發科幻短片](#short-film-13)
+- [• 3D 場景](#3d-scenes) (14)
   - [用 Blender 搭的古耶路撒冷沉浸式 3D 模型](#3d-scenes-01)
   - [1888 年的懸浮體素巴黎，逐格算圖](#3d-scenes-02)
   - [WebGL 即時模擬的寫實蜂蜜](#3d-scenes-03)
@@ -147,7 +148,9 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
   - [面向 Three.js FPS 的核彈小鎮風格兩層房屋](#3d-scenes-13)
   - [Blender Cycles 航拍密林古村落（4K / 2,880 格）](#3d-scenes-14)
   - [一句話透過 Blender MCP 產生低多邊形浮空島](#3d-scenes-15)
-- [🎮 遊戲](#games) (11)
+  - [OSM 路徑轉樣條線與地形塑形](#3d-scenes-18)
+  - [Three.js海上暴雨直升機](#3d-scenes-19)
+- [• 遊戲](#games) (12)
   - [一次生成的 Three.js 3D 籃球遊戲](#games-01)
   - [80 年代邁阿密風格城市裡的開放世界遊戲](#games-02)
   - [三天做出的瀏覽器魂系 3D 動作遊戲](#games-03)
@@ -159,7 +162,8 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
   - [跳過 Blender 與 Three.js 的原生 WebGL/GLSL 快速原型](#games-10)
   - [1888 年建造中的艾菲爾鐵塔體素浮島](#games-13)
   - [含完整規則與 AI 隊友的 Three.js 3D 籃球遊戲](#games-14)
-- [🎵 音樂](#music) (14)
+  - [擬真 GBC 掌機與可玩展示](#games-16)
+- [• 音樂](#music) (14)
   - [用 LilyPond 寫的 G 小調巴赫風格聖詠](#music-01)
   - [給歌和歌詞做的日語歌詞動態影片](#music-02)
   - [從一個點長成整個世界：著色器影片配程式合成音樂](#music-03)
@@ -180,7 +184,7 @@ Claude Fable 5.2 輸出的是程式碼，不是影片檔。程式碼在你的電
 <a id="motion-graphics"></a>
 ## ✨ 動態設計
 
-> 作品集短片、Logo 揭幕、介面開關和科普講解，用 HTML、SVG、WebGL 和著色器畫出來。 · 30 則
+> 作品集短片、Logo 揭幕、介面開關和科普講解，用 HTML、SVG、WebGL 和著色器畫出來。 · 31 則
 
 <a id="motion-graphics-01"></a>
 ### 1. 兩句話做一支告別 Opus 5.5 的作品集短片
@@ -920,13 +924,28 @@ the above and a few more that didn't make the cut here:
 I want you to create or find a tool you can use to generate an oil painting that allows you to take a video of you making each stroke. Then I want you to make a painting and video it of what it feels like to be you.
 ```
 
+<a id="motion-graphics-35"></a>
+### 31. 高辨識度儀表板開發與審查閉環
+
+作者 [@0xAlhimik](https://x.com/0xAlhimik) · 22 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=motion-graphics-35#motion-graphics-35)** · [原帖](https://x.com/0xAlhimik/status/2125598244118106609)
+
+使用 shadcn/ui、Tremor、Recharts 與 cmdk 建構前端儀表板，並在交付前執行設計審查修復。
+
+<a href="https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=motion-graphics-35#motion-graphics-35"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/motion-graphics-35.webp" width="320" alt="高辨識度儀表板開發與審查閉環 – Claude Fable 5.2"></a>
+
+**提示詞:**
+
+```text
+Design the dashboard for [my app] with Fable 5.2. Read the frontend-design skill first and commit to one bold direction. Build with shadcn/ui + Radix on Tailwind, Tremor KPI cards, Recharts for graphs, Sonner for toasts and a ⌘K palette with cmdk. Then run Impeccable critique and fix everything it flags before you show me.
+```
+
 <a id="product-launch"></a>
 ## 🚀 發表與宣傳
 
 > 發表片和預告片，從一句「只用程式碼」到讓模型先調研整個專案目錄。 · 12 則
 
 <a id="product-launch-01"></a>
-### 31. 呼叫 Opus 5.5 子代理做的 60 秒發表片
+### 32. 呼叫 Opus 5.5 子代理做的 60 秒發表片
 
 作者 [@grafikcem](https://x.com/grafikcem) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-01#product-launch-01)** · [原帖](https://x.com/grafikcem/status/2119910525064937806)
 
@@ -941,7 +960,7 @@ Bugün duyurulmana özel Fable 5.2 modeli için opus 5.5 subagentları kullanara
 ```
 
 <a id="product-launch-02"></a>
-### 32. 「做你自己的發表影片，只用程式碼」
+### 33. 「做你自己的發表影片，只用程式碼」
 
 作者 [@furkancavlakcom](https://x.com/furkancavlakcom) · 74 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-02#product-launch-02)** · [原帖](https://x.com/furkancavlakcom/status/2119896886345695521)
 
@@ -956,7 +975,7 @@ Kendi lansman videonu yap. Sadece kodla.
 ```
 
 <a id="product-launch-03"></a>
-### 33. 用 HyperFrames 做的課程社群預告片
+### 34. 用 HyperFrames 做的課程社群預告片
 
 作者 [@midudev](https://x.com/midudev) · 32 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-03#product-launch-03)** · [原帖](https://x.com/midudev/status/2119876297304203273)
 
@@ -973,7 +992,7 @@ Esfuerzo medio.
 ```
 
 <a id="product-launch-04"></a>
-### 34. 一條提示詞做出發表會質感的知識站宣傳片
+### 35. 一條提示詞做出發表會質感的知識站宣傳片
 
 作者 [@czzzzzzJ_](https://x.com/czzzzzzJ_) · 298 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-04#product-launch-04)** · [原帖](https://x.com/czzzzzzJ_/status/2120023093464682817)
 
@@ -988,7 +1007,7 @@ https://github.com/user-attachments/assets/591923c2-ce88-4a12-a29b-0d834d5d0200
 ```
 
 <a id="product-launch-05"></a>
-### 35. 照著參考片給 BlewUp 做的發表影片
+### 36. 照著參考片給 BlewUp 做的發表影片
 
 作者 [@wangray](https://x.com/wangray) · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-05#product-launch-05)** · [原帖](https://x.com/wangray/status/2120040640423850168)
 
@@ -1003,7 +1022,7 @@ https://github.com/user-attachments/assets/a206b89f-5df7-44db-aca2-df94a0c86717
 ```
 
 <a id="product-launch-06"></a>
-### 36. 可彎曲 90 度的手部網格與 4K 細節貼圖
+### 37. 可彎曲 90 度的手部網格與 4K 細節貼圖
 
 作者 [@higgsfield_ai](https://x.com/higgsfield_ai) · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-06#product-launch-06)** · [原帖](https://x.com/higgsfield_ai/status/2119893970897490135)
 
@@ -1022,7 +1041,7 @@ Wrinkles, veins and wound edges came from 4K mask and height maps generated in c
 ```
 
 <a id="product-launch-07"></a>
-### 37. 借參考儲存庫結構拆解做出 60 格動畫
+### 38. 借參考儲存庫結構拆解做出 60 格動畫
 
 作者 [@Motion_Viz](https://x.com/Motion_Viz) · 21 秒 · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-07#product-launch-07)** · [原帖](https://x.com/Motion_Viz/status/2119917699128086532)
 
@@ -1055,7 +1074,7 @@ Return a short verdict, a five-step flow, and the exact next input you need.
 ```
 
 <a id="product-launch-08"></a>
-### 38. 用自訂技能產生的 50 秒一鏡到底機場運轉
+### 39. 用自訂技能產生的 50 秒一鏡到底機場運轉
 
 作者 [@elvar_official](https://x.com/elvar_official) · 50 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-08#product-launch-08)** · [原帖](https://x.com/elvar_official/status/2123037730233897060)
 
@@ -1085,7 +1104,7 @@ the skill and the full guide are in the article below 👇
 ```
 
 <a id="product-launch-09"></a>
-### 39. 單頁 HTML 3D 產品攝影棚：Opus 5.5 速度與成本比較
+### 40. 單頁 HTML 3D 產品攝影棚：Opus 5.5 速度與成本比較
 
 作者 [@choopyplug1](https://x.com/choopyplug1) · 22 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-09#product-launch-09)** · [原帖](https://x.com/choopyplug1/status/2122435713597898755)
 
@@ -1111,7 +1130,7 @@ steal the exact prompt in the reply ↓
 ```
 
 <a id="product-launch-10"></a>
-### 40. 「如果月球消失會怎樣？」阿拉伯語動態排版科普
+### 41. 「如果月球消失會怎樣？」阿拉伯語動態排版科普
 
 作者 [@AhmedMadkhli](https://x.com/AhmedMadkhli) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-10#product-launch-10)** · [原帖](https://x.com/AhmedMadkhli/status/2119949792314859692)
 
@@ -1134,7 +1153,7 @@ Tried Claude's new Fable 5.2. Gave it one idea: "What if the Moon disappeared?" 
 ```
 
 <a id="product-launch-11"></a>
-### 41. 把任意圖片轉成可匯出的動態像素風 HTML 頁面
+### 42. 把任意圖片轉成可匯出的動態像素風 HTML 頁面
 
 作者 [@aimikoda](https://x.com/aimikoda) · 10 秒 · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-11#product-launch-11)** · [原帖](https://x.com/aimikoda/status/2121667594289565871)
 
@@ -1185,7 +1204,7 @@ Use HTML, CSS and JavaScript. Make everything functional in a single self-contai
 ```
 
 <a id="product-launch-12"></a>
-### 42. 極簡起手範本產生的 20 秒產品發表片
+### 43. 極簡起手範本產生的 20 秒產品發表片
 
 作者 [@PeetuKupiainen](https://x.com/PeetuKupiainen) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-12#product-launch-12)** · [原帖](https://x.com/PeetuKupiainen/status/2119919801674162539)
 
@@ -1202,10 +1221,10 @@ Use HTML, CSS and JavaScript. Make everything functional in a single self-contai
 <a id="short-film"></a>
 ## 🎞️ 短片
 
-> 用程式碼說故事：Blender 日式動畫、Three.js 的 UFO、動物捕獵，還有一鏡到底的人類藝術史。 · 12 則
+> 用程式碼說故事：Blender 日式動畫、Three.js 的 UFO、動物捕獵，還有一鏡到底的人類藝術史。 · 13 則
 
 <a id="short-film-01"></a>
-### 43. 蒸汽火車變形成機器人的 2D 動畫短片
+### 44. 蒸汽火車變形成機器人的 2D 動畫短片
 
 作者 [@0kncn](https://x.com/0kncn) · 90 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-01#short-film-01)** · [原帖](https://x.com/0kncn/status/2119901782482543073)
 
@@ -1255,7 +1274,7 @@ Before the final render a script tests every frame on the real meshes: no part o
 ```
 
 <a id="short-film-02"></a>
-### 44. UFO 降落 51 區並和人類打招呼
+### 45. UFO 降落 51 區並和人類打招呼
 
 作者 [@danteeonsol](https://x.com/danteeonsol) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-02#short-film-02)** · [原帖](https://x.com/danteeonsol/status/2119887623070077213)
 
@@ -1270,7 +1289,7 @@ make me a 30 second video of a UFO visiting Area 51 and greeting humans, ultra d
 ```
 
 <a id="short-film-03"></a>
-### 45. 小巫師親手造出並發表 Fable 5.2
+### 46. 小巫師親手造出並發表 Fable 5.2
 
 作者 [@other__reality](https://x.com/other__reality) · 26 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-03#short-film-03)** · [原帖](https://x.com/other__reality/status/2119885430627913784)
 
@@ -1285,7 +1304,7 @@ Create an animated video of clawd creating and releasing Claude Fable 5.2
 ```
 
 <a id="short-film-04"></a>
-### 46. 劍齒虎捕獵，純程式碼動畫
+### 47. 劍齒虎捕獵，純程式碼動畫
 
 作者 [@wshuyi](https://x.com/wshuyi) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-04#short-film-04)** · [原帖](https://x.com/wshuyi/status/2120014892040417720)
 
@@ -1300,7 +1319,7 @@ https://github.com/user-attachments/assets/768c8130-3fc8-40c6-843d-e396e450a89d
 ```
 
 <a id="short-film-05"></a>
-### 47. 一鏡到底，60 秒看完人類藝術史
+### 48. 一鏡到底，60 秒看完人類藝術史
 
 作者 [@akokoi1](https://x.com/akokoi1) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-05#short-film-05)** · [原帖](https://x.com/akokoi1/status/2119986791474491817)
 
@@ -1315,7 +1334,7 @@ https://github.com/user-attachments/assets/3b66ed21-9f83-460b-928e-2120e6aa3d4b
 ```
 
 <a id="short-film-06"></a>
-### 48. 《936》：用週末數完一生的短片
+### 49. 《936》：用週末數完一生的短片
 
 作者 [@thomaszhou_](https://x.com/thomaszhou_) · 102 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-06#short-film-06)** · [原帖](https://x.com/thomaszhou_/status/2120048570443395161)
 
@@ -1330,7 +1349,7 @@ https://github.com/user-attachments/assets/417094f0-456c-4db5-9df9-42f25111e711
 ```
 
 <a id="short-film-07"></a>
-### 49. 電腦圖學發展史動畫短片
+### 50. 電腦圖學發展史動畫短片
 
 作者 [@aollivier82](https://x.com/aollivier82) · 29 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-07#short-film-07)** · [原帖](https://x.com/aollivier82/status/2120260208245043663)
 
@@ -1347,7 +1366,7 @@ I can't wait to see what next year looks like.
 ```
 
 <a id="short-film-08"></a>
-### 50. 搭配 Seedance 2.5 製作的 50 秒短片
+### 51. 搭配 Seedance 2.5 製作的 50 秒短片
 
 作者 [@Viniai_](https://x.com/Viniai_) · 50 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-08#short-film-08)** · [原帖](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -1366,7 +1385,7 @@ Prompt below:
 ```
 
 <a id="short-film-09"></a>
-### 51. 撕開地毯躍出的獅子：雙模型盲測
+### 52. 撕開地毯躍出的獅子：雙模型盲測
 
 作者 [@kinderlayer](https://x.com/kinderlayer) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-09#short-film-09)** · [原帖](https://x.com/kinderlayer/status/2120112222227648957)
 
@@ -1391,7 +1410,7 @@ Fable or Gemini? drop your pick
 ```
 
 <a id="short-film-10"></a>
-### 52. 單條提示詞產生的 4K 文字演變史短片
+### 53. 單條提示詞產生的 4K 文字演變史短片
 
 作者 [@rileybrown](https://x.com/rileybrown) · 96 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-10#short-film-10)** · [原帖](https://x.com/rileybrown/status/2119946022767980985)
 
@@ -1408,7 +1427,7 @@ Full prompt and files below. one prompt.
 ```
 
 <a id="short-film-11"></a>
-### 53. 提煉八條寫真審美法則交給生圖模型出九宮格
+### 54. 提煉八條寫真審美法則交給生圖模型出九宮格
 
 作者 [@AYi_AInotes](https://x.com/AYi_AInotes) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-11#short-film-11)** · [原帖](https://x.com/AYi_AInotes/status/2120526727541645709)
 
@@ -1454,7 +1473,7 @@ Fable 5.2总结的AI生图纯欲写真焚诀九式和帮我优化的独家顶级
 ```
 
 <a id="short-film-12"></a>
-### 54. 像素法術動畫改寫：藍袍巫師變火球蜥蜴人
+### 55. 像素法術動畫改寫：藍袍巫師變火球蜥蜴人
 
 作者 [@zer0point_eth](https://x.com/zer0point_eth) · 4 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-12#short-film-12)** · [原帖](https://x.com/zer0point_eth/status/2121941080010592499)
 
@@ -1478,13 +1497,28 @@ Here is the exact prompt used for the test:
 The real breakthrough here isn't just generating art. It's giving an LLM a reference animation and commanding it to rewrite the character, outfit, and particle physics in one go
 ```
 
-<a id="3d-scenes"></a>
-## 🧊 3D 場景
+<a id="short-film-13"></a>
+### 56. 小畫家風格AI奇點爆發科幻短片
 
-> 用 Blender、Three.js 或 WebGL 搭出地方、物件和材質：城市巡遊、樹莓派、即時模擬的蜂蜜。 · 12 則
+作者 [@fabianstelzer](https://x.com/fabianstelzer) · 135 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-13#short-film-13)** · [原帖](https://x.com/fabianstelzer/status/2125461266999476224)
+
+以復古小畫家塗鴉風格製作描繪 AI 奇點快速起飛情景的創意短片。
+
+<a href="https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-13#short-film-13"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/short-film-13.webp" width="560" alt="小畫家風格AI奇點爆發科幻短片 – Claude Fable 5.2"></a>
+
+**提示詞:**
+
+```text
+hey Fable, please create a short film about the singularity, fast take off scenario. Do it in MS Paint style, use the Glif MCP for your media needs.
+```
+
+<a id="3d-scenes"></a>
+## • 3D 場景
+
+> 用 Blender、Three.js 或 WebGL 搭出地方、物件和材質：城市巡遊、樹莓派、即時模擬的蜂蜜。 · 14 則
 
 <a id="3d-scenes-01"></a>
-### 55. 用 Blender 搭的古耶路撒冷沉浸式 3D 模型
+### 57. 用 Blender 搭的古耶路撒冷沉浸式 3D 模型
 
 作者 [@kplikethebird](https://x.com/kplikethebird) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-01#3d-scenes-01)** · [原帖](https://x.com/kplikethebird/status/2119900775727902732)
 
@@ -1499,7 +1533,7 @@ Build an immersive, historically accurate 3D model of Jerusalem during the week 
 ```
 
 <a id="3d-scenes-02"></a>
-### 56. 1888 年的懸浮體素巴黎，逐格算圖
+### 58. 1888 年的懸浮體素巴黎，逐格算圖
 
 作者 [@RezAIT00](https://x.com/RezAIT00) · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-02#3d-scenes-02)** · [原帖](https://x.com/RezAIT00/status/2119894257519767656)
 
@@ -1516,7 +1550,7 @@ Full credits go to @semichenkko for this prompt
 ```
 
 <a id="3d-scenes-03"></a>
-### 57. WebGL 即時模擬的寫實蜂蜜
+### 59. WebGL 即時模擬的寫實蜂蜜
 
 作者 [@deedydas](https://x.com/deedydas) · 51 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-03#3d-scenes-03)** · [原帖](https://x.com/deedydas/status/2119930300990177509)
 
@@ -1531,7 +1565,7 @@ Can you write the most intricate photorealistic simulation of honey in WebGL in 
 ```
 
 <a id="3d-scenes-04"></a>
-### 58. 拆開又裝回去的樹莓派 5
+### 60. 拆開又裝回去的樹莓派 5
 
 作者 [@sparklabhq](https://x.com/sparklabhq) · 6 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-04#3d-scenes-04)** · [原帖](https://x.com/sparklabhq/status/2119917375080521921)
 
@@ -1546,7 +1580,7 @@ animate a raspberry pi 5
 ```
 
 <a id="3d-scenes-05"></a>
-### 59. Papertrails：無限展開的立體摺紙世界
+### 61. Papertrails：無限展開的立體摺紙世界
 
 作者 [@xikhar](https://x.com/xikhar) · 55 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-05#3d-scenes-05)** · [原帖](https://x.com/xikhar/status/2122682962647122403)
 
@@ -1565,7 +1599,7 @@ Full prompt and workflow steps below.
 ```
 
 <a id="3d-scenes-06"></a>
-### 60. 單條提示詞耗時數小時產生的 3D 房屋
+### 62. 單條提示詞耗時數小時產生的 3D 房屋
 
 作者 [@calebfahlgren](https://x.com/calebfahlgren) · 44 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-06#3d-scenes-06)** · [原帖](https://x.com/calebfahlgren/status/2120680918914601165)
 
@@ -1584,7 +1618,7 @@ the prompt was surprisingly simple:
 ```
 
 <a id="3d-scenes-07"></a>
-### 61. 零外部素材的六個純程式碼 Three.js 3D 世界
+### 63. 零外部素材的六個純程式碼 Three.js 3D 世界
 
 作者 [@ky__zo](https://x.com/ky__zo) · 28 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-07#3d-scenes-07)** · [原帖](https://x.com/ky__zo/status/2122274109795054036)
 
@@ -1609,7 +1643,7 @@ github + prompts below, bookmark it ⬇️
 ```
 
 <a id="3d-scenes-08"></a>
-### 62. 逐格復刻 Sphere 球形巨幕 Grok Bot 廣告
+### 64. 逐格復刻 Sphere 球形巨幕 Grok Bot 廣告
 
 作者 [@JackyZhong0124](https://x.com/JackyZhong0124) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-08#3d-scenes-08)** · [原帖](https://x.com/JackyZhong0124/status/2122805963115958470)
 
@@ -1628,7 +1662,7 @@ if this is not AGI I don't know what is 🤯🤯
 ```
 
 <a id="3d-scenes-09"></a>
-### 63. 單頁 HTML 火箭發射場：GLM-5.4 與雙模型審美對照
+### 65. 單頁 HTML 火箭發射場：GLM-5.4 與雙模型審美對照
 
 作者 [@heRiverYY](https://x.com/heRiverYY) · 77 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-09#3d-scenes-09)** · [原帖](https://x.com/heRiverYY/status/2125114693505400843)
 
@@ -1655,7 +1689,7 @@ if this is not AGI I don't know what is 🤯🤯
 ```
 
 <a id="3d-scenes-13"></a>
-### 64. 面向 Three.js FPS 的核彈小鎮風格兩層房屋
+### 66. 面向 Three.js FPS 的核彈小鎮風格兩層房屋
 
 作者 [@calebfahlgren](https://x.com/calebfahlgren) · 44 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-13#3d-scenes-13)** · [原帖](https://x.com/calebfahlgren/status/2120680922336862315)
 
@@ -1672,7 +1706,7 @@ use hf jobs for gpu for rendering
 ```
 
 <a id="3d-scenes-14"></a>
-### 65. Blender Cycles 航拍密林古村落（4K / 2,880 格）
+### 67. Blender Cycles 航拍密林古村落（4K / 2,880 格）
 
 作者 [@0xKenny1st](https://x.com/0xKenny1st) · 21 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-14#3d-scenes-14)** · [原帖](https://x.com/0xKenny1st/status/2125338221378773417)
 
@@ -1703,7 +1737,7 @@ Claude does not just make videos now. It builds whole worlds.
 ```
 
 <a id="3d-scenes-15"></a>
-### 66. 一句話透過 Blender MCP 產生低多邊形浮空島
+### 68. 一句話透過 Blender MCP 產生低多邊形浮空島
 
 作者 [@rewind02](https://x.com/rewind02) · 30 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-15#3d-scenes-15)** · [原帖](https://x.com/rewind02/status/2120498751773057186)
 
@@ -1717,13 +1751,43 @@ Claude does not just make videos now. It builds whole worlds.
 create a low poly floating island scene in blender using blender mcp
 ```
 
-<a id="games"></a>
-## 🎮 遊戲
+<a id="3d-scenes-18"></a>
+### 69. OSM 路徑轉樣條線與地形塑形
 
-> 一條提示詞做出的 Three.js 可玩遊戲，影片是試玩錄影。 · 11 則
+作者 [@rewind02](https://x.com/rewind02) · 39 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-18#3d-scenes-18)** · [原帖](https://x.com/rewind02/status/2125243173651771643)
+
+將 OpenStreetMap 路徑轉換為 3D 樣條曲線並自動塑形下方的網格地形。
+
+<a href="https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-18#3d-scenes-18"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/3d-scenes-18.webp" width="560" alt="OSM 路徑轉樣條線與地形塑形 – Claude Fable 5.2"></a>
+
+**提示詞:**
+
+```text
+turn these osm paths into splines and shape mesh terrain under them
+```
+
+<a id="3d-scenes-19"></a>
+### 70. Three.js海上暴雨直升機
+
+作者 [@askKlaus](https://x.com/askKlaus) · 30 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-19#3d-scenes-19)** · [原帖](https://x.com/askKlaus/status/2126181134178349400)
+
+無需外部素材，以單一 HTML 檔案用 Three.js 建構直升機在雷雨夜海中穿行與環繞鏡頭。
+
+<a href="https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-19#3d-scenes-19"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/3d-scenes-19.webp" width="320" alt="Three.js海上暴雨直升機 – Claude Fable 5.2"></a>
+
+**提示詞:**
+
+```text
+Build a single-file HTML page using Three.js: a helicopter flying through a storm at night over the ocean. Rain, lightning, rough waves, searchlight, and a slowly orbiting camera. No external assets, everything in code.
+```
+
+<a id="games"></a>
+## • 遊戲
+
+> 一條提示詞做出的 Three.js 可玩遊戲，影片是試玩錄影。 · 12 則
 
 <a id="games-01"></a>
-### 67. 一次生成的 Three.js 3D 籃球遊戲
+### 71. 一次生成的 Three.js 3D 籃球遊戲
 
 作者 [@joshvlc](https://x.com/joshvlc) · 19 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-01#games-01)** · [原帖](https://x.com/joshvlc/status/2119894656221958575)
 
@@ -1746,7 +1810,7 @@ Note: include sound effects and crowd cheering! You can use Blender (installed o
 ```
 
 <a id="games-02"></a>
-### 68. 80 年代邁阿密風格城市裡的開放世界遊戲
+### 72. 80 年代邁阿密風格城市裡的開放世界遊戲
 
 作者 [@ericmaskfr](https://x.com/ericmaskfr) · 135 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-02#games-02)** · [原帖](https://x.com/ericmaskfr/status/2119910195325481026)
 
@@ -1761,7 +1825,7 @@ you're a senior game dev. build a third-person open-world crime game in a sunny 
 ```
 
 <a id="games-03"></a>
-### 69. 三天做出的瀏覽器魂系 3D 動作遊戲
+### 73. 三天做出的瀏覽器魂系 3D 動作遊戲
 
 作者 [@MengTo](https://x.com/MengTo) · 99 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-03#games-03)** · [原帖](https://x.com/MengTo/status/2121896633848017145)
 
@@ -1782,7 +1846,7 @@ Full workflow and prompts below (1/10)
 ```
 
 <a id="games-05"></a>
-### 70. 原生 WebGPU 無人值守產生的海島第一人稱射擊遊戲
+### 74. 原生 WebGPU 無人值守產生的海島第一人稱射擊遊戲
 
 作者 [@imantiai](https://x.com/imantiai) · 31 秒 · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-05#games-05)** · [原帖](https://x.com/imantiai/status/2119979537320534135)
 
@@ -1811,7 +1875,7 @@ Traditional AAA game studios are officially cooked
 ```
 
 <a id="games-06"></a>
-### 71. 節拍同步的像素風動畫 OP 剪輯
+### 75. 節拍同步的像素風動畫 OP 剪輯
 
 作者 [@aimikoda](https://x.com/aimikoda) · 40 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-06#games-06)** · [原帖](https://x.com/aimikoda/status/2121362621274177726)
 
@@ -1841,7 +1905,7 @@ Suno Style: J-pop idol rock, polished modern anime production with crisp, vibran
 ```
 
 <a id="games-07"></a>
-### 72. 自動綁骨與 PBR 貼圖的 3D 方塊飛龍遊戲資產
+### 76. 自動綁骨與 PBR 貼圖的 3D 方塊飛龍遊戲資產
 
 作者 [@zer0point_eth](https://x.com/zer0point_eth) · 65 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-07#games-07)** · [原帖](https://x.com/zer0point_eth/status/2125190307129983265)
 
@@ -1866,7 +1930,7 @@ Fully rigged 3D assets. Zero manual modeling
 ```
 
 <a id="games-08"></a>
-### 73. 用 /advisor 顧問模式省下一半 3D 遊戲產生費用
+### 77. 用 /advisor 顧問模式省下一半 3D 遊戲產生費用
 
 作者 [@0xShoopy](https://x.com/0xShoopy) · 22 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-08#games-08)** · [原帖](https://x.com/0xShoopy/status/2122695064304435566)
 
@@ -1898,7 +1962,7 @@ full prompt in the reply + 15 more ways to cut your Claude bill in the article b
 ```
 
 <a id="games-09"></a>
-### 74. 駿馬踏水飛奔：四套工作流物理與畫風橫評
+### 78. 駿馬踏水飛奔：四套工作流物理與畫風橫評
 
 作者 [@SamgreyAi](https://x.com/SamgreyAi) · 12 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-09#games-09)** · [原帖](https://x.com/SamgreyAi/status/2122440859891409372)
 
@@ -1941,7 +2005,7 @@ Which horse would you pick?
 ```
 
 <a id="games-10"></a>
-### 75. 跳過 Blender 與 Three.js 的原生 WebGL/GLSL 快速原型
+### 79. 跳過 Blender 與 Three.js 的原生 WebGL/GLSL 快速原型
 
 作者 [@kloss_xyz](https://x.com/kloss_xyz) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-10#games-10)** · [原帖](https://x.com/kloss_xyz/status/2124646782433124652)
 
@@ -1966,7 +2030,7 @@ My 3 prompts for these are below.
 ```
 
 <a id="games-13"></a>
-### 76. 1888 年建造中的艾菲爾鐵塔體素浮島
+### 80. 1888 年建造中的艾菲爾鐵塔體素浮島
 
 作者 [@RezAIT00](https://x.com/RezAIT00) · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-13#games-13)** · [原帖](https://x.com/RezAIT00/status/2119898136894156960)
 
@@ -1983,7 +2047,7 @@ Full credits go to @semichenkko for this prompt
 ```
 
 <a id="games-14"></a>
-### 77. 含完整規則與 AI 隊友的 Three.js 3D 籃球遊戲
+### 81. 含完整規則與 AI 隊友的 Three.js 3D 籃球遊戲
 
 作者 [@joshvlc](https://x.com/joshvlc) · 19 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-14#games-14)** · [原帖](https://x.com/joshvlc/status/2119894940595695756)
 
@@ -2005,13 +2069,28 @@ Can you make a 3D basketball game using THREE.js? It should have a player in two
 Note: include sound effects and crowd cheering! You can use Blender (installed on this machine) if needed for the graphics!
 ```
 
+<a id="games-16"></a>
+### 82. 擬真 GBC 掌機與可玩展示
+
+作者 [@aijoey](https://x.com/aijoey) · 65 秒 · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-16#games-16)** · [原帖](https://x.com/aijoey/status/2124853490165960815)
+
+建構外觀擬真的 Game Boy Color 掌機介面，並在螢幕中運行可試玩的復古遊戲展示。
+
+<a href="https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-16#games-16"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/games-16.webp" width="560" alt="擬真 GBC 掌機與可玩展示 – Claude Fable 5.2"></a>
+
+**提示詞:**
+
+```text
+build out a realistic gameboy color device with a demo of a gameboy color game on screen
+```
+
 <a id="music"></a>
-## 🎵 音樂
+## • 音樂
 
 > 用 LilyPond 寫的樂譜，以及配程式合成音樂的歌詞影片和著色器影片。 · 14 則
 
 <a id="music-01"></a>
-### 78. 用 LilyPond 寫的 G 小調巴赫風格聖詠
+### 83. 用 LilyPond 寫的 G 小調巴赫風格聖詠
 
 作者 [@aug5thmusic](https://x.com/aug5thmusic) · 45 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-01#music-01)** · [原帖](https://x.com/aug5thmusic/status/2119879319426404780)
 
@@ -2026,7 +2105,7 @@ Prompt: “In LilyPond (version 2.24), write a 4-part chorale in the style of Ba
 ```
 
 <a id="music-02"></a>
-### 79. 給歌和歌詞做的日語歌詞動態影片
+### 84. 給歌和歌詞做的日語歌詞動態影片
 
 作者 [@takamasa045](https://x.com/takamasa045) · 53 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-02#music-02)** · [原帖](https://x.com/takamasa045/status/2120014216753262816)
 
@@ -2041,7 +2120,7 @@ https://github.com/user-attachments/assets/b6b6ebd6-6efd-42a5-82b4-d3d415c69ccc
 ```
 
 <a id="music-03"></a>
-### 80. 從一個點長成整個世界：著色器影片配程式合成音樂
+### 85. 從一個點長成整個世界：著色器影片配程式合成音樂
 
 作者 [@tankazunori0914](https://x.com/tankazunori0914) · 64 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-03#music-03)** · [原帖](https://x.com/tankazunori0914/status/2120012834461646927)
 
@@ -2057,7 +2136,7 @@ Fable 5.2の実力を見せつける動画を作成して。
 ```
 
 <a id="music-04"></a>
-### 81. 用 LilyPond 寫的完整巴赫風格管風琴賦格
+### 86. 用 LilyPond 寫的完整巴赫風格管風琴賦格
 
 作者 [@aug5thmusic](https://x.com/aug5thmusic) · 125 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-04#music-04)** · [原帖](https://x.com/aug5thmusic/status/2119907891419480107)
 
@@ -2072,7 +2151,7 @@ In LilyPond (version 2.24), write a complete fugue for organ in the style of Bac
 ```
 
 <a id="music-05"></a>
-### 82. 逐格逆向拆解參考影片產生復刻提示詞
+### 87. 逐格逆向拆解參考影片產生復刻提示詞
 
 作者 [@simonecanciello](https://x.com/simonecanciello) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-05#music-05)** · [原帖](https://x.com/simonecanciello/status/2122063438222663798)
 
@@ -2116,7 +2195,7 @@ use this method with caution.
 ```
 
 <a id="music-06"></a>
-### 83. Blender 模組化 Bugatti Tourbillon 組裝展示片
+### 88. Blender 模組化 Bugatti Tourbillon 組裝展示片
 
 作者 [@xikhar](https://x.com/xikhar) · 34 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-06#music-06)** · [原帖](https://x.com/xikhar/status/2119966147328299284)
 
@@ -2132,7 +2211,7 @@ Use subagents and critics to build and verify each part. Make sure it looks incr
 ```
 
 <a id="music-07"></a>
-### 84. 17 個代理協作的 2 分鐘 Three.js 八世界短片
+### 89. 17 個代理協作的 2 分鐘 Three.js 八世界短片
 
 作者 [@0xMovez](https://x.com/0xMovez) · 102 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-07#music-07)** · [原帖](https://x.com/0xMovez/status/2121001440470577157)
 
@@ -2160,7 +2239,7 @@ then, read the full guide on motion design with Fable 5.2
 ```
 
 <a id="music-08"></a>
-### 85. 多代理協作的影片剪輯導演工作流
+### 90. 多代理協作的影片剪輯導演工作流
 
 作者 [@Damir_Akaza](https://x.com/Damir_Akaza) · 17 秒 · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-08#music-08)** · [原帖](https://x.com/Damir_Akaza/status/2122418093049643146)
 
@@ -2189,7 +2268,7 @@ How to make Fable the brain of your agent team, step by step, is in the article 
 ```
 
 <a id="music-09"></a>
-### 86. 串聯 9 個開源工具全流程做出 90 秒動畫短片
+### 91. 串聯 9 個開源工具全流程做出 90 秒動畫短片
 
 作者 [@mika_systems](https://x.com/mika_systems) · 27 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-09#music-09)** · [原帖](https://x.com/mika_systems/status/2122073554946564514)
 
@@ -2252,7 +2331,7 @@ see the whole set at work below ↓
 ```
 
 <a id="music-10"></a>
-### 87. Three.js + FFmpeg 批次製作 60 秒 Roblox 風格故事短影片
+### 92. Three.js + FFmpeg 批次製作 60 秒 Roblox 風格故事短影片
 
 作者 [@sleepclip](https://x.com/sleepclip) · 132 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-10#music-10)** · [原帖](https://x.com/sleepclip/status/2120874727073861857)
 
@@ -2317,7 +2396,7 @@ if a 13 year old can do it, you can too
 ```
 
 <a id="music-12"></a>
-### 88. 368 行單頁 HTML 一次做出 60 秒暴風雨短片
+### 93. 368 行單頁 HTML 一次做出 60 秒暴風雨短片
 
 作者 [@cyrilXBT](https://x.com/cyrilXBT) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-12#music-12)** · [原帖](https://x.com/cyrilXBT/status/2121800440639811713)
 
@@ -2352,7 +2431,7 @@ full code below
 ```
 
 <a id="music-13"></a>
-### 89. 用 LilyPond 編寫 G 小調四聲部巴哈風格聖詠
+### 94. 用 LilyPond 編寫 G 小調四聲部巴哈風格聖詠
 
 作者 [@aug5thmusic](https://x.com/aug5thmusic) · 45 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-13#music-13)** · [原帖](https://x.com/aug5thmusic/status/2119879973318414392)
 
@@ -2367,7 +2446,7 @@ In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 tim
 ```
 
 <a id="music-14"></a>
-### 90. 破曉開關：WebGL2 折射玻璃滑桿與像素小屋
+### 95. 破曉開關：WebGL2 折射玻璃滑桿與像素小屋
 
 作者 [@vib3coded](https://x.com/vib3coded) · 13 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-14#music-14)** · [原帖](https://x.com/vib3coded/status/2119877121732419838)
 
@@ -2445,7 +2524,7 @@ SOUND — all synthesised live with Web Audio, original music
 ```
 
 <a id="music-15"></a>
-### 91. 用於首屏嵌入的高衝擊力能力展示短片
+### 96. 用於首屏嵌入的高衝擊力能力展示短片
 
 作者 [@ici_dab](https://x.com/ici_dab) · 68 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-15#music-15)** · [原帖](https://x.com/ici_dab/status/2119902189271605579)
 
@@ -2531,6 +2610,7 @@ Anthropic 建議先用 Opus 5.5，遇到更難、更長的工作再換 Fable 5.2
 
 **更多提示詞合集**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_zh-TW.md)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts/blob/main/README_zh-TW.md)

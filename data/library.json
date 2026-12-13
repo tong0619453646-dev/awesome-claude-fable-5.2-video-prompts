@@ -919,14 +919,6 @@
       "Claude Code",
       "쇼릴"
      ]
-    },
-    "ja": {
-     "title": "Opus 5.5 へのお別れショーリールを2つの短いプロンプトで",
-     "summary": "Claude Code で実行。1行目で15秒のお別れ動画を頼み、2行目でそれをショーリールに仕上げるよう指示します。",
-     "tags": [
-      "Claude Code",
-      "ショーリール"
-     ]
     }
    }
   },
@@ -985,14 +977,6 @@
      "tags": [
       "열린 요청",
       "파티클"
-     ]
-    },
-    "ja": {
-     "title": "銀河、らせん、自分の名前に変わるパーティクル文字",
-     "summary": "「シェアしたくなる、できる限りすごいものを作って」というおまかせ指示。結果は音楽付きのインタラクティブなパーティクル作品です。",
-     "tags": [
-      "おまかせ指示",
-      "パーティクル"
      ]
     }
    }
@@ -1053,14 +1037,6 @@
       "WebGL",
       "UI 모션"
      ]
-    },
-    "ja": {
-     "title": "水中世界へ潜っていく音量スライダー",
-     "summary": "ライブラリを使わない WebGL2 と Web Audio のスイッチを指定した長い仕様書。作者によると実行コストは $7.48 でした。",
-     "tags": [
-      "WebGL",
-      "UI モーション"
-     ]
     }
    }
   },
@@ -1119,14 +1095,6 @@
      "tags": [
       "WebGL",
       "UI 모션"
-     ]
-    },
-    "ja": {
-     "title": "中に居心地のいい部屋がある、夜から朝へのスライダー",
-     "summary": "同じ質感表現の形式で、WebGL2 と Web Audio の単一ページ。作者によると10分、$8.43 でした。",
-     "tags": [
-      "WebGL",
-      "UI モーション"
      ]
     }
    }
@@ -1187,14 +1155,6 @@
       "한 줄 프롬프트",
       "로고 애니메이션"
      ]
-    },
-    "ja": {
-     "title": "クロームメタルの 3D ロゴアニメーション",
-     "summary": "一文だけ：クロマチックなメタル、グリッドを使い、何度も反復して自分のロゴを 3D で見せる。",
-     "tags": [
-      "1行プロンプト",
-      "ロゴアニメーション"
-     ]
     }
    }
   },
@@ -1253,14 +1213,6 @@
      "tags": [
       "한 줄 프롬프트",
       "쇼릴"
-     ]
-    },
-    "ja": {
-     "title": "一文で作る15秒のモーションデザイナー用ショーリール",
-     "summary": "多くの人が Opus 5.5 で試した同じ一文を Fable 5.2 で実行。イージング、文字、奥行き、タイミングを1本のリールに収めます。",
-     "tags": [
-      "1行プロンプト",
-      "ショーリール"
      ]
     }
    }
@@ -1321,14 +1273,6 @@
       "한 줄 프롬프트",
       "쇼릴"
      ]
-    },
-    "ja": {
-     "title": "音楽付き30秒のモーションデザイン作品集リール",
-     "summary": "中国語のプロンプト。履歴書に載せる作品のように、優れたモーションデザイナーだと証明する30秒のリールを作ります。作者によるとモーションと音楽で24分でした。",
-     "tags": [
-      "1行プロンプト",
-      "ショーリール"
-     ]
     }
    }
   },
@@ -1387,14 +1331,6 @@
      "tags": [
       "열린 요청",
       "쇼케이스"
-     ]
-    },
-    "ja": {
-     "title": "まず技術、次に感情を見せるショーケース映像",
-     "summary": "日本語のプロンプト。「あなたは世界トップクラスの映像クリエイター。技術を見せつけ、そのあと観る人の心を動かして」。後半の展開は作者にも予想外でした。",
-     "tags": [
-      "おまかせ指示",
-      "ショーケース"
      ]
     }
    }
@@ -1455,14 +1391,6 @@
       "한 줄 프롬프트",
       "코드 음악"
      ]
-    },
-    "ja": {
-     "title": "「あなたが作れる最強の動画を見せて」",
-     "summary": "一文の日本語プロンプト。作者の以前の投稿によると、モデルはまず曲を作り、その周りにフラクタル、流体、音のシーンを組み立てました。",
-     "tags": [
-      "1行プロンプト",
-      "コードで音楽"
-     ]
     }
    }
   },
@@ -1521,14 +1449,6 @@
      "tags": [
       "원샷",
       "설명 영상"
-     ]
-    },
-    "ja": {
-     "title": "高校生向けのロケット工学を一発生成で",
-     "summary": "Fable 5.2 についていちばんシェアされる動画として、ロケット工学を高校レベルで解説するよう頼むプロンプト。結果はキャプション付き図解の2分間の動画です。",
-     "tags": [
-      "一発生成",
-      "解説"
      ]
     }
    }
@@ -1589,14 +1509,6 @@
       "SVG",
       "벤치마크"
      ]
-    },
-    "ja": {
-     "title": "自転車に乗るペリカンのテストを SVG で描く",
-     "summary": "作者が Bilibili で見つけた中国語のプロンプト。自転車に乗る SVG のペリカンを1つの HTML ファイルで。MAX で実行すると、以前より写実的なディテールは減ったものの、自然でなめらかに仕上がりました。",
-     "tags": [
-      "SVG",
-      "ベンチマーク"
-     ]
     }
    }
   },
@@ -1655,14 +1567,6 @@
      "tags": [
       "Python",
       "시뮬레이션"
-     ]
-    },
-    "ja": {
-     "title": "一方通行の信号機を Python でシミュレーション",
-     "summary": "effort は High、一文だけ。車がランダムな間隔で到着して信号で列を作り、待ち行列のグラフがリアルタイムで動きます。作者は同じプロンプトを GPT-6 Astra でも試し、どちらもよくできていたと述べています。",
-     "tags": [
-      "Python",
-      "シミュレーション"
      ]
     }
    }
@@ -1723,14 +1627,6 @@
       "서브에이전트",
       "출시 영상"
      ]
-    },
-    "ja": {
-     "title": "Opus 5.5 のサブエージェントで作る60秒のローンチ映像",
-     "summary": "トルコ語のプロンプト。リリース当日に Opus 5.5 のサブエージェントを使い、Fable 5.2 についての60秒アニメーション映像を作ります。",
-     "tags": [
-      "サブエージェント",
-      "ローンチ映像"
-     ]
     }
    }
   },
@@ -1789,14 +1685,6 @@
      "tags": [
       "코드만으로",
       "출시 영상"
-     ]
-    },
-    "ja": {
-     "title": "「自分のローンチ動画を作って。コードだけで。」",
-     "summary": "トルコ語の一文。作者によると57分、API 料金で約 $21、Python 1,702行、2,220フレーム、音楽はシンセで生成しました。",
-     "tags": [
-      "コードのみ",
-      "ローンチ映像"
      ]
     }
    }
@@ -1857,14 +1745,6 @@
       "HyperFrames",
       "트레일러"
      ]
-    },
-    "ja": {
-     "title": "HyperFrames で作る講座の SNS 向け予告編",
-     "summary": "作者のプロジェクト内で実行したスペイン語のプロンプト。音と大胆なアニメーションで売り込む内容で、effort は medium です。所要約10分です。",
-     "tags": [
-      "HyperFrames",
-      "予告編"
-     ]
     }
    }
   },
@@ -1923,14 +1803,6 @@
      "tags": [
       "프로젝트 폴더",
       "홍보 영상"
-     ]
-    },
-    "ja": {
-     "title": "ナレッジサイトの基調講演風プロモーション映像を1つのプロンプトで",
-     "summary": "サイトのプロジェクトフォルダで実行した中国語のプロンプト。事業を調べ、質問を1回してから、Apple の基調講演風の映像を仕上げます。",
-     "tags": [
-      "プロジェクトフォルダ",
-      "プロモーション映像"
      ]
     }
    }
@@ -1991,14 +1863,6 @@
       "참고 영상",
       "출시 영상"
      ]
-    },
-    "ja": {
-     "title": "参照動画のスタイルで作る BlewUp のローンチ動画",
-     "summary": "一文の中国語プロンプト：このローンチ動画のスタイルで BlewUp 用に似た動画を作る。参照動画と自分の商品は自分で用意します。",
-     "tags": [
-      "参照動画",
-      "ローンチ映像"
-     ]
     }
    }
   },
@@ -2058,14 +1922,6 @@
       "Blender",
       "애니메이션"
      ]
-    },
-    "ja": {
-     "title": "ロボットに変形する蒸気機関車を 2D アニメで",
-     "summary": "長い仕様書。すべて Python から Blender で組み、Eevee でレンダリングし、1フレームずつ線画と彩色を施し、音楽もシンセで作ります。90秒。",
-     "tags": [
-      "Blender",
-      "アニメ"
-     ]
     }
    }
   },
@@ -2123,14 +1979,6 @@
      "summary": "한 문장입니다. 작성자는 외부 모델, 텍스처, 스톡 오디오 없이 three.js와 Remotion으로 모두 만들었다고 밝혔습니다.",
      "tags": [
       "한 줄 프롬프트",
-      "Three.js"
-     ]
-    },
-    "ja": {
-     "title": "エリア51に UFO が着陸して人類にあいさつ",
-     "summary": "一文だけ。作者によると three.js と Remotion で書かれ、外部のモデル、テクスチャ、素材音源は使っていません。",
-     "tags": [
-      "1行プロンプト",
       "Three.js"
      ]
     }
@@ -2192,14 +2040,6 @@
       "캐릭터",
       "애니메이션"
      ]
-    },
-    "ja": {
-     "title": "小さな魔法使いが Fable 5.2 を作ってリリースする",
-     "summary": "作者の既存のアニメーション基盤の上で effort を high にして実行したため、似たような出発点のプロジェクトが必要です。",
-     "tags": [
-      "キャラクター",
-      "アニメーション"
-     ]
     }
    }
   },
@@ -2258,14 +2098,6 @@
      "tags": [
       "코드만으로",
       "동물"
-     ]
-    },
-    "ja": {
-     "title": "バイソンを狩るサーベルタイガー、コードのみ",
-     "summary": "中国語のプロンプト。スキルは使わず純粋なコードアニメーションで、効果音も自分でプログラムし、30秒以内に収めます。",
-     "tags": [
-      "コードのみ",
-      "野生動物"
      ]
     }
    }
@@ -2326,14 +2158,6 @@
       "한 줄 프롬프트",
       "원테이크"
      ]
-    },
-    "ja": {
-     "title": "人類の美術史を60秒のワンカットで",
-     "summary": "一文の中国語プロンプト：人類の美術史を一気に見せる60秒の映像をワンテイクで。洞窟壁画から星空まで描かれ、作者はセンスが Opus 5.5 より一段上だと感じました。",
-     "tags": [
-      "1行プロンプト",
-      "長回し"
-     ]
     }
    }
   },
@@ -2392,14 +2216,6 @@
      "tags": [
       "한 줄 프롬프트",
       "단편 영상"
-     ]
-    },
-    "ja": {
-     "title": "「936」：人生の週末を数える短編映画",
-     "summary": "中国語のプロンプト：「この先の人生に深く影響する短編映画を作って」。できあがった「936」は、100秒で人生を週末の数で数えます。",
-     "tags": [
-      "1行プロンプト",
-      "短編映画"
      ]
     }
    }
@@ -2460,14 +2276,6 @@
       "Blender",
       "역사"
      ]
-    },
-    "ja": {
-     "title": "Blender で作る古代エルサレムの没入型 3D モデル",
-     "summary": "歴史上のある1週間の街を史実どおりに再現するよう頼む一文。神殿、庭園、宮殿を巡ります。",
-     "tags": [
-      "Blender",
-      "歴史"
-     ]
     }
    }
   },
@@ -2526,14 +2334,6 @@
      "tags": [
       "Three.js",
       "복셀"
-     ]
-    },
-    "ja": {
-     "title": "1888年のパリを浮かぶボクセルで、1フレームずつレンダリング",
-     "summary": "全フレームをキャプチャできるよう renderAt(t) を指定した詳細な three.js の仕様。島の上に建設中のエッフェル塔があります。",
-     "tags": [
-      "Three.js",
-      "ボクセル"
      ]
     }
    }
@@ -2594,14 +2394,6 @@
       "WebGL",
       "시뮬레이션"
      ]
-    },
-    "ja": {
-     "title": "WebGL でシミュレーションしたフォトリアルなはちみつ",
-     "summary": "一文だけ：ブラウザで最も精緻なフォトリアルのはちみつシミュレーション。作者によると、動画は物理ベースのリアルタイムレンダリングです。",
-     "tags": [
-      "WebGL",
-      "シミュレーション"
-     ]
     }
    }
   },
@@ -2660,14 +2452,6 @@
      "tags": [
       "한 줄 프롬프트",
       "제품 3D"
-     ]
-    },
-    "ja": {
-     "title": "自分で分解する Raspberry Pi 5",
-     "summary": "「animate a raspberry pi 5」の5語だけ。基板が部品にばらけて元に戻る6秒の映像です。",
-     "tags": [
-      "1行プロンプト",
-      "商品 3D"
      ]
     }
    }
@@ -2728,14 +2512,6 @@
       "Three.js",
       "게임"
      ]
-    },
-    "ja": {
-     "title": "Three.js で一発生成した 3D バスケットボールゲーム",
-     "summary": "ルールと操作を並べただけの指示：ドリブル、ジャンプシュート、ダンク、スティール、パス、2チーム。一発で完成しました。",
-     "tags": [
-      "Three.js",
-      "ゲーム"
-     ]
     }
    }
   },
@@ -2794,14 +2570,6 @@
      "tags": [
       "오픈월드",
       "게임"
-     ]
-    },
-    "ja": {
-     "title": "80年代マイアミ風の街を舞台にしたオープンワールド犯罪ゲーム",
-     "summary": "歩く、戦う、車を盗む、追われる、稼いで使う、というループを1つのプロンプトに凝縮。作者によると2時間14分かかりました。",
-     "tags": [
-      "オープンワールド",
-      "ゲーム"
      ]
     }
    }
@@ -2862,14 +2630,6 @@
       "LilyPond",
       "바흐"
      ]
-    },
-    "ja": {
-     "title": "LilyPond で書いたト短調のバッハ風コラール",
-     "summary": "effort を Extra High にしてコードブロックだけを出力させます。バッハのベンチマークを運営する作者は、これまでで最高のコラールの1つと評価しています。",
-     "tags": [
-      "LilyPond",
-      "バッハ"
-     ]
     }
    }
   },
@@ -2928,14 +2688,6 @@
      "tags": [
       "가사 영상",
       "노래 필요"
-     ]
-    },
-    "ja": {
-     "title": "曲と歌詞から作る日本語のリリックモーション動画",
-     "summary": "日本語のプロンプト：モーションデザイナーとして腕を見せる、約1分。曲と歌詞は作者が用意し、Opus 5.5 の結果と比べています。",
-     "tags": [
-      "リリックビデオ",
-      "楽曲が必要"
      ]
     }
    }
@@ -2996,14 +2748,6 @@
       "셰이더",
       "코드만으로"
      ]
-    },
-    "ja": {
-     "title": "点から世界へ：コードで作った曲付きのシェーダー映像",
-     "summary": "日本語のプロンプト：素材ゼロ、コードのみ。作者によると1,076行で、映像はシェーダー、音楽はコードで合成しました。",
-     "tags": [
-      "シェーダー",
-      "コードのみ"
-     ]
     }
    }
   },
@@ -3062,14 +2806,6 @@
      "tags": [
       "LilyPond",
       "바흐"
-     ]
-    },
-    "ja": {
-     "title": "LilyPond で書いたバッハ風の完全なオルガンフーガ",
-     "summary": "effort は Extra High、一文だけ。動画では浄書した楽譜とレンダリングした音声が流れます。",
-     "tags": [
-      "LilyPond",
-      "バッハ"
      ]
     }
    }
@@ -3130,14 +2866,6 @@
       "벤치마크",
       "모델 비교"
      ]
-    },
-    "ja": {
-     "title": "氷の大聖堂ベンチマーク：速度とコスト比較",
-     "summary": "氷、船、クジラを描く同じプロンプトで、Fable 5.2（$81.10・1時間56分52秒）と Opus 5.5（$45.97・3時間11分26秒）の仕上がりを比べた検証です。",
-     "tags": [
-      "ベンチマーク",
-      "モデル比較"
-     ]
     }
    }
   },
@@ -3196,14 +2924,6 @@
      "tags": [
       "3D 리깅",
       "절차적 생성"
-     ]
-    },
-    "ja": {
-     "title": "90度曲げても崩れない指メッシュと 4K ディテールマップ",
-     "summary": "945頂点・956面のベースモデルに関節ごとの3本のエッジループを組み、コード生成の 4K マスクとハイトマップでシワや血管を付けて多角的にレンダリング確認しています。",
-     "tags": [
-      "3D リギング",
-      "プロシージャル"
      ]
     }
    }
@@ -3264,14 +2984,6 @@
       "한 줄 프롬프트",
       "단편 영상"
      ]
-    },
-    "ja": {
-     "title": "コンピュータグラフィックスの歴史アニメ",
-     "summary": "短い一文の指示からコンピュータグラフィックスの歩みをたどる、28.5秒の縦型アニメーションです。",
-     "tags": [
-      "1行プロンプト",
-      "短編映画"
-     ]
     }
    }
   },
@@ -3330,14 +3042,6 @@
      "tags": [
       "Three.js",
       "3D 장면"
-     ]
-    },
-    "ja": {
-     "title": "Papertrails：無限に立ち上がるペーパークラフトの世界",
-     "summary": "Fable 5.2 と Opus 5.5 を使って Three.js で組んだブラウザ 3D 空間で、進むにつれて折り紙の風景が次々立ち上がります。",
-     "tags": [
-      "Three.js",
-      "3D シーン"
      ]
     }
    }
@@ -3398,14 +3102,6 @@
       "Three.js",
       "게임"
      ]
-    },
-    "ja": {
-     "title": "3日で作ったブラウザ向けダークソウル風 3D ゲーム",
-     "summary": "ビルド不要でブラウザ動作する Three.js 製アクションゲーム。Claude Code 上で Fable 5.2・Opus 5.5・Seedream 5.0 Pro・Tripo 3D を組み合わせてライティングや効果音まで実装しています。",
-     "tags": [
-      "Three.js",
-      "ゲーム"
-     ]
     }
    }
   },
@@ -3464,14 +3160,6 @@
      "tags": [
       "참고 영상",
       "워크플로"
-     ]
-    },
-    "ja": {
-     "title": "参照動画を1フレームずつ分解して再現プロンプト化",
-     "summary": "参照動画をコマ単位で解析してカスタム台本付きのタイムライン指示文を生成し、キャラクターシートと合わせて Wan 3.0 Prime に渡すワークフローです。",
-     "tags": [
-      "参照動画",
-      "ワークフロー"
      ]
     }
    }
@@ -3532,14 +3220,6 @@
       "모델 비교",
       "모션 그래픽"
      ]
-    },
-    "ja": {
-     "title": "宮殿の絨毯を突き破るコブラ：2モデルブラインド比較",
-     "summary": "同じプロンプトを Fable 5.2 と Gemini 4 Argon で生成し、黒曜石と溶岩調の表現と鮮やかな赤金の表現をコスト感とあわせて見比べる検証です。",
-     "tags": [
-      "モデル比較",
-      "VFX"
-     ]
     }
    }
   },
@@ -3598,14 +3278,6 @@
      "tags": [
       "60FPS",
       "워크플로"
-     ]
-    },
-    "ja": {
-     "title": "外部リポジトリの構造解析から作った 60FPS デモ",
-     "summary": "2つの参照リポジトリを使って製品構造を段階的に分解・整理してから、60FPS で動く GreenHat-Kid V2 の映像を仕上げた手順です。",
-     "tags": [
-      "60FPS",
-      "ワークフロー"
      ]
     }
    }
@@ -3666,14 +3338,6 @@
       "Seedance 2.5",
       "단편 영상"
      ]
-    },
-    "ja": {
-     "title": "Seedance 2.5 と組み合わせて制作した50秒短編",
-     "summary": "Fable 5.2 と Seedance 2.5 を連携させて50秒の映像に仕上げたショートフィルムの作例です。",
-     "tags": [
-      "Seedance 2.5",
-      "短編映画"
-     ]
     }
    }
   },
@@ -3732,14 +3396,6 @@
      "tags": [
       "3D 장면",
       "원샷"
-     ]
-    },
-    "ja": {
-     "title": "1つのプロンプトから数時間かけて組んだ 3D 住宅",
-     "summary": "シンプルな指示1つから数時間かけて生成した、43.7秒の 3D 住宅シーンのウォークスルーです。",
-     "tags": [
-      "3D シーン",
-      "一発生成"
      ]
     }
    }
@@ -3800,14 +3456,6 @@
       "Blender",
       "서브에이전트"
      ]
-    },
-    "ja": {
-     "title": "Blender で組むモジュール式ブガッティ・トゥールビヨン紹介映像",
-     "summary": "サブエージェントと批評役が設計図どおりにドアやライトまで動く各部品を Blender で作り分け、パーツが合体していく33.7秒の音楽付きショーケースに仕上げています。",
-     "tags": [
-      "Blender",
-      "サブエージェント"
-     ]
     }
    }
   },
@@ -3866,14 +3514,6 @@
      "tags": [
       "Claude Code",
       "서브에이전트"
-     ]
-    },
-    "ja": {
-     "title": "独自スキルで作る50秒ワンカット空港シミュレーション",
-     "summary": "Claude Code のサブエージェント2体が参照フレームから色と比率を測って3,277行を書き、全車両と機体を時間関数で動かして0.1秒刻みの衝突検査後に一発レンダリングしています。",
-     "tags": [
-      "Claude Code",
-      "サブエージェント"
      ]
     }
    }
@@ -3934,14 +3574,6 @@
       "모델 비교",
       "모션 그래픽"
      ]
-    },
-    "ja": {
-     "title": "絨毯を裂いて現れるライオン：2モデルブラインド比較",
-     "summary": "Fable 5.2 と Gemini 4 Argon に同じ指示を出し、発光する溶岩の脈をまとった重厚な表現と暗く引き締まった表現を見比べます。",
-     "tags": [
-      "モデル比較",
-      "VFX"
-     ]
     }
    }
   },
@@ -4000,14 +3632,6 @@
      "tags": [
       "Three.js",
       "셰이더"
-     ]
-    },
-    "ja": {
-     "title": "外部アセットゼロで組んだ6つの Three.js 3D ワールド",
-     "summary": "モデルファイルもテクスチャもローダーも使わず、形状・マテリアル・シェーダーのすべてを Three.js のコードで生成した6つの探索ワールドです（作者報告 13.2億トークン・$905）。",
-     "tags": [
-      "Three.js",
-      "シェーダー"
      ]
     }
    }
@@ -4068,14 +3692,6 @@
       "WebGPU",
       "게임"
      ]
-    },
-    "ja": {
-     "title": "生 WebGPU で構築した南国アイランド FPS",
-     "summary": "ゲームエンジンを使わず生 WebGPU と 4K コンピュートシェーダー、ヘッドレスブラウザでの自己検証を組み合わせて60FPS動作に仕上げた作品です（作者報告：27サブエージェント・9時間・1.79億トークン）。",
-     "tags": [
-      "WebGPU",
-      "ゲーム"
-     ]
     }
    }
   },
@@ -4134,14 +3750,6 @@
      "tags": [
       "Three.js",
       "코드 음악"
-     ]
-    },
-    "ja": {
-     "title": "17体の並列エージェントで作った2分間の Three.js 8世界アニメ",
-     "summary": "動画生成モデルを使わず、17体の並列エージェントが純 Three.js で8世界・16カット・3,000フレームを描き、音楽と効果音もコードで合成しています。",
-     "tags": [
-      "Three.js",
-      "コードで音楽"
      ]
     }
    }
@@ -4202,14 +3810,6 @@
       "워크플로",
       "지식 관리"
      ]
-    },
-    "ja": {
-     "title": "メモやリンクを相互リンク型ナレッジに整理するプロンプト",
-     "summary": "5つの質問で作業内容を把握し、貼り付けたメモやURLを相互リンクされたトピック別ページと週次レビュー構成にまとめるスペイン語プロンプトです。",
-     "tags": [
-      "ワークフロー",
-      "ナレッジ管理"
-     ]
     }
    }
   },
@@ -4269,14 +3869,6 @@
       "모델 비교",
       "단일 HTML"
      ]
-    },
-    "ja": {
-     "title": "単一 HTML の 3D プロダクトスタジオ：Opus 5.5 との速度・費用比較",
-     "summary": "1つの HTML ファイルで 3D 撮影スタジオを作る比較で、Opus 5.5 は半分の時間・約$2.11で完了し、Fable 5.2 は出力上限でやり直しとなり約$7.31かかった検証です。",
-     "tags": [
-      "モデル比較",
-      "単一 HTML"
-     ]
     }
    }
   },
@@ -4334,14 +3926,6 @@
      "summary": "단일 프롬프트로 문자와 기록의 역사를 96초 분량 3840x2160 해상도로 풀어낸 영상입니다.",
      "tags": [
       "원샷",
-      "4K"
-     ]
-    },
-    "ja": {
-     "title": "1つのプロンプトで作る 4K 文字の歴史アニメーション",
-     "summary": "1回の指示で文字の誕生と進化を96秒・3840x2160 の高解像度映像にまとめた作品です。",
-     "tags": [
-      "一発生成",
       "4K"
      ]
     }
@@ -4403,14 +3987,6 @@
       "3D 장면",
       "복제"
      ]
-    },
-    "ja": {
-     "title": "Sphere 広告「Grok Bot」のインタラクティブ 3D 再現",
-     "summary": "既製アセットを一切使わず5時間以上と2回のリセットをかけて、1フレームずつインタラクティブな 3D アニメとして再現した作例です。",
-     "tags": [
-      "3D シーン",
-      "再現"
-     ]
     }
    }
   },
@@ -4469,14 +4045,6 @@
      "tags": [
       "픽셀 아트",
       "뮤직비디오"
-     ]
-    },
-    "ja": {
-     "title": "音ハメとピクセルキャラを合わせたアニメ OP 風編集",
-     "summary": "MiniMax H3 の映像と 175 BPM の Suno v6 楽曲をもとに、Fable 5.2 Medium がビート同期のカット割りやキネティックタイポ、踊るドット絵キャラを追加しています。",
-     "tags": [
-      "ピクセルアート",
-      "MV"
      ]
     }
    }
@@ -4537,14 +4105,6 @@
       "Claude Code",
       "서브에이전트"
      ]
-    },
-    "ja": {
-     "title": "編集・色・音楽・字幕を分業するマルチエージェント監督パイプライン",
-     "summary": "Claude Code 上で生素材フォルダからカット・カラコレ・音楽・字幕を別エージェントに振り分け、番号付きカット表と draft.mp4 を返して部分差し替えに対応します。",
-     "tags": [
-      "Claude Code",
-      "サブエージェント"
-     ]
     }
    }
   },
@@ -4603,14 +4163,6 @@
      "tags": [
       "다큐멘터리",
       "워크플로"
-     ]
-    },
-    "ja": {
-     "title": "After Effects なしでチャット完結させた Vox 風ドキュメンタリー",
-     "summary": "0.25秒刻みで参照動画を解析し、進行管理用チャットと番号付き修正リストを併用して制作した49.5秒の解説映像です。",
-     "tags": [
-      "ドキュメンタリー",
-      "ワークフロー"
      ]
     }
    }
@@ -4671,14 +4223,6 @@
       "코드만으로",
       "설명 영상"
      ]
-    },
-    "ja": {
-     "title": "「もし月が消えたら？」アラビア語タイポ付きコード解説動画",
-     "summary": "編集ソフトも画像生成も使わず、映像・動くアラビア語タイポグラフィ・音楽まですべてコードで書き起こした30秒の縦型モーショングラフィックスです。",
-     "tags": [
-      "コードのみ",
-      "解説"
-     ]
     }
    }
   },
@@ -4736,14 +4280,6 @@
      "summary": "조명·질감·피부 표현·네거티브 규칙을 8가지로 정리한 프롬프트 골격을 뽑아 MiniMax H3-Image에 적용한 자연광 인물 사진 워크플로입니다.",
      "tags": [
       "프롬프트 설계",
-      "MiniMax H3"
-     ]
-    },
-    "ja": {
-     "title": "8つの撮影ルールで組む9分割ポートレート用プロンプト設計",
-     "summary": "光位・質感・肌のディテール・禁止事項を8項目に言語化したプロンプト枠組みを作り、MiniMax H3-Image で自然な人物写真を生成した事例です。",
-     "tags": [
-      "プロンプト設計",
       "MiniMax H3"
      ]
     }
@@ -4805,14 +4341,6 @@
       "Three.js",
       "모델 비교"
      ]
-    },
-    "ja": {
-     "title": "HTML の 3D ロケット発射場：GLM-5.4 とのビジュアル比較",
-     "summary": "Three.js の単一 HTML でロケット打ち上げシーンを生成し、3時間12分かけた GLM-5.4 の仕上がりを Fable 5.2 や Opus 5.5 と見比べた検証です。",
-     "tags": [
-      "Three.js",
-      "モデル比較"
-     ]
     }
    }
   },
@@ -4871,14 +4399,6 @@
      "tags": [
       "3D 리깅",
       "게임 에셋"
-     ]
-    },
-    "ja": {
-     "title": "自動リギングと PBR テクスチャ付きの 3D ブロックドラゴン",
-     "summary": "テキスト指示から骨格リグ・UV 展開・PBR マテリアル・待機や飛行や火炎放射のステートアニメーションまで一括生成するゲームアセット手順です。",
-     "tags": [
-      "3D リギング",
-      "ゲーム素材"
      ]
     }
    }
@@ -4939,14 +4459,6 @@
       "MCP",
       "파이프라인"
      ]
-    },
-    "ja": {
-     "title": "9つのオープンソースツールを連携させた90秒アニメ制作",
-     "summary": "Illustrator MCP・Rigby2D・AnimatedDrawings・OpenPose・Wan2.2・anime.js・AudioCraft・MMAudio・Pireel をつなぎ、作画から音響・編集まで通しで自動化しています。",
-     "tags": [
-      "MCP",
-      "パイプライン"
-     ]
     }
    }
   },
@@ -5005,14 +4517,6 @@
      "tags": [
       "평가",
       "페인팅"
-     ]
-    },
-    "ja": {
-     "title": "コードを書かないペインティング・ハーネスのテスト結果",
-     "summary": "コードや文章ではなく専用の描画ハーネス上で視覚制作を行わせた60秒の検証動画で、作者はツール側の改善余地も挙げています。",
-     "tags": [
-      "評価",
-      "ペイント"
      ]
     }
    }
@@ -5073,14 +4577,6 @@
       "픽셀 아트",
       "단일 HTML"
      ]
-    },
-    "ja": {
-     "title": "任意の画像を動画書き出し付きピクセルアート HTML に変換",
-     "summary": "元画像から約100色を抽出して512px以下の Canvas 2D ドット絵にし、12FPS ループと3種の調整スライダー、MP4/WebM 書き出しまでを単一 HTML に収めます。",
-     "tags": [
-      "ピクセルアート",
-      "単一 HTML"
-     ]
     }
    }
   },
@@ -5139,14 +4635,6 @@
      "tags": [
       "픽셀 아트",
       "스타일 변환"
-     ]
-    },
-    "ja": {
-     "title": "ピクセルアートの術者・魔法同時差し替えテスト",
-     "summary": "元のアニメの画風を保ったまま、青い魔法使いを赤い服の緑のリザードマンへ差し替え、魔法エフェクトもファイアボールへ書き換えた検証です。",
-     "tags": [
-      "ピクセルアート",
-      "スタイル変換"
      ]
     }
    }
@@ -5207,14 +4695,6 @@
       "Claude Code",
       "워크플로"
      ]
-    },
-    "ja": {
-     "title": "/advisor モードで 3D ゲーム制作費を半減",
-     "summary": "Claude Code で実装を Opus 5.5 に任せ、Fable 5.2 に計画と最終確認だけを任せることでトークン消費を 148K から 16K へ抑え、制作費を $9.77 から $5.94 に削減した事例です。",
-     "tags": [
-      "Claude Code",
-      "ワークフロー"
-     ]
     }
    }
   },
@@ -5270,14 +4750,6 @@
     "ko": {
      "title": "Three.js와 FFmpeg로 만드는 60초 로블록스풍 스토리 릴스",
      "summary": "인기 릴스의 전개를 분석해 Three.js로 블록 캐릭터 씬을 만들고, Playwright·FFmpeg로 1080x1920 30fps MP4를 렌더링한 뒤 내레이션과 단어별 자막을 입히는 과정입니다.",
-     "tags": [
-      "Three.js",
-      "FFmpeg"
-     ]
-    },
-    "ja": {
-     "title": "Three.js と FFmpeg で作る60秒ロブロックス風ストーリー動画",
-     "summary": "バズ動画の構成を分解して Three.js でブロック調の 3D シーンを組み、Playwright と FFmpeg で 1080x1920・30fps の MP4 に書き出して音声と単語字幕を付けるワークフローです。",
      "tags": [
       "Three.js",
       "FFmpeg"
@@ -5341,14 +4813,6 @@
       "한 줄 프롬프트",
       "쇼릴"
      ]
-    },
-    "ja": {
-     "title": "Blender も MCP も使わず純コードで作る15秒履歴書ショーリール",
-     "summary": "定番の英語1行プロンプトを外部ツールやスキルなしで実行したペルシャ語投稿の作例で、作者は API 費用が $11 だったと報告しています。",
-     "tags": [
-      "1行プロンプト",
-      "ショーリール"
-     ]
     }
    }
   },
@@ -5407,14 +4871,6 @@
      "tags": [
       "출시 영상",
       "템플릿"
-     ]
-    },
-    "ja": {
-     "title": "シンプルな開始テンプレートで作る20秒の製品ローンチ動画",
-     "summary": "「〜向けの製品ローンチ動画を作る」という短い定型文から生成した20秒・1080p の紹介映像です。",
-     "tags": [
-      "ローンチ映像",
-      "テンプレート"
      ]
     }
    }
@@ -5475,14 +4931,6 @@
       "모델 비교",
       "물리 시뮬레이션"
      ]
-    },
-    "ja": {
-     "title": "水辺を駆ける馬：4モデルの物理描写・統一感比較",
-     "summary": "Fable 5.2・Gemini 4 Carbon・GPT-6 Astra・Gemini 4 Hydrogen を並べ、水しぶきや水面の反射、馬と背景の美術的統一感を比較した検証です。",
-     "tags": [
-      "モデル比較",
-      "物理シミュレーション"
-     ]
     }
    }
   },
@@ -5542,14 +4990,6 @@
       "워크플로",
       "대시보드"
      ]
-    },
-    "ja": {
-     "title": "ハードコードした資金管理ルール付き1人クオンツ運用画面",
-     "summary": "AI が戦略を立案し軽量モデルが未知データで検証したうえ、1取引2%上限・30日ペーパートレード・全判断記録を固定コードで制御する構成の解説映像です。",
-     "tags": [
-      "ワークフロー",
-      "ダッシュボード"
-     ]
     }
    }
   },
@@ -5605,14 +5045,6 @@
     "ko": {
      "title": "원시 WebGL과 GLSL 셰이더로 20분 안에 뽑는 3D 프로토타입",
      "summary": "Blender나 Three.js를 거치지 않고 단일 HTML 파일에 WebGL·GLSL 셰이더만으로 사실적인 3D 씬을 빠르게 실험한 3가지 리믹스 사례입니다.",
-     "tags": [
-      "WebGL",
-      "GLSL"
-     ]
-    },
-    "ja": {
-     "title": "生 WebGL と GLSL シェーダーで20分以内に作る 3D プロトタイプ",
-     "summary": "Blender や Three.js を使わず単一 HTML の WebGL・GLSL シェーダーだけで高精細な 3D シーンを素早く試作した3つのリミックス例です。",
      "tags": [
       "WebGL",
       "GLSL"
@@ -5676,14 +5108,6 @@
       "단일 HTML",
       "코드 음악"
      ]
-    },
-    "ja": {
-     "title": "368行の単一 HTML で一発動作した60秒の嵐ショートフィルム",
-     "summary": "ブラウザで開くだけの1ファイルの HTML に、稲妻・高波・雨の13カット1,440フレーム（1080p）と数式合成の雷鳴・音楽までを収めています。",
-     "tags": [
-      "単一 HTML",
-      "コードで音楽"
-     ]
     }
    }
   },
@@ -5742,14 +5166,6 @@
      "tags": [
       "Seedance 2.5",
       "종이공예"
-     ]
-    },
-    "ja": {
-     "title": "Seedance 2.5 と組み合わせた紙人形アニメーション",
-     "summary": "FishCreativeHQ のワークフロー上で Fable 5.2 と Seedance 2.5 を連携させ、立体的な紙人形風の動きを15秒にまとめた作例です。",
-     "tags": [
-      "Seedance 2.5",
-      "ペーパークラフト"
      ]
     }
    }
@@ -5810,14 +5226,6 @@
       "Three.js",
       "서브에이전트"
      ]
-    },
-    "ja": {
-     "title": "Three.js FPS 向けのニュークタウン風2階建て住宅",
-     "summary": "Call of Duty 風の2階建て住宅を Three.js の FPS 向けに作り込み、途中スクリーンショットをサブエージェントに批評させつつ Hugging Face の GPU ジョブで描画した例です。",
-     "tags": [
-      "Three.js",
-      "サブエージェント"
-     ]
     }
    }
   },
@@ -5876,14 +5284,6 @@
      "tags": [
       "LilyPond",
       "바흐"
-     ]
-    },
-    "ja": {
-     "title": "LilyPond 2.24 で書くト短調・4声のバッハ風コラール",
-     "summary": "3/4拍子・ト短調の4声コラールを2段譜（ソプラノ・アルトとテノール・バス）で LilyPond コードブロックのみ出力させる指示です。",
-     "tags": [
-      "LilyPond",
-      "バッハ"
      ]
     }
    }
@@ -5944,14 +5344,6 @@
       "Seedance 2.5",
       "원테이크"
      ]
-    },
-    "ja": {
-     "title": "Seedance 2.5 で一発撮りしたナイトシーン演出",
-     "summary": "1つのアイデアから Fable 5.2 が夜のワンカット演出を組み、Seedance 2.5 が10秒目の寄りズームまで一気に撮り切った16秒映像です。",
-     "tags": [
-      "Seedance 2.5",
-      "長回し"
-     ]
     }
    }
   },
@@ -6007,14 +5399,6 @@
     "ko": {
      "title": "Blender Cycles 4K 항공 원테이크: 숲속 고대 마을",
      "summary": "Blender Python 스크립트와 지오메트리 노드로 울창한 숲과 원형 오두막 마을, 하늘이 비치는 물웅덩이, 작은 인물과 연기까지 4시간 동안 4K 2,880프레임으로 렌더링했습니다.",
-     "tags": [
-      "Blender",
-      "Cycles"
-     ]
-    },
-    "ja": {
-     "title": "Blender Cycles で描く森の古代集落 4K 空撮ワンカット",
-     "summary": "Blender の Python スクリプトとジオメトリノードで密林・環状集落・空を映す水田・行き交う人物と煙を配置し、4時間かけて 4K・2,880フレームを書き出した作品です。",
      "tags": [
       "Blender",
       "Cycles"
@@ -6078,14 +5462,6 @@
       "WebGL",
       "Web Audio"
      ]
-    },
-    "ja": {
-     "title": "Daybreak Switch：WebGL2 ガラスつまみとピクセル部屋のスイッチ",
-     "summary": "ライブラリなしで屈折ガラスの WebGL2 スライダー、夜から朝のパーティーへ移ろう 176×50 ドットの部屋、5層構成の 100 BPM Web Audio 演奏を1ページに実装しています。",
-     "tags": [
-      "WebGL",
-      "Web Audio"
-     ]
     }
    }
   },
@@ -6145,14 +5521,6 @@
       "Seedance 2.5",
       "모션 그래픽"
      ]
-    },
-    "ja": {
-     "title": "Seedance 2.5 連携による18秒・正方形モーション映像",
-     "summary": "Fable 5.2 と Seedance 2.5 を組み合わせた制作手順から出力した、1080×1080・18.1秒のデモ映像です。",
-     "tags": [
-      "Seedance 2.5",
-      "モーショングラフィックス"
-     ]
     }
    }
   },
@@ -6208,14 +5576,6 @@
     "ko": {
      "title": "Blender MCP 한 줄 지시로 만든 로우폴리 부유섬",
      "summary": "Blender MCP를 연결해 한 문장 프롬프트만으로 30초 분량의 로우폴리 공중 섬 씬을 제작한 사례입니다.",
-     "tags": [
-      "Blender",
-      "MCP"
-     ]
-    },
-    "ja": {
-     "title": "Blender MCP への1文指示で作るローポリ浮遊島",
-     "summary": "Blender MCP 経由の短い1文だけで、ローポリの浮島シーンを30秒の映像として組み上げた作例です。",
      "tags": [
       "Blender",
       "MCP"
@@ -6279,14 +5639,6 @@
       "Three.js",
       "복셀"
      ]
-    },
-    "ja": {
-     "title": "1888年・建設中のエッフェル塔を描く浮遊ボクセル・パリ",
-     "summary": "`window.renderAt(t)` を公開した決定論的 Three.js 単一 HTML で、セーヌ川やオスマン建築、クレーンの鉄骨吊り上げと火花、数百人のボクセル人物まで精密に描写します。",
-     "tags": [
-      "Three.js",
-      "ボクセル"
-     ]
     }
    }
   },
@@ -6345,14 +5697,6 @@
      "tags": [
       "열린 요청",
       "쇼케이스"
-     ]
-    },
-    "ja": {
-     "title": "投稿埋め込み向けの高インパクトなローンチ展示映像",
-     "summary": "冒頭で素早く引き込みつつモデルの表現幅を示せる、SNS 埋め込み向けの67.5秒デモを自律企画させるおまかせ指示です。",
-     "tags": [
-      "おまかせ指示",
-      "ショーケース"
      ]
     }
    }
@@ -6413,14 +5757,6 @@
       "코드만으로",
       "원샷"
      ]
-    },
-    "ja": {
-     "title": "100%コードのカニ視点・海中シーン（物理課題の検証付き）",
-     "summary": "画像や動画モデルを使わない一発生成コードの海中シーンで、作者は砂を突き抜けるハサミと波の物理挙動を次回修正点として挙げています。",
-     "tags": [
-      "コードのみ",
-      "一発生成"
-     ]
     }
    }
   },
@@ -6479,14 +5815,6 @@
      "tags": [
       "Three.js",
       "게임"
-     ]
-    },
-    "ja": {
-     "title": "ルールと CPU 連携を備えた Three.js 3D バスケットボール",
-     "summary": "ティップオフ・ドリブル・ジャンプシュート・ダンク・ブロック・スティール・パス・ファウルとフリースロー、観客歓声まで実装した Three.js（Blender 併用可）ゲーム指示です。",
-     "tags": [
-      "Three.js",
-      "ゲーム"
      ]
     }
    }
@@ -6547,14 +5875,6 @@
       "애니메이션",
       "스타일 프롬프트"
      ]
-    },
-    "ja": {
-     "title": "再利用できるスタイル指示付きの23秒アニメーション",
-     "summary": "1080p・23.4秒のアニメーション作例で、本編用プロンプトと合わせて同じ画風を再現するスタイル用プロンプトが添えられています。",
-     "tags": [
-      "アニメーション",
-      "スタイル指定"
-     ]
     }
    }
   },
@@ -6613,14 +5933,6 @@
      "tags": [
       "UI 모션",
       "로딩"
-     ]
-    },
-    "ja": {
-     "title": "11秒のカスタム UI ローディングアニメーション",
-     "summary": "シンプルな指示から作成した 11.5秒・1080p のローディング演出デモです。",
-     "tags": [
-      "UI モーション",
-      "ローディング"
      ]
     }
    }
@@ -6681,14 +5993,6 @@
       "Claude Code",
       "UI 복제"
      ]
-    },
-    "ja": {
-     "title": "15秒で X/Twitter 風 UI を組み上げてスクロールするデモ",
-     "summary": "Claude Code で `rebuild <url>` と指示するだけで15秒ほどでローディング・サイドバー・タブ・トレンド・投稿カードを構築し、タイムラインを自動スクロールします。",
-     "tags": [
-      "Claude Code",
-      "UI 再現"
-     ]
     }
    }
   },
@@ -6747,14 +6051,6 @@
      "tags": [
       "원샷",
       "쇼릴"
-     ]
-    },
-    "ja": {
-     "title": "おまかせ一文で一発生成した64秒モーショングラフィックス",
-     "summary": "細かな指定をしない1文のプロンプトから、64秒・1080p のモーショングラフィックスを一発で出力した作例です。",
-     "tags": [
-      "一発生成",
-      "ショーリール"
      ]
     }
    }
@@ -6815,14 +6111,6 @@
       "시스템 프롬프트",
       "서브에이전트"
      ]
-    },
-    "ja": {
-     "title": "抽出したシステムプロンプトを Opus 5.5 に載せた検証",
-     "summary": "Opus 5.5 に `FABLE-5.2.md` を添付し、サブエージェントへの分割・失敗時の別ルート試行・完了前チェックの有無を比較する20秒デモです。",
-     "tags": [
-      "システムプロンプト",
-      "サブエージェント"
-     ]
     }
    }
   },
@@ -6881,14 +6169,6 @@
      "tags": [
       "4K",
       "아웃테이크"
-     ]
-    },
-    "ja": {
-     "title": "本編に収まらなかった 4K モーションテスト未公開集",
-     "summary": "メインのショーケースから外れた追加のテスト映像を13.7秒・3840×2160 でまとめたアウトテイク集です。",
-     "tags": [
-      "4K",
-      "アウトテイク"
      ]
     }
    }
@@ -6949,13 +6229,320 @@
       "유화",
       "타임랩스"
      ]
-    },
-    "ja": {
-     "title": "自作の油絵ツールで一筆ずつ記録する自画像タイムラプス",
-     "summary": "筆致を1ストロークずつ動画記録できる油絵ツールを用意させたうえで、「自分である感覚」を描いて30秒の制作動画にまとめさせた課題です。",
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-35",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-35.mp4"
+    ],
+    "poster": "motion-graphics-35.webp",
+    "width": 1024,
+    "height": 1280
+   },
+   "seconds": 22,
+   "ratio": "4:5",
+   "author": {
+    "name": "0xAlhimik",
+    "url": "https://x.com/0xAlhimik"
+   },
+   "sourceUrl": "https://x.com/0xAlhimik/status/2125598244118106609",
+   "needsReference": false,
+   "preview": "Design the dashboard for [my app] with Fable 5.2. Read the frontend-design skill first and commit to one bold direction. Build with shadcn/ui + Radix on Tailwind, Tremor KPI cards, Recharts for graphs, Sonner for toasts and a ⌘K palette with cmdk. Then run Impeccable critique",
+   "complete": false,
+   "prompt": "Design the dashboard for [my app] with Fable 5.2. Read the frontend-design skill first and commit to one bold direction. Build with shadcn/ui + Radix on Tailwind, Tremor KPI cards, Recharts for graphs, Sonner for toasts and a ⌘K palette with cmdk. Then run Impeccable critique and fix everything it flags before you show me.",
+   "text": {
+    "en": {
+     "title": "Bold React Dashboard Build With Critique Loop",
+     "summary": "Directs a full dashboard build using shadcn/ui, Radix, Tremor, Recharts, cmdk, and a self-critique polish pass.",
      "tags": [
-      "油絵",
-      "タイムラプス"
+      "dashboard-ui",
+      "react-stack",
+      "critique-loop"
+     ]
+    },
+    "zh": {
+     "title": "高辨识度仪表盘开发与审查闭环",
+     "summary": "使用 shadcn/ui、Tremor、Recharts 与 cmdk 构建前端仪表盘，并在交付前执行设计走查修复。",
+     "tags": [
+      "仪表盘UI",
+      "前端栈",
+      "自动审查"
+     ]
+    },
+    "zh-TW": {
+     "title": "高辨識度儀表板開發與審查閉環",
+     "summary": "使用 shadcn/ui、Tremor、Recharts 與 cmdk 建構前端儀表板，並在交付前執行設計審查修復。",
+     "tags": [
+      "儀表板UI",
+      "前端技術棧",
+      "自動審查"
+     ]
+    },
+    "ko": {
+     "title": "대담한 대시보드 및 비평 루프",
+     "summary": "shadcn/ui, Tremor, Recharts, cmdk로 대시보드를 구현하고 자체 디자인 비평으로 결함을 수정하는 프롬프트입니다.",
+     "tags": [
+      "대시보드UI",
+      "리액트스택",
+      "디자인검수"
+     ]
+    }
+   }
+  },
+  {
+   "id": "short-film-13",
+   "category": "short-film",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "short-film-13.mp4"
+    ],
+    "poster": "short-film-13.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 135,
+   "ratio": "16:9",
+   "author": {
+    "name": "fabianstelzer",
+    "url": "https://x.com/fabianstelzer"
+   },
+   "sourceUrl": "https://x.com/fabianstelzer/status/2125461266999476224",
+   "needsReference": false,
+   "preview": "hey Fable, please create a short film about the singularity, fast take off scenario. Do it in MS Paint style, use the Glif MCP for your media needs.",
+   "complete": true,
+   "prompt": "hey Fable, please create a short film about the singularity, fast take off scenario. Do it in MS Paint style, use the Glif MCP for your media needs.",
+   "text": {
+    "en": {
+     "title": "MS Paint Style Singularity Short Film",
+     "summary": "Requests a short animated film depicting a fast-takeoff AI singularity scenario in nostalgic MS Paint aesthetics.",
+     "tags": [
+      "ms-paint",
+      "singularity",
+      "short-film"
+     ]
+    },
+    "zh": {
+     "title": "微软画图风奇点爆发科幻短片",
+     "summary": "以复古 MS Paint 像素画风制作描绘 AI 奇点快速起飞情景的创意短片。",
+     "tags": [
+      "画图风格",
+      "AI奇点",
+      "创意短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "小畫家風格AI奇點爆發科幻短片",
+     "summary": "以復古小畫家塗鴉風格製作描繪 AI 奇點快速起飛情景的創意短片。",
+     "tags": [
+      "小畫家風格",
+      "AI奇點",
+      "創意短片"
+     ]
+    },
+    "ko": {
+     "title": "그림판 스타일 특이점 단편 영화",
+     "summary": "빠른 AI 특이점 도래 시나리오를 고전 MS 그림판 스타일로 연출하는 단편 영상 프롬프트입니다.",
+     "tags": [
+      "그림판스타일",
+      "특이점",
+      "단편영화"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-18",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-18.mp4"
+    ],
+    "poster": "3d-scenes-18.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 39,
+   "ratio": "16:9",
+   "author": {
+    "name": "rewind02",
+    "url": "https://x.com/rewind02"
+   },
+   "sourceUrl": "https://x.com/rewind02/status/2125243173651771643",
+   "needsReference": false,
+   "preview": "turn these osm paths into splines and shape mesh terrain under them",
+   "complete": true,
+   "prompt": "turn these osm paths into splines and shape mesh terrain under them",
+   "text": {
+    "en": {
+     "title": "OSM Paths to Spline Terrain Shaping",
+     "summary": "Converts OpenStreetMap path data into 3D splines and sculpts the underlying mesh terrain automatically.",
+     "tags": [
+      "3d-terrain",
+      "osm-splines",
+      "procedural"
+     ]
+    },
+    "zh": {
+     "title": "OSM 路径转样条线与地形重塑",
+     "summary": "将 OpenStreetMap 路径转换为 3D 样条曲线并自动塑形下方的网格地形。",
+     "tags": [
+      "三维地形",
+      "样条曲线",
+      "程序化建模"
+     ]
+    },
+    "zh-TW": {
+     "title": "OSM 路徑轉樣條線與地形塑形",
+     "summary": "將 OpenStreetMap 路徑轉換為 3D 樣條曲線並自動塑形下方的網格地形。",
+     "tags": [
+      "3D地形",
+      "樣條曲線",
+      "程序化建模"
+     ]
+    },
+    "ko": {
+     "title": "OSM 경로 스플라인 지형 성형",
+     "summary": "OpenStreetMap 경로 데이터를 3D 스플라인으로 바꾸고 아래 메시 지형을 자동으로 다듬습니다.",
+     "tags": [
+      "3D지형",
+      "스플라인",
+      "절차적생성"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-scenes-19",
+   "category": "3d-scenes",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-scenes-19.mp4"
+    ],
+    "poster": "3d-scenes-19.webp",
+    "width": 1080,
+    "height": 1214
+   },
+   "seconds": 30,
+   "ratio": "4:5",
+   "author": {
+    "name": "askKlaus",
+    "url": "https://x.com/askKlaus"
+   },
+   "sourceUrl": "https://x.com/askKlaus/status/2126181134178349400",
+   "needsReference": false,
+   "preview": "Build a single-file HTML page using Three.js: a helicopter flying through a storm at night over the ocean. Rain, lightning, rough waves, searchlight, and a slowly orbiting camera. No external assets, everything in code.",
+   "complete": true,
+   "prompt": "Build a single-file HTML page using Three.js: a helicopter flying through a storm at night over the ocean. Rain, lightning, rough waves, searchlight, and a slowly orbiting camera. No external assets, everything in code.",
+   "text": {
+    "en": {
+     "title": "Single-File Three.js Storm Helicopter Over Ocean",
+     "summary": "Generates a self-contained Three.js HTML scene of a helicopter flying through lightning, rain, and ocean waves.",
+     "tags": [
+      "three-js",
+      "single-file",
+      "ocean-storm"
+     ]
+    },
+    "zh": {
+     "title": "Three.js海上暴雨直升机",
+     "summary": "无需外部素材，用单文件 Three.js 编写直升机在雷雨夜海中穿行与环绕镜头。",
+     "tags": [
+      "Three.js",
+      "单文件HTML",
+      "海洋风暴"
+     ]
+    },
+    "zh-TW": {
+     "title": "Three.js海上暴雨直升機",
+     "summary": "無需外部素材，以單一 HTML 檔案用 Three.js 建構直升機在雷雨夜海中穿行與環繞鏡頭。",
+     "tags": [
+      "Three.js",
+      "單檔HTML",
+      "海洋風暴"
+     ]
+    },
+    "ko": {
+     "title": "Three.js 폭풍 해상 헬기",
+     "summary": "외부 에셋 없이 Three.js 단일 HTML로 폭풍우 치는 밤바다 위 헬기와 궤도 카메라를 구현합니다.",
+     "tags": [
+      "Three.js",
+      "단일HTML",
+      "해상폭풍"
+     ]
+    }
+   }
+  },
+  {
+   "id": "games-16",
+   "category": "games",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "games-16.mp4"
+    ],
+    "poster": "games-16.webp",
+    "width": 1280,
+    "height": 620
+   },
+   "seconds": 65,
+   "ratio": "2:1",
+   "author": {
+    "name": "aijoey",
+    "url": "https://x.com/aijoey"
+   },
+   "sourceUrl": "https://x.com/aijoey/status/2124853490165960815",
+   "needsReference": false,
+   "preview": "build out a realistic gameboy color device with a demo of a gameboy color game on screen",
+   "complete": true,
+   "prompt": "build out a realistic gameboy color device with a demo of a gameboy color game on screen",
+   "text": {
+    "en": {
+     "title": "Playable Game Boy Color Device Demo",
+     "summary": "Creates a realistic interactive Game Boy Color handheld housing with a playable retro game running on screen.",
+     "tags": [
+      "retro-console",
+      "playable-demo",
+      "interactive-ui"
+     ]
+    },
+    "zh": {
+     "title": "拟真 GBC 掌机与可玩演示",
+     "summary": "构建外观拟真的 Game Boy Color 掌机界面，并在屏幕中运行可试玩的复古游戏演示。",
+     "tags": [
+      "复古掌机",
+      "可玩演示",
+      "交互界面"
+     ]
+    },
+    "zh-TW": {
+     "title": "擬真 GBC 掌機與可玩展示",
+     "summary": "建構外觀擬真的 Game Boy Color 掌機介面，並在螢幕中運行可試玩的復古遊戲展示。",
+     "tags": [
+      "復古掌機",
+      "可玩展示",
+      "互動介面"
+     ]
+    },
+    "ko": {
+     "title": "게임보이 컬러 기기 및 데모",
+     "summary": "실제 같은 게임보이 컬러 본체 디자인과 화면 속 플레이 가능한 레트로 게임 데모를 함께 구현합니다.",
+     "tags": [
+      "레트로게임기",
+      "플레이데모",
+      "인터랙티브UI"
      ]
     }
    }
