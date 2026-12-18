@@ -14,7 +14,7 @@
    "games",
    "music"
   ],
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-19",
   "cover": "/imgs/prompts/claude-fable-5-2-video-prompts.jpg"
  },
  "featured": [
@@ -6543,6 +6543,73 @@
       "레트로게임기",
       "플레이데모",
       "인터랙티브UI"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-13",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-13.mp4"
+    ],
+    "poster": "product-launch-13.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 26,
+   "ratio": "16:9",
+   "author": {
+    "name": "RezAIT00",
+    "url": "https://x.com/RezAIT00"
+   },
+   "sourceUrl": "https://x.com/RezAIT00/status/2131490871396663501",
+   "needsReference": false,
+   "preview": "MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4",
+   "complete": true,
+   "prompt": "MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4",
+   "text": {
+    "en": {
+     "title": "Ultra-Realistic FPS Game Trailer Generator",
+     "summary": "Generates a photorealistic first-person shooter prototype and renders a polished MP4 launch trailer showcasing its gameplay.",
+     "tags": [
+      "FPS Game",
+      "Game Trailer",
+      "Ultra Realistic",
+      "MP4"
+     ]
+    },
+    "zh": {
+     "title": "超写实第一人称射击游戏预告片",
+     "summary": "构建超写实画质的第一人称射击游戏原型，并自动渲染输出精美的 MP4 宣传预告视频。",
+     "tags": [
+      "FPS游戏",
+      "游戏预告",
+      "超写实",
+      "视频生成"
+     ]
+    },
+    "zh-TW": {
+     "title": "超寫實第一人稱射擊遊戲預告片",
+     "summary": "打造超寫實畫質的第一人稱射擊遊戲原型，並自動渲染輸出精美的 MP4 宣傳預告影片。",
+     "tags": [
+      "FPS遊戲",
+      "遊戲預告",
+      "超寫實",
+      "影片生成"
+     ]
+    },
+    "ko": {
+     "title": "초현실 FPS 게임 트레일러 제작",
+     "summary": "초현실적인 1인칭 슈팅 게임을 구현하고 완성도 높은 MP4 공식 트레일러 영상까지 자동 렌더링합니다.",
+     "tags": [
+      "FPS 게임",
+      "게임 트레일러",
+      "초현실",
+      "영상 제작"
      ]
     }
    }

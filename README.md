@@ -3,7 +3,7 @@
 <a href="https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-claude-fable-5.2-video-prompts"><img src="assets/banner.jpg" alt="Awesome Claude Fable 5.2 Video Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-96_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-97_cases-111111)](README.md#menu)
 [![Try Claude Fable 5.2 on APIKO](https://img.shields.io/badge/Try_Claude_Fable_5.2-on_APIKO-4F46E5)](https://apiko.app/models/claude-fable-5-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=model_try)
 [![Claude Fable 5.2 API docs](https://img.shields.io/badge/Claude_Fable_5.2-API_docs-111111)](https://apiko.app/docs/api-manual/text-series/claude?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Claude Fable 5.2 video prompts: 96 real prompts with the videos they made, from WebGL sliders and Three.js scenes to Blender anime and LilyPond music.**
+**Claude Fable 5.2 video prompts: 97 real prompts with the videos they made, from WebGL sliders and Three.js scenes to Blender anime and LilyPond music.**
 
 Claude Fable 5.2 video prompts collected from creators in the first days after launch. Every card has the exact prompt the creator posted and the video it produced, so you can copy one and compare. Every result video plays right here on GitHub.
 
@@ -108,7 +108,7 @@ Claude Fable 5.2 writes code, not video files. The code is rendered on your mach
   - [4K outtakes reel from early motion-graphics runs](#motion-graphics-30)
   - [Stroke-by-stroke oil painting self-portrait video](#motion-graphics-31)
   - [Bold React Dashboard Build With Critique Loop](#motion-graphics-35)
-- [🚀 Launch and promo](#product-launch) (12)
+- [🚀 Launch and promo](#product-launch) (13)
   - [A 60-second launch film made with Opus 5.5 subagents](#product-launch-01)
   - ["Make your own launch video. Code only."](#product-launch-02)
   - [A social trailer for a course, built with HyperFrames](#product-launch-03)
@@ -121,6 +121,7 @@ Claude Fable 5.2 writes code, not video files. The code is rendered on your mach
   - ["What if the Moon disappeared?" with Arabic motion type](#product-launch-10)
   - [Turn any image into an interactive pixel-art HTML page](#product-launch-11)
   - [20-second product launch video from a starter prompt](#product-launch-12)
+  - [Ultra-Realistic FPS Game Trailer Generator](#product-launch-13)
 - [🎞️ Short film](#short-film) (13)
   - [A steam locomotive that turns into a robot, as 2D anime](#short-film-01)
   - [A UFO lands at Area 51 and greets humans](#short-film-02)
@@ -942,7 +943,7 @@ Design the dashboard for [my app] with Fable 5.2. Read the frontend-design skill
 <a id="product-launch"></a>
 ## 🚀 Launch and promo
 
-> Launch films and trailers, from a one-line "code only" brief to a project folder the model researches first. · 12 cases
+> Launch films and trailers, from a one-line "code only" brief to a project folder the model researches first. · 13 cases
 
 <a id="product-launch-01"></a>
 ### 32. A 60-second launch film made with Opus 5.5 subagents
@@ -1218,13 +1219,28 @@ Minimal one-line product-launch prompt template producing a 20-second 1080p laun
 > Create a product launch video for
 ```
 
+<a id="product-launch-13"></a>
+### 44. Ultra-Realistic FPS Game Trailer Generator
+
+by [@RezAIT00](https://x.com/RezAIT00) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-13#product-launch-13)** · [Original post](https://x.com/RezAIT00/status/2131490871396663501)
+
+Generates a photorealistic first-person shooter prototype and renders a polished MP4 launch trailer showcasing its gameplay.
+
+<a href="https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-13#product-launch-13"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/product-launch-13.webp" width="560" alt="Ultra-Realistic FPS Game Trailer Generator – Claude Fable 5.2"></a>
+
+**Prompt:**
+
+```text
+MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4
+```
+
 <a id="short-film"></a>
 ## 🎞️ Short film
 
 > Stories told in code: Blender anime, a Three.js UFO, a wildlife hunt and a one-take tour of art history. · 13 cases
 
 <a id="short-film-01"></a>
-### 44. A steam locomotive that turns into a robot, as 2D anime
+### 45. A steam locomotive that turns into a robot, as 2D anime
 
 by [@0kncn](https://x.com/0kncn) · 90s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-01#short-film-01)** · [Original post](https://x.com/0kncn/status/2119901782482543073)
 
@@ -1274,7 +1290,7 @@ Before the final render a script tests every frame on the real meshes: no part o
 ```
 
 <a id="short-film-02"></a>
-### 45. A UFO lands at Area 51 and greets humans
+### 46. A UFO lands at Area 51 and greets humans
 
 by [@danteeonsol](https://x.com/danteeonsol) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-02#short-film-02)** · [Original post](https://x.com/danteeonsol/status/2119887623070077213)
 
@@ -1289,7 +1305,7 @@ make me a 30 second video of a UFO visiting Area 51 and greeting humans, ultra d
 ```
 
 <a id="short-film-03"></a>
-### 46. A little wizard creates and releases Fable 5.2
+### 47. A little wizard creates and releases Fable 5.2
 
 by [@other__reality](https://x.com/other__reality) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-03#short-film-03)** · [Original post](https://x.com/other__reality/status/2119885430627913784)
 
@@ -1304,7 +1320,7 @@ Create an animated video of clawd creating and releasing Claude Fable 5.2
 ```
 
 <a id="short-film-04"></a>
-### 47. A sabertooth cat hunts a bison, code only
+### 48. A sabertooth cat hunts a bison, code only
 
 by [@wshuyi](https://x.com/wshuyi) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-04#short-film-04)** · [Original post](https://x.com/wshuyi/status/2120014892040417720)
 
@@ -1319,7 +1335,7 @@ https://github.com/user-attachments/assets/768c8130-3fc8-40c6-843d-e396e450a89d
 ```
 
 <a id="short-film-05"></a>
-### 48. Human art history in one 60-second continuous shot
+### 49. Human art history in one 60-second continuous shot
 
 by [@akokoi1](https://x.com/akokoi1) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-05#short-film-05)** · [Original post](https://x.com/akokoi1/status/2119986791474491817)
 
@@ -1334,7 +1350,7 @@ https://github.com/user-attachments/assets/3b66ed21-9f83-460b-928e-2120e6aa3d4b
 ```
 
 <a id="short-film-06"></a>
-### 49. "936": a short film that counts the weekends of a life
+### 50. "936": a short film that counts the weekends of a life
 
 by [@thomaszhou_](https://x.com/thomaszhou_) · 102s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-06#short-film-06)** · [Original post](https://x.com/thomaszhou_/status/2120048570443395161)
 
@@ -1349,7 +1365,7 @@ https://github.com/user-attachments/assets/417094f0-456c-4db5-9df9-42f25111e711
 ```
 
 <a id="short-film-07"></a>
-### 50. Animated history of computer graphics
+### 51. Animated history of computer graphics
 
 by [@aollivier82](https://x.com/aollivier82) · 29s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-07#short-film-07)** · [Original post](https://x.com/aollivier82/status/2120260208245043663)
 
@@ -1366,7 +1382,7 @@ I can't wait to see what next year looks like.
 ```
 
 <a id="short-film-08"></a>
-### 51. 50-second AI short film paired with Seedance 2.5
+### 52. 50-second AI short film paired with Seedance 2.5
 
 by [@Viniai_](https://x.com/Viniai_) · 50s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-08#short-film-08)** · [Original post](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -1385,7 +1401,7 @@ Prompt below:
 ```
 
 <a id="short-film-09"></a>
-### 52. Lion clawing out of a carpet: two-model blind test
+### 53. Lion clawing out of a carpet: two-model blind test
 
 by [@kinderlayer](https://x.com/kinderlayer) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-09#short-film-09)** · [Original post](https://x.com/kinderlayer/status/2120112222227648957)
 
@@ -1410,7 +1426,7 @@ Fable or Gemini? drop your pick
 ```
 
 <a id="short-film-10"></a>
-### 53. 4K animated history of writing from one prompt
+### 54. 4K animated history of writing from one prompt
 
 by [@rileybrown](https://x.com/rileybrown) · 96s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-10#short-film-10)** · [Original post](https://x.com/rileybrown/status/2119946022767980985)
 
@@ -1427,7 +1443,7 @@ Full prompt and files below. one prompt.
 ```
 
 <a id="short-film-11"></a>
-### 54. Nine-grid natural-light portrait prompt framework
+### 55. Nine-grid natural-light portrait prompt framework
 
 by [@AYi_AInotes](https://x.com/AYi_AInotes) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-11#short-film-11)** · [Original post](https://x.com/AYi_AInotes/status/2120526727541645709)
 
@@ -1473,7 +1489,7 @@ Fable 5.2总结的AI生图纯欲写真焚诀九式和帮我优化的独家顶级
 ```
 
 <a id="short-film-12"></a>
-### 55. Pixel-art spell swap: blue wizard to fireball lizard man
+### 56. Pixel-art spell swap: blue wizard to fireball lizard man
 
 by [@zer0point_eth](https://x.com/zer0point_eth) · 4s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-12#short-film-12)** · [Original post](https://x.com/zer0point_eth/status/2121941080010592499)
 
@@ -1498,7 +1514,7 @@ The real breakthrough here isn't just generating art. It's giving an LLM a refer
 ```
 
 <a id="short-film-13"></a>
-### 56. MS Paint Style Singularity Short Film
+### 57. MS Paint Style Singularity Short Film
 
 by [@fabianstelzer](https://x.com/fabianstelzer) · 135s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-13#short-film-13)** · [Original post](https://x.com/fabianstelzer/status/2125461266999476224)
 
@@ -1518,7 +1534,7 @@ hey Fable, please create a short film about the singularity, fast take off scena
 > Places, objects and materials built in Blender, Three.js or WebGL: a city tour, a Raspberry Pi and real-time honey. · 14 cases
 
 <a id="3d-scenes-01"></a>
-### 57. An immersive 3D model of ancient Jerusalem in Blender
+### 58. An immersive 3D model of ancient Jerusalem in Blender
 
 by [@kplikethebird](https://x.com/kplikethebird) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-01#3d-scenes-01)** · [Original post](https://x.com/kplikethebird/status/2119900775727902732)
 
@@ -1533,7 +1549,7 @@ Build an immersive, historically accurate 3D model of Jerusalem during the week 
 ```
 
 <a id="3d-scenes-02"></a>
-### 58. A floating voxel Paris of 1888, rendered frame by frame
+### 59. A floating voxel Paris of 1888, rendered frame by frame
 
 by [@RezAIT00](https://x.com/RezAIT00) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-02#3d-scenes-02)** · [Original post](https://x.com/RezAIT00/status/2119894257519767656)
 
@@ -1550,7 +1566,7 @@ Full credits go to @semichenkko for this prompt
 ```
 
 <a id="3d-scenes-03"></a>
-### 59. Photorealistic honey, simulated in WebGL
+### 60. Photorealistic honey, simulated in WebGL
 
 by [@deedydas](https://x.com/deedydas) · 51s · 21:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-03#3d-scenes-03)** · [Original post](https://x.com/deedydas/status/2119930300990177509)
 
@@ -1565,7 +1581,7 @@ Can you write the most intricate photorealistic simulation of honey in WebGL in 
 ```
 
 <a id="3d-scenes-04"></a>
-### 60. A Raspberry Pi 5 that takes itself apart
+### 61. A Raspberry Pi 5 that takes itself apart
 
 by [@sparklabhq](https://x.com/sparklabhq) · 6s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-04#3d-scenes-04)** · [Original post](https://x.com/sparklabhq/status/2119917375080521921)
 
@@ -1580,7 +1596,7 @@ animate a raspberry pi 5
 ```
 
 <a id="3d-scenes-05"></a>
-### 61. Papertrails: an endless pop-up papercraft world
+### 62. Papertrails: an endless pop-up papercraft world
 
 by [@xikhar](https://x.com/xikhar) · 55s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-05#3d-scenes-05)** · [Original post](https://x.com/xikhar/status/2122682962647122403)
 
@@ -1599,7 +1615,7 @@ Full prompt and workflow steps below.
 ```
 
 <a id="3d-scenes-06"></a>
-### 62. Detailed 3D house built from a single prompt
+### 63. Detailed 3D house built from a single prompt
 
 by [@calebfahlgren](https://x.com/calebfahlgren) · 44s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-06#3d-scenes-06)** · [Original post](https://x.com/calebfahlgren/status/2120680918914601165)
 
@@ -1618,7 +1634,7 @@ the prompt was surprisingly simple:
 ```
 
 <a id="3d-scenes-07"></a>
-### 63. Six procedural Three.js worlds with zero external assets
+### 64. Six procedural Three.js worlds with zero external assets
 
 by [@ky__zo](https://x.com/ky__zo) · 28s · 2:1 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-07#3d-scenes-07)** · [Original post](https://x.com/ky__zo/status/2122274109795054036)
 
@@ -1643,7 +1659,7 @@ github + prompts below, bookmark it ⬇️
 ```
 
 <a id="3d-scenes-08"></a>
-### 64. Interactive 3D replica of the Grok Bot Sphere ad
+### 65. Interactive 3D replica of the Grok Bot Sphere ad
 
 by [@JackyZhong0124](https://x.com/JackyZhong0124) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-08#3d-scenes-08)** · [Original post](https://x.com/JackyZhong0124/status/2122805963115958470)
 
@@ -1662,7 +1678,7 @@ if this is not AGI I don't know what is 🤯🤯
 ```
 
 <a id="3d-scenes-09"></a>
-### 65. 3D rocket launch site in HTML: GLM-5.4 visual benchmark
+### 66. 3D rocket launch site in HTML: GLM-5.4 visual benchmark
 
 by [@heRiverYY](https://x.com/heRiverYY) · 77s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-09#3d-scenes-09)** · [Original post](https://x.com/heRiverYY/status/2125114693505400843)
 
@@ -1689,7 +1705,7 @@ Chinese Three.js single-HTML rocket launch scene testing GLM-5.4 over a 3h 12m r
 ```
 
 <a id="3d-scenes-13"></a>
-### 66. Nuketown-style two-story house for Three.js FPS
+### 67. Nuketown-style two-story house for Three.js FPS
 
 by [@calebfahlgren](https://x.com/calebfahlgren) · 44s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-13#3d-scenes-13)** · [Original post](https://x.com/calebfahlgren/status/2120680922336862315)
 
@@ -1706,7 +1722,7 @@ use hf jobs for gpu for rendering
 ```
 
 <a id="3d-scenes-14"></a>
-### 67. Ancient forest village rendered in Blender Cycles (4K)
+### 68. Ancient forest village rendered in Blender Cycles (4K)
 
 by [@0xKenny1st](https://x.com/0xKenny1st) · 21s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-14#3d-scenes-14)** · [Original post](https://x.com/0xKenny1st/status/2125338221378773417)
 
@@ -1737,7 +1753,7 @@ Claude does not just make videos now. It builds whole worlds.
 ```
 
 <a id="3d-scenes-15"></a>
-### 68. Low-poly floating island via Blender MCP
+### 69. Low-poly floating island via Blender MCP
 
 by [@rewind02](https://x.com/rewind02) · 30s · 2:1 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-15#3d-scenes-15)** · [Original post](https://x.com/rewind02/status/2120498751773057186)
 
@@ -1752,7 +1768,7 @@ create a low poly floating island scene in blender using blender mcp
 ```
 
 <a id="3d-scenes-18"></a>
-### 69. OSM Paths to Spline Terrain Shaping
+### 70. OSM Paths to Spline Terrain Shaping
 
 by [@rewind02](https://x.com/rewind02) · 39s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-18#3d-scenes-18)** · [Original post](https://x.com/rewind02/status/2125243173651771643)
 
@@ -1767,7 +1783,7 @@ turn these osm paths into splines and shape mesh terrain under them
 ```
 
 <a id="3d-scenes-19"></a>
-### 70. Single-File Three.js Storm Helicopter Over Ocean
+### 71. Single-File Three.js Storm Helicopter Over Ocean
 
 by [@askKlaus](https://x.com/askKlaus) · 30s · 4:5 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-19#3d-scenes-19)** · [Original post](https://x.com/askKlaus/status/2126181134178349400)
 
@@ -1787,7 +1803,7 @@ Build a single-file HTML page using Three.js: a helicopter flying through a stor
 > Playable Three.js games from one prompt, recorded while someone plays. · 12 cases
 
 <a id="games-01"></a>
-### 71. A one-shot 3D basketball game in Three.js
+### 72. A one-shot 3D basketball game in Three.js
 
 by [@joshvlc](https://x.com/joshvlc) · 19s · 21:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-01#games-01)** · [Original post](https://x.com/joshvlc/status/2119894656221958575)
 
@@ -1810,7 +1826,7 @@ Note: include sound effects and crowd cheering! You can use Blender (installed o
 ```
 
 <a id="games-02"></a>
-### 72. An open-world crime game in an 80s Miami-style city
+### 73. An open-world crime game in an 80s Miami-style city
 
 by [@ericmaskfr](https://x.com/ericmaskfr) · 135s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-02#games-02)** · [Original post](https://x.com/ericmaskfr/status/2119910195325481026)
 
@@ -1825,7 +1841,7 @@ you're a senior game dev. build a third-person open-world crime game in a sunny 
 ```
 
 <a id="games-03"></a>
-### 73. Browser Dark Souls-style 3D game in three days
+### 74. Browser Dark Souls-style 3D game in three days
 
 by [@MengTo](https://x.com/MengTo) · 99s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-03#games-03)** · [Original post](https://x.com/MengTo/status/2121896633848017145)
 
@@ -1846,7 +1862,7 @@ Full workflow and prompts below (1/10)
 ```
 
 <a id="games-05"></a>
-### 74. Procedural tropical-island FPS in raw WebGPU
+### 75. Procedural tropical-island FPS in raw WebGPU
 
 by [@imantiai](https://x.com/imantiai) · 31s · 3:2 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-05#games-05)** · [Original post](https://x.com/imantiai/status/2119979537320534135)
 
@@ -1875,7 +1891,7 @@ Traditional AAA game studios are officially cooked
 ```
 
 <a id="games-06"></a>
-### 75. Beat-synced anime opening with animated pixel-art sprites
+### 76. Beat-synced anime opening with animated pixel-art sprites
 
 by [@aimikoda](https://x.com/aimikoda) · 40s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-06#games-06)** · [Original post](https://x.com/aimikoda/status/2121362621274177726)
 
@@ -1905,7 +1921,7 @@ Suno Style: J-pop idol rock, polished modern anime production with crisp, vibran
 ```
 
 <a id="games-07"></a>
-### 76. Auto-rigged 3D blocky dragon with PBR textures and fire
+### 77. Auto-rigged 3D blocky dragon with PBR textures and fire
 
 by [@zer0point_eth](https://x.com/zer0point_eth) · 65s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-07#games-07)** · [Original post](https://x.com/zer0point_eth/status/2125190307129983265)
 
@@ -1930,7 +1946,7 @@ Fully rigged 3D assets. Zero manual modeling
 ```
 
 <a id="games-08"></a>
-### 77. Using /advisor mode to cut 3D game build cost in half
+### 78. Using /advisor mode to cut 3D game build cost in half
 
 by [@0xShoopy](https://x.com/0xShoopy) · 22s · 4:5 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-08#games-08)** · [Original post](https://x.com/0xShoopy/status/2122695064304435566)
 
@@ -1962,7 +1978,7 @@ full prompt in the reply + 15 more ways to cut your Claude bill in the article b
 ```
 
 <a id="games-09"></a>
-### 78. Horse galloping through water: 4-model physics comparison
+### 79. Horse galloping through water: 4-model physics comparison
 
 by [@SamgreyAi](https://x.com/SamgreyAi) · 12s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-09#games-09)** · [Original post](https://x.com/SamgreyAi/status/2122440859891409372)
 
@@ -2005,7 +2021,7 @@ Which horse would you pick?
 ```
 
 <a id="games-10"></a>
-### 79. Rapid 3D scene prototyping in raw WebGL and GLSL
+### 80. Rapid 3D scene prototyping in raw WebGL and GLSL
 
 by [@kloss_xyz](https://x.com/kloss_xyz) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-10#games-10)** · [Original post](https://x.com/kloss_xyz/status/2124646782433124652)
 
@@ -2030,7 +2046,7 @@ My 3 prompts for these are below.
 ```
 
 <a id="games-13"></a>
-### 80. 1888 voxel Paris with Eiffel Tower under construction
+### 81. 1888 voxel Paris with Eiffel Tower under construction
 
 by [@RezAIT00](https://x.com/RezAIT00) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-13#games-13)** · [Original post](https://x.com/RezAIT00/status/2119898136894156960)
 
@@ -2047,7 +2063,7 @@ Full credits go to @semichenkko for this prompt
 ```
 
 <a id="games-14"></a>
-### 81. Full-rules 3D basketball game in Three.js
+### 82. Full-rules 3D basketball game in Three.js
 
 by [@joshvlc](https://x.com/joshvlc) · 19s · 21:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-14#games-14)** · [Original post](https://x.com/joshvlc/status/2119894940595695756)
 
@@ -2070,7 +2086,7 @@ Note: include sound effects and crowd cheering! You can use Blender (installed o
 ```
 
 <a id="games-16"></a>
-### 82. Playable Game Boy Color Device Demo
+### 83. Playable Game Boy Color Device Demo
 
 by [@aijoey](https://x.com/aijoey) · 65s · 2:1 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-16#games-16)** · [Original post](https://x.com/aijoey/status/2124853490165960815)
 
@@ -2090,7 +2106,7 @@ build out a realistic gameboy color device with a demo of a gameboy color game o
 > Scores written in LilyPond and lyric or shader films with music made in code. · 14 cases
 
 <a id="music-01"></a>
-### 83. A Bach-style chorale in G minor, written in LilyPond
+### 84. A Bach-style chorale in G minor, written in LilyPond
 
 by [@aug5thmusic](https://x.com/aug5thmusic) · 45s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-01#music-01)** · [Original post](https://x.com/aug5thmusic/status/2119879319426404780)
 
@@ -2105,7 +2121,7 @@ Prompt: “In LilyPond (version 2.24), write a 4-part chorale in the style of Ba
 ```
 
 <a id="music-02"></a>
-### 84. A Japanese lyric motion video from a song and its lyrics
+### 85. A Japanese lyric motion video from a song and its lyrics
 
 by [@takamasa045](https://x.com/takamasa045) · 53s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-02#music-02)** · [Original post](https://x.com/takamasa045/status/2120014216753262816)
 
@@ -2120,7 +2136,7 @@ https://github.com/user-attachments/assets/b6b6ebd6-6efd-42a5-82b4-d3d415c69ccc
 ```
 
 <a id="music-03"></a>
-### 85. From a point to a world: a shader film with a coded song
+### 86. From a point to a world: a shader film with a coded song
 
 by [@tankazunori0914](https://x.com/tankazunori0914) · 64s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-03#music-03)** · [Original post](https://x.com/tankazunori0914/status/2120012834461646927)
 
@@ -2136,7 +2152,7 @@ Fable 5.2の実力を見せつける動画を作成して。
 ```
 
 <a id="music-04"></a>
-### 86. A complete organ fugue in the style of Bach, in LilyPond
+### 87. A complete organ fugue in the style of Bach, in LilyPond
 
 by [@aug5thmusic](https://x.com/aug5thmusic) · 125s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-04#music-04)** · [Original post](https://x.com/aug5thmusic/status/2119907891419480107)
 
@@ -2151,7 +2167,7 @@ In LilyPond (version 2.24), write a complete fugue for organ in the style of Bac
 ```
 
 <a id="music-05"></a>
-### 87. Frame-by-frame reference video reverse engineering
+### 88. Frame-by-frame reference video reverse engineering
 
 by [@simonecanciello](https://x.com/simonecanciello) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-05#music-05)** · [Original post](https://x.com/simonecanciello/status/2122063438222663798)
 
@@ -2195,7 +2211,7 @@ use this method with caution.
 ```
 
 <a id="music-06"></a>
-### 88. Modular Bugatti Tourbillon assembly showcase in Blender
+### 89. Modular Bugatti Tourbillon assembly showcase in Blender
 
 by [@xikhar](https://x.com/xikhar) · 34s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-06#music-06)** · [Original post](https://x.com/xikhar/status/2119966147328299284)
 
@@ -2211,7 +2227,7 @@ Use subagents and critics to build and verify each part. Make sure it looks incr
 ```
 
 <a id="music-07"></a>
-### 89. Two-minute 8-world Three.js animated film with coded audio
+### 90. Two-minute 8-world Three.js animated film with coded audio
 
 by [@0xMovez](https://x.com/0xMovez) · 102s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-07#music-07)** · [Original post](https://x.com/0xMovez/status/2121001440470577157)
 
@@ -2239,7 +2255,7 @@ then, read the full guide on motion design with Fable 5.2
 ```
 
 <a id="music-08"></a>
-### 90. Multi-agent director pipeline for rough-cut editing
+### 91. Multi-agent director pipeline for rough-cut editing
 
 by [@Damir_Akaza](https://x.com/Damir_Akaza) · 17s · 3:4 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-08#music-08)** · [Original post](https://x.com/Damir_Akaza/status/2122418093049643146)
 
@@ -2268,7 +2284,7 @@ How to make Fable the brain of your agent team, step by step, is in the article 
 ```
 
 <a id="music-09"></a>
-### 91. 90-second animated short built across 9 open-source repos
+### 92. 90-second animated short built across 9 open-source repos
 
 by [@mika_systems](https://x.com/mika_systems) · 27s · 4:5 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-09#music-09)** · [Original post](https://x.com/mika_systems/status/2122073554946564514)
 
@@ -2331,7 +2347,7 @@ see the whole set at work below ↓
 ```
 
 <a id="music-10"></a>
-### 92. 60-second Roblox-style story reels via Three.js and FFmpeg
+### 93. 60-second Roblox-style story reels via Three.js and FFmpeg
 
 by [@sleepclip](https://x.com/sleepclip) · 132s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-10#music-10)** · [Original post](https://x.com/sleepclip/status/2120874727073861857)
 
@@ -2396,7 +2412,7 @@ if a 13 year old can do it, you can too
 ```
 
 <a id="music-12"></a>
-### 93. 60-second storm film in 368 lines of HTML
+### 94. 60-second storm film in 368 lines of HTML
 
 by [@cyrilXBT](https://x.com/cyrilXBT) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-12#music-12)** · [Original post](https://x.com/cyrilXBT/status/2121800440639811713)
 
@@ -2431,7 +2447,7 @@ full code below
 ```
 
 <a id="music-13"></a>
-### 94. Bach-style 4-part chorale in G minor via LilyPond
+### 95. Bach-style 4-part chorale in G minor via LilyPond
 
 by [@aug5thmusic](https://x.com/aug5thmusic) · 45s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-13#music-13)** · [Original post](https://x.com/aug5thmusic/status/2119879973318414392)
 
@@ -2446,7 +2462,7 @@ In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 tim
 ```
 
 <a id="music-14"></a>
-### 95. Daybreak Switch: WebGL2 glass knob and pixel-art room
+### 96. Daybreak Switch: WebGL2 glass knob and pixel-art room
 
 by [@vib3coded](https://x.com/vib3coded) · 13s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-14#music-14)** · [Original post](https://x.com/vib3coded/status/2119877121732419838)
 
@@ -2524,7 +2540,7 @@ SOUND — all synthesised live with Web Audio, original music
 ```
 
 <a id="music-15"></a>
-### 96. Open brief for a fast-hook, embeddable launch showcase
+### 97. Open brief for a fast-hook, embeddable launch showcase
 
 by [@ici_dab](https://x.com/ici_dab) · 68s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-15#music-15)** · [Original post](https://x.com/ici_dab/status/2119902189271605579)
 
@@ -2610,6 +2626,7 @@ Anthropic suggests starting with Opus 5.5 and moving to Fable 5.2 for harder, lo
 
 **More prompt collections**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)

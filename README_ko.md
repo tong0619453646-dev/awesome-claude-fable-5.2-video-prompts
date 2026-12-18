@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-claude-fable-5.2-video-prompts"><img src="assets/banner.jpg" alt="Awesome Claude Fable 5.2 영상 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-96_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-97_cases-111111)](README_ko.md#menu)
 [![Try Claude Fable 5.2 on APIKO](https://img.shields.io/badge/Try_Claude_Fable_5.2-on_APIKO-4F46E5)](https://apiko.app/ko/models/claude-fable-5-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=model_try)
 [![Claude Fable 5.2 API docs](https://img.shields.io/badge/Claude_Fable_5.2-API_docs-111111)](https://apiko.app/docs/api-manual/text-series/claude?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**Claude Fable 5.2 영상 프롬프트: 실제 프롬프트 96개와 그 결과 영상. WebGL 슬라이더, Three.js 장면부터 Blender 애니메이션, LilyPond 음악까지.**
+**Claude Fable 5.2 영상 프롬프트: 실제 프롬프트 97개와 그 결과 영상. WebGL 슬라이더, Three.js 장면부터 Blender 애니메이션, LilyPond 음악까지.**
 
 Claude Fable 5.2 영상 프롬프트를 출시 직후 크리에이터들이 공개한 작품에서 모았습니다. 카드마다 작성자의 원문 프롬프트와 그 결과 영상이 있어 그대로 복사해 비교할 수 있습니다. 결과 영상은 모두 GitHub에서 바로 재생됩니다.
 
@@ -108,7 +108,7 @@ Claude Fable 5.2는 영상 파일이 아니라 코드를 씁니다. 코드를 �
   - [본편에서 빠진 모션 그래픽 4K 아웃테이크 모음](#motion-graphics-30)
   - [직접 만든 유화 도구로 한 획씩 기록한 자화상 타임랩스](#motion-graphics-31)
   - [대담한 대시보드 및 비평 루프](#motion-graphics-35)
-- [🚀 출시와 홍보](#product-launch) (12)
+- [🚀 출시와 홍보](#product-launch) (13)
   - [Opus 5.5 서브에이전트로 만든 60초 출시 영상](#product-launch-01)
   - ["네 출시 영상을 직접 만들어. 코드만으로."](#product-launch-02)
   - [HyperFrames로 만든 강의 소셜 트레일러](#product-launch-03)
@@ -121,6 +121,7 @@ Claude Fable 5.2는 영상 파일이 아니라 코드를 씁니다. 코드를 �
   - ["달이 사라진다면?" 코드로 만든 아랍어 모션 인포그래픽](#product-launch-10)
   - [이미지를 움직이는 픽셀 아트 HTML 페이지로 변환](#product-launch-11)
   - [단순 시작 프롬프트로 만든 20초 제품 출시 영상](#product-launch-12)
+  - [초현실 FPS 게임 트레일러 제작](#product-launch-13)
 - [🎞️ 단편 영상](#short-film) (13)
   - [로봇으로 변신하는 증기기관차 2D 애니메이션](#short-film-01)
   - [51구역에 내려와 사람들에게 인사하는 UFO](#short-film-02)
@@ -942,7 +943,7 @@ Design the dashboard for [my app] with Fable 5.2. Read the frontend-design skill
 <a id="product-launch"></a>
 ## 🚀 출시와 홍보
 
-> "코드만으로"라는 한 줄부터 프로젝트 폴더를 먼저 조사하게 하는 방식까지, 출시 영상과 트레일러입니다. · 12개
+> "코드만으로"라는 한 줄부터 프로젝트 폴더를 먼저 조사하게 하는 방식까지, 출시 영상과 트레일러입니다. · 13개
 
 <a id="product-launch-01"></a>
 ### 32. Opus 5.5 서브에이전트로 만든 60초 출시 영상
@@ -1218,13 +1219,28 @@ Use HTML, CSS and JavaScript. Make everything functional in a single self-contai
 > Create a product launch video for
 ```
 
+<a id="product-launch-13"></a>
+### 44. 초현실 FPS 게임 트레일러 제작
+
+작성자 [@RezAIT00](https://x.com/RezAIT00) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-13#product-launch-13)** · [원본 게시물](https://x.com/RezAIT00/status/2131490871396663501)
+
+초현실적인 1인칭 슈팅 게임을 구현하고 완성도 높은 MP4 공식 트레일러 영상까지 자동 렌더링합니다.
+
+<a href="https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=product-launch-13#product-launch-13"><img src="https://media.apiko.app/prompts/claude-fable-5-2-video-prompts/product-launch-13.webp" width="560" alt="초현실 FPS 게임 트레일러 제작 – Claude Fable 5.2"></a>
+
+**프롬프트:**
+
+```text
+MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4
+```
+
 <a id="short-film"></a>
 ## 🎞️ 단편 영상
 
 > Blender 애니메이션, Three.js UFO, 동물 사냥, 원테이크로 훑는 인류 미술사처럼 코드로 만든 이야기입니다. · 13개
 
 <a id="short-film-01"></a>
-### 44. 로봇으로 변신하는 증기기관차 2D 애니메이션
+### 45. 로봇으로 변신하는 증기기관차 2D 애니메이션
 
 작성자 [@0kncn](https://x.com/0kncn) · 90초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-01#short-film-01)** · [원본 게시물](https://x.com/0kncn/status/2119901782482543073)
 
@@ -1274,7 +1290,7 @@ Before the final render a script tests every frame on the real meshes: no part o
 ```
 
 <a id="short-film-02"></a>
-### 45. 51구역에 내려와 사람들에게 인사하는 UFO
+### 46. 51구역에 내려와 사람들에게 인사하는 UFO
 
 작성자 [@danteeonsol](https://x.com/danteeonsol) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-02#short-film-02)** · [원본 게시물](https://x.com/danteeonsol/status/2119887623070077213)
 
@@ -1289,7 +1305,7 @@ make me a 30 second video of a UFO visiting Area 51 and greeting humans, ultra d
 ```
 
 <a id="short-film-03"></a>
-### 46. Fable 5.2를 만들어 공개하는 작은 마법사
+### 47. Fable 5.2를 만들어 공개하는 작은 마법사
 
 작성자 [@other__reality](https://x.com/other__reality) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-03#short-film-03)** · [원본 게시물](https://x.com/other__reality/status/2119885430627913784)
 
@@ -1304,7 +1320,7 @@ Create an animated video of clawd creating and releasing Claude Fable 5.2
 ```
 
 <a id="short-film-04"></a>
-### 47. 코드만으로 만든 검치호랑이의 사냥
+### 48. 코드만으로 만든 검치호랑이의 사냥
 
 작성자 [@wshuyi](https://x.com/wshuyi) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-04#short-film-04)** · [원본 게시물](https://x.com/wshuyi/status/2120014892040417720)
 
@@ -1319,7 +1335,7 @@ https://github.com/user-attachments/assets/768c8130-3fc8-40c6-843d-e396e450a89d
 ```
 
 <a id="short-film-05"></a>
-### 48. 원테이크 60초로 훑는 인류 미술사
+### 49. 원테이크 60초로 훑는 인류 미술사
 
 작성자 [@akokoi1](https://x.com/akokoi1) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-05#short-film-05)** · [원본 게시물](https://x.com/akokoi1/status/2119986791474491817)
 
@@ -1334,7 +1350,7 @@ https://github.com/user-attachments/assets/3b66ed21-9f83-460b-928e-2120e6aa3d4b
 ```
 
 <a id="short-film-06"></a>
-### 49. "936": 인생을 주말로 세어 보는 단편
+### 50. "936": 인생을 주말로 세어 보는 단편
 
 작성자 [@thomaszhou_](https://x.com/thomaszhou_) · 102초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-06#short-film-06)** · [원본 게시물](https://x.com/thomaszhou_/status/2120048570443395161)
 
@@ -1349,7 +1365,7 @@ https://github.com/user-attachments/assets/417094f0-456c-4db5-9df9-42f25111e711
 ```
 
 <a id="short-film-07"></a>
-### 50. 컴퓨터 그래픽의 역사를 담은 애니메이션
+### 51. 컴퓨터 그래픽의 역사를 담은 애니메이션
 
 작성자 [@aollivier82](https://x.com/aollivier82) · 29초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-07#short-film-07)** · [원본 게시물](https://x.com/aollivier82/status/2120260208245043663)
 
@@ -1366,7 +1382,7 @@ I can't wait to see what next year looks like.
 ```
 
 <a id="short-film-08"></a>
-### 51. Seedance 2.5와 결합해 만든 50초 단편 영상
+### 52. Seedance 2.5와 결합해 만든 50초 단편 영상
 
 작성자 [@Viniai_](https://x.com/Viniai_) · 50초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-08#short-film-08)** · [원본 게시물](https://x.com/Viniai_/status/2122916879824306422)
 
@@ -1385,7 +1401,7 @@ Prompt below:
 ```
 
 <a id="short-film-09"></a>
-### 52. 카펫을 찢고 나오는 사자: 두 모델 블라인드 비교
+### 53. 카펫을 찢고 나오는 사자: 두 모델 블라인드 비교
 
 작성자 [@kinderlayer](https://x.com/kinderlayer) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-09#short-film-09)** · [원본 게시물](https://x.com/kinderlayer/status/2120112222227648957)
 
@@ -1410,7 +1426,7 @@ Fable or Gemini? drop your pick
 ```
 
 <a id="short-film-10"></a>
-### 53. 프롬프트 하나로 만든 4K 문자 역사의 애니메이션
+### 54. 프롬프트 하나로 만든 4K 문자 역사의 애니메이션
 
 작성자 [@rileybrown](https://x.com/rileybrown) · 96초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-10#short-film-10)** · [원본 게시물](https://x.com/rileybrown/status/2119946022767980985)
 
@@ -1427,7 +1443,7 @@ Full prompt and files below. one prompt.
 ```
 
 <a id="short-film-11"></a>
-### 54. 8단계 인물 사진 프롬프트 프레임워크와 9분할 화보
+### 55. 8단계 인물 사진 프롬프트 프레임워크와 9분할 화보
 
 작성자 [@AYi_AInotes](https://x.com/AYi_AInotes) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-11#short-film-11)** · [원본 게시물](https://x.com/AYi_AInotes/status/2120526727541645709)
 
@@ -1473,7 +1489,7 @@ Fable 5.2总结的AI生图纯欲写真焚诀九式和帮我优化的独家顶级
 ```
 
 <a id="short-film-12"></a>
-### 55. 픽셀 아트 마법사 캐릭터·스펠 동시 교체 테스트
+### 56. 픽셀 아트 마법사 캐릭터·스펠 동시 교체 테스트
 
 작성자 [@zer0point_eth](https://x.com/zer0point_eth) · 4초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-12#short-film-12)** · [원본 게시물](https://x.com/zer0point_eth/status/2121941080010592499)
 
@@ -1498,7 +1514,7 @@ The real breakthrough here isn't just generating art. It's giving an LLM a refer
 ```
 
 <a id="short-film-13"></a>
-### 56. 그림판 스타일 특이점 단편 영화
+### 57. 그림판 스타일 특이점 단편 영화
 
 작성자 [@fabianstelzer](https://x.com/fabianstelzer) · 135초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=short-film-13#short-film-13)** · [원본 게시물](https://x.com/fabianstelzer/status/2125461266999476224)
 
@@ -1518,7 +1534,7 @@ hey Fable, please create a short film about the singularity, fast take off scena
 > Blender, Three.js, WebGL로 만든 장소·사물·재질입니다. 도시 투어, 라즈베리 파이, 실시간 꿀 시뮬레이션이 있습니다. · 14개
 
 <a id="3d-scenes-01"></a>
-### 57. Blender로 만든 고대 예루살렘 몰입형 3D 모델
+### 58. Blender로 만든 고대 예루살렘 몰입형 3D 모델
 
 작성자 [@kplikethebird](https://x.com/kplikethebird) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-01#3d-scenes-01)** · [원본 게시물](https://x.com/kplikethebird/status/2119900775727902732)
 
@@ -1533,7 +1549,7 @@ Build an immersive, historically accurate 3D model of Jerusalem during the week 
 ```
 
 <a id="3d-scenes-02"></a>
-### 58. 프레임 단위로 렌더링한 1888년 부유 복셀 파리
+### 59. 프레임 단위로 렌더링한 1888년 부유 복셀 파리
 
 작성자 [@RezAIT00](https://x.com/RezAIT00) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-02#3d-scenes-02)** · [원본 게시물](https://x.com/RezAIT00/status/2119894257519767656)
 
@@ -1550,7 +1566,7 @@ Full credits go to @semichenkko for this prompt
 ```
 
 <a id="3d-scenes-03"></a>
-### 59. WebGL로 시뮬레이션한 사실적인 꿀
+### 60. WebGL로 시뮬레이션한 사실적인 꿀
 
 작성자 [@deedydas](https://x.com/deedydas) · 51초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-03#3d-scenes-03)** · [원본 게시물](https://x.com/deedydas/status/2119930300990177509)
 
@@ -1565,7 +1581,7 @@ Can you write the most intricate photorealistic simulation of honey in WebGL in 
 ```
 
 <a id="3d-scenes-04"></a>
-### 60. 분해됐다 다시 조립되는 라즈베리 파이 5
+### 61. 분해됐다 다시 조립되는 라즈베리 파이 5
 
 작성자 [@sparklabhq](https://x.com/sparklabhq) · 6초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-04#3d-scenes-04)** · [원본 게시물](https://x.com/sparklabhq/status/2119917375080521921)
 
@@ -1580,7 +1596,7 @@ animate a raspberry pi 5
 ```
 
 <a id="3d-scenes-05"></a>
-### 61. Papertrails: 끝없이 펼쳐지는 팝업 종이공예 월드
+### 62. Papertrails: 끝없이 펼쳐지는 팝업 종이공예 월드
 
 작성자 [@xikhar](https://x.com/xikhar) · 55초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-05#3d-scenes-05)** · [원본 게시물](https://x.com/xikhar/status/2122682962647122403)
 
@@ -1599,7 +1615,7 @@ Full prompt and workflow steps below.
 ```
 
 <a id="3d-scenes-06"></a>
-### 62. 단일 프롬프트로 몇 시간에 걸쳐 만든 3D 주택
+### 63. 단일 프롬프트로 몇 시간에 걸쳐 만든 3D 주택
 
 작성자 [@calebfahlgren](https://x.com/calebfahlgren) · 44초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-06#3d-scenes-06)** · [원본 게시물](https://x.com/calebfahlgren/status/2120680918914601165)
 
@@ -1618,7 +1634,7 @@ the prompt was surprisingly simple:
 ```
 
 <a id="3d-scenes-07"></a>
-### 63. 외부 에셋 없이 코드로만 만든 6개 Three.js 3D 월드
+### 64. 외부 에셋 없이 코드로만 만든 6개 Three.js 3D 월드
 
 작성자 [@ky__zo](https://x.com/ky__zo) · 28초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-07#3d-scenes-07)** · [원본 게시물](https://x.com/ky__zo/status/2122274109795054036)
 
@@ -1643,7 +1659,7 @@ github + prompts below, bookmark it ⬇️
 ```
 
 <a id="3d-scenes-08"></a>
-### 64. Sphere 광고 'Grok Bot'의 인터랙티브 3D 프레임 복제
+### 65. Sphere 광고 'Grok Bot'의 인터랙티브 3D 프레임 복제
 
 작성자 [@JackyZhong0124](https://x.com/JackyZhong0124) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-08#3d-scenes-08)** · [원본 게시물](https://x.com/JackyZhong0124/status/2122805963115958470)
 
@@ -1662,7 +1678,7 @@ if this is not AGI I don't know what is 🤯🤯
 ```
 
 <a id="3d-scenes-09"></a>
-### 65. HTML 기반 3D 로켓 발사장: GLM-5.4 시각 완성도 비교
+### 66. HTML 기반 3D 로켓 발사장: GLM-5.4 시각 완성도 비교
 
 작성자 [@heRiverYY](https://x.com/heRiverYY) · 77초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-09#3d-scenes-09)** · [원본 게시물](https://x.com/heRiverYY/status/2125114693505400843)
 
@@ -1689,7 +1705,7 @@ Three.js HTML 페이지로 지상 기지 로켓 발사 장면을 구현하며 GL
 ```
 
 <a id="3d-scenes-13"></a>
-### 66. Three.js FPS용 누크타운풍 2층 주택 3D 빌드
+### 67. Three.js FPS용 누크타운풍 2층 주택 3D 빌드
 
 작성자 [@calebfahlgren](https://x.com/calebfahlgren) · 44초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-13#3d-scenes-13)** · [원본 게시물](https://x.com/calebfahlgren/status/2120680922336862315)
 
@@ -1706,7 +1722,7 @@ use hf jobs for gpu for rendering
 ```
 
 <a id="3d-scenes-14"></a>
-### 67. Blender Cycles 4K 항공 원테이크: 숲속 고대 마을
+### 68. Blender Cycles 4K 항공 원테이크: 숲속 고대 마을
 
 작성자 [@0xKenny1st](https://x.com/0xKenny1st) · 21초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-14#3d-scenes-14)** · [원본 게시물](https://x.com/0xKenny1st/status/2125338221378773417)
 
@@ -1737,7 +1753,7 @@ Claude does not just make videos now. It builds whole worlds.
 ```
 
 <a id="3d-scenes-15"></a>
-### 68. Blender MCP 한 줄 지시로 만든 로우폴리 부유섬
+### 69. Blender MCP 한 줄 지시로 만든 로우폴리 부유섬
 
 작성자 [@rewind02](https://x.com/rewind02) · 30초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-15#3d-scenes-15)** · [원본 게시물](https://x.com/rewind02/status/2120498751773057186)
 
@@ -1752,7 +1768,7 @@ create a low poly floating island scene in blender using blender mcp
 ```
 
 <a id="3d-scenes-18"></a>
-### 69. OSM 경로 스플라인 지형 성형
+### 70. OSM 경로 스플라인 지형 성형
 
 작성자 [@rewind02](https://x.com/rewind02) · 39초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-18#3d-scenes-18)** · [원본 게시물](https://x.com/rewind02/status/2125243173651771643)
 
@@ -1767,7 +1783,7 @@ turn these osm paths into splines and shape mesh terrain under them
 ```
 
 <a id="3d-scenes-19"></a>
-### 70. Three.js 폭풍 해상 헬기
+### 71. Three.js 폭풍 해상 헬기
 
 작성자 [@askKlaus](https://x.com/askKlaus) · 30초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=3d-scenes-19#3d-scenes-19)** · [원본 게시물](https://x.com/askKlaus/status/2126181134178349400)
 
@@ -1787,7 +1803,7 @@ Build a single-file HTML page using Three.js: a helicopter flying through a stor
 > 프롬프트 하나로 만든 Three.js 게임이며, 영상은 플레이 녹화입니다. · 12개
 
 <a id="games-01"></a>
-### 71. 한 번에 만든 Three.js 3D 농구 게임
+### 72. 한 번에 만든 Three.js 3D 농구 게임
 
 작성자 [@joshvlc](https://x.com/joshvlc) · 19초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-01#games-01)** · [원본 게시물](https://x.com/joshvlc/status/2119894656221958575)
 
@@ -1810,7 +1826,7 @@ Note: include sound effects and crowd cheering! You can use Blender (installed o
 ```
 
 <a id="games-02"></a>
-### 72. 80년대 마이애미풍 도시의 오픈월드 게임
+### 73. 80년대 마이애미풍 도시의 오픈월드 게임
 
 작성자 [@ericmaskfr](https://x.com/ericmaskfr) · 135초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-02#games-02)** · [원본 게시물](https://x.com/ericmaskfr/status/2119910195325481026)
 
@@ -1825,7 +1841,7 @@ you're a senior game dev. build a third-person open-world crime game in a sunny 
 ```
 
 <a id="games-03"></a>
-### 73. 3일 만에 만든 브라우저용 다크 소울풍 3D 게임
+### 74. 3일 만에 만든 브라우저용 다크 소울풍 3D 게임
 
 작성자 [@MengTo](https://x.com/MengTo) · 99초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-03#games-03)** · [원본 게시물](https://x.com/MengTo/status/2121896633848017145)
 
@@ -1846,7 +1862,7 @@ Full workflow and prompts below (1/10)
 ```
 
 <a id="games-05"></a>
-### 74. 순수 WebGPU로 만든 열대 섬 1인칭 슈팅 게임
+### 75. 순수 WebGPU로 만든 열대 섬 1인칭 슈팅 게임
 
 작성자 [@imantiai](https://x.com/imantiai) · 31초 · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-05#games-05)** · [원본 게시물](https://x.com/imantiai/status/2119979537320534135)
 
@@ -1875,7 +1891,7 @@ Traditional AAA game studios are officially cooked
 ```
 
 <a id="games-06"></a>
-### 75. 비트 싱크와 픽셀 아트 캐릭터를 더한 애니 오프닝 편집
+### 76. 비트 싱크와 픽셀 아트 캐릭터를 더한 애니 오프닝 편집
 
 작성자 [@aimikoda](https://x.com/aimikoda) · 40초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-06#games-06)** · [원본 게시물](https://x.com/aimikoda/status/2121362621274177726)
 
@@ -1905,7 +1921,7 @@ Suno Style: J-pop idol rock, polished modern anime production with crisp, vibran
 ```
 
 <a id="games-07"></a>
-### 76. 자동 리깅·PBR 텍스처가 적용된 3D 블록 드래곤 에셋
+### 77. 자동 리깅·PBR 텍스처가 적용된 3D 블록 드래곤 에셋
 
 작성자 [@zer0point_eth](https://x.com/zer0point_eth) · 65초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-07#games-07)** · [원본 게시물](https://x.com/zer0point_eth/status/2125190307129983265)
 
@@ -1930,7 +1946,7 @@ Fully rigged 3D assets. Zero manual modeling
 ```
 
 <a id="games-08"></a>
-### 77. /advisor 모드로 3D 게임 제작 비용 절반 절감
+### 78. /advisor 모드로 3D 게임 제작 비용 절반 절감
 
 작성자 [@0xShoopy](https://x.com/0xShoopy) · 22초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-08#games-08)** · [원본 게시물](https://x.com/0xShoopy/status/2122695064304435566)
 
@@ -1962,7 +1978,7 @@ full prompt in the reply + 15 more ways to cut your Claude bill in the article b
 ```
 
 <a id="games-09"></a>
-### 78. 물 위를 달리는 말: 4개 모델 물보라·일관성 비교
+### 79. 물 위를 달리는 말: 4개 모델 물보라·일관성 비교
 
 작성자 [@SamgreyAi](https://x.com/SamgreyAi) · 12초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-09#games-09)** · [원본 게시물](https://x.com/SamgreyAi/status/2122440859891409372)
 
@@ -2005,7 +2021,7 @@ Which horse would you pick?
 ```
 
 <a id="games-10"></a>
-### 79. 원시 WebGL과 GLSL 셰이더로 20분 안에 뽑는 3D 프로토타입
+### 80. 원시 WebGL과 GLSL 셰이더로 20분 안에 뽑는 3D 프로토타입
 
 작성자 [@kloss_xyz](https://x.com/kloss_xyz) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-10#games-10)** · [원본 게시물](https://x.com/kloss_xyz/status/2124646782433124652)
 
@@ -2030,7 +2046,7 @@ My 3 prompts for these are below.
 ```
 
 <a id="games-13"></a>
-### 80. 1888년 에펠탑 건설 현장 부유 복셀 파리
+### 81. 1888년 에펠탑 건설 현장 부유 복셀 파리
 
 작성자 [@RezAIT00](https://x.com/RezAIT00) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-13#games-13)** · [원본 게시물](https://x.com/RezAIT00/status/2119898136894156960)
 
@@ -2047,7 +2063,7 @@ Full credits go to @semichenkko for this prompt
 ```
 
 <a id="games-14"></a>
-### 81. 규칙과 팀플레이를 갖춘 Three.js 3D 농구 게임
+### 82. 규칙과 팀플레이를 갖춘 Three.js 3D 농구 게임
 
 작성자 [@joshvlc](https://x.com/joshvlc) · 19초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-14#games-14)** · [원본 게시물](https://x.com/joshvlc/status/2119894940595695756)
 
@@ -2070,7 +2086,7 @@ Note: include sound effects and crowd cheering! You can use Blender (installed o
 ```
 
 <a id="games-16"></a>
-### 82. 게임보이 컬러 기기 및 데모
+### 83. 게임보이 컬러 기기 및 데모
 
 작성자 [@aijoey](https://x.com/aijoey) · 65초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=games-16#games-16)** · [원본 게시물](https://x.com/aijoey/status/2124853490165960815)
 
@@ -2090,7 +2106,7 @@ build out a realistic gameboy color device with a demo of a gameboy color game o
 > LilyPond로 쓴 악보와, 코드로 만든 음악이 붙은 가사 영상·셰이더 영상입니다. · 14개
 
 <a id="music-01"></a>
-### 83. LilyPond로 쓴 G단조 바흐풍 코랄
+### 84. LilyPond로 쓴 G단조 바흐풍 코랄
 
 작성자 [@aug5thmusic](https://x.com/aug5thmusic) · 45초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-01#music-01)** · [원본 게시물](https://x.com/aug5thmusic/status/2119879319426404780)
 
@@ -2105,7 +2121,7 @@ Prompt: “In LilyPond (version 2.24), write a 4-part chorale in the style of Ba
 ```
 
 <a id="music-02"></a>
-### 84. 노래와 가사로 만든 일본어 가사 모션 영상
+### 85. 노래와 가사로 만든 일본어 가사 모션 영상
 
 작성자 [@takamasa045](https://x.com/takamasa045) · 53초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-02#music-02)** · [원본 게시물](https://x.com/takamasa045/status/2120014216753262816)
 
@@ -2120,7 +2136,7 @@ https://github.com/user-attachments/assets/b6b6ebd6-6efd-42a5-82b4-d3d415c69ccc
 ```
 
 <a id="music-03"></a>
-### 85. 한 점에서 세계로: 코드로 합성한 음악의 셰이더 영상
+### 86. 한 점에서 세계로: 코드로 합성한 음악의 셰이더 영상
 
 작성자 [@tankazunori0914](https://x.com/tankazunori0914) · 64초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-03#music-03)** · [원본 게시물](https://x.com/tankazunori0914/status/2120012834461646927)
 
@@ -2136,7 +2152,7 @@ Fable 5.2の実力を見せつける動画を作成して。
 ```
 
 <a id="music-04"></a>
-### 86. LilyPond로 쓴 바흐풍 오르간 푸가 전곡
+### 87. LilyPond로 쓴 바흐풍 오르간 푸가 전곡
 
 작성자 [@aug5thmusic](https://x.com/aug5thmusic) · 125초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-04#music-04)** · [원본 게시물](https://x.com/aug5thmusic/status/2119907891419480107)
 
@@ -2151,7 +2167,7 @@ In LilyPond (version 2.24), write a complete fugue for organ in the style of Bac
 ```
 
 <a id="music-05"></a>
-### 87. 레퍼런스 영상을 프레임 단위로 역설계하는 프롬프트
+### 88. 레퍼런스 영상을 프레임 단위로 역설계하는 프롬프트
 
 작성자 [@simonecanciello](https://x.com/simonecanciello) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-05#music-05)** · [원본 게시물](https://x.com/simonecanciello/status/2122063438222663798)
 
@@ -2195,7 +2211,7 @@ use this method with caution.
 ```
 
 <a id="music-06"></a>
-### 88. Blender로 조립한 모듈형 부가티 투르비용 쇼케이스
+### 89. Blender로 조립한 모듈형 부가티 투르비용 쇼케이스
 
 작성자 [@xikhar](https://x.com/xikhar) · 34초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-06#music-06)** · [원본 게시물](https://x.com/xikhar/status/2119966147328299284)
 
@@ -2211,7 +2227,7 @@ Use subagents and critics to build and verify each part. Make sure it looks incr
 ```
 
 <a id="music-07"></a>
-### 89. 17개 에이전트가 협업한 2분 Three.js 8개 월드 단편
+### 90. 17개 에이전트가 협업한 2분 Three.js 8개 월드 단편
 
 작성자 [@0xMovez](https://x.com/0xMovez) · 102초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-07#music-07)** · [원본 게시물](https://x.com/0xMovez/status/2121001440470577157)
 
@@ -2239,7 +2255,7 @@ then, read the full guide on motion design with Fable 5.2
 ```
 
 <a id="music-08"></a>
-### 90. 컷·색보정·음악·자막을 분업하는 멀티 에이전트 편집 파이프라인
+### 91. 컷·색보정·음악·자막을 분업하는 멀티 에이전트 편집 파이프라인
 
 작성자 [@Damir_Akaza](https://x.com/Damir_Akaza) · 17초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-08#music-08)** · [원본 게시물](https://x.com/Damir_Akaza/status/2122418093049643146)
 
@@ -2268,7 +2284,7 @@ How to make Fable the brain of your agent team, step by step, is in the article 
 ```
 
 <a id="music-09"></a>
-### 91. 오픈소스 9개 도구를 엮어 만든 90초 2D 애니메이션 파이프라인
+### 92. 오픈소스 9개 도구를 엮어 만든 90초 2D 애니메이션 파이프라인
 
 작성자 [@mika_systems](https://x.com/mika_systems) · 27초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-09#music-09)** · [원본 게시물](https://x.com/mika_systems/status/2122073554946564514)
 
@@ -2331,7 +2347,7 @@ see the whole set at work below ↓
 ```
 
 <a id="music-10"></a>
-### 92. Three.js와 FFmpeg로 만드는 60초 로블록스풍 스토리 릴스
+### 93. Three.js와 FFmpeg로 만드는 60초 로블록스풍 스토리 릴스
 
 작성자 [@sleepclip](https://x.com/sleepclip) · 132초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-10#music-10)** · [원본 게시물](https://x.com/sleepclip/status/2120874727073861857)
 
@@ -2396,7 +2412,7 @@ if a 13 year old can do it, you can too
 ```
 
 <a id="music-12"></a>
-### 93. 368줄 단일 HTML로 첫 시도에 완성한 60초 폭풍 단편
+### 94. 368줄 단일 HTML로 첫 시도에 완성한 60초 폭풍 단편
 
 작성자 [@cyrilXBT](https://x.com/cyrilXBT) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-12#music-12)** · [원본 게시물](https://x.com/cyrilXBT/status/2121800440639811713)
 
@@ -2431,7 +2447,7 @@ full code below
 ```
 
 <a id="music-13"></a>
-### 94. LilyPond 2.24로 쓴 G단조 4성부 바흐풍 코랄
+### 95. LilyPond 2.24로 쓴 G단조 4성부 바흐풍 코랄
 
 작성자 [@aug5thmusic](https://x.com/aug5thmusic) · 45초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-13#music-13)** · [원본 게시물](https://x.com/aug5thmusic/status/2119879973318414392)
 
@@ -2446,7 +2462,7 @@ In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 tim
 ```
 
 <a id="music-14"></a>
-### 95. Daybreak Switch: WebGL2 유리 노브와 픽셀 룸 스위치
+### 96. Daybreak Switch: WebGL2 유리 노브와 픽셀 룸 스위치
 
 작성자 [@vib3coded](https://x.com/vib3coded) · 13초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-14#music-14)** · [원본 게시물](https://x.com/vib3coded/status/2119877121732419838)
 
@@ -2524,7 +2540,7 @@ SOUND — all synthesised live with Web Audio, original music
 ```
 
 <a id="music-15"></a>
-### 96. 게시물 임베드용 고임팩트 런치 쇼케이스 요청
+### 97. 게시물 임베드용 고임팩트 런치 쇼케이스 요청
 
 작성자 [@ici_dab](https://x.com/ici_dab) · 68초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-fable-5-2-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-fable-5.2-video-prompts&utm_content=music-15#music-15)** · [원본 게시물](https://x.com/ici_dab/status/2119902189271605579)
 
@@ -2610,6 +2626,7 @@ Anthropic은 Opus 5.5로 시작해 더 어렵고 긴 작업에 Fable 5.2를 쓰�
 
 **다른 프롬프트 모음**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts/blob/main/README_ko.md)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_ko.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_ko.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_ko.md)
